@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Editor / agent
+.cursor/
+.claude/
+.vscode/
+.idea/
+*.kate-swp
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# KiCad local history, caches, and editor state
+.history/
+*-backups/
+fp-info-cache
+*.kicad_prl
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_sch.lck
+*.kicad_pcb.lck
+*.kicad_pro.lck
+~*.lck
+_autosave-*
+\#auto_saved_files\#
+*.000
+*.bak
+*.bck
+*.tmp
+*-save.pro
+*-save.kicad_pcb

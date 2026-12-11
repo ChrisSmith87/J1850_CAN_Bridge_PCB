@@ -1,0 +1,298 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "247319be-ab7d-4529-aa4c-85e193b985ff")
+	(paper "A3")
+	(title_block
+		(title "J1850 VPW to CAN Bridge")
+		(date "2026-12-11")
+		(rev "C")
+		(comment 1 "ESP32 + STM32G031K8 (J1850 VPW) + TCAN334G")
+	)
+	(lib_symbols)
+	(text "11. J7 is the ST-LINK V2 ribbon: shrouded 2x5, 2.54mm, pin 1 at the keyway stripe. Case legend RST/SWCLK means pin 1 NRST, pin 2 SWCLK, pin 4 SWDIO, pins 5 and 6 GND. Pin 3 (SWIM) and pins 7-10 (the probe's own 3.3V and 5V) stay open. A case marked RST/SWDIO has SWDIO on pin 2 and SWCLK on pin 6."
+		(exclude_from_sim no)
+		(at 12.7 194.97 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left bottom)
+		)
+		(uuid "17a8288e-b3f5-4b09-9c9a-b4520955d70a")
+	)
+	(text "12. Vehicle harness is J1 TE DT13-08PB (key B, mates DT06-08SB): 1 VBAT, 2 GND, 3 J1850, 4 GND, 5 CANH, 6 CANL, 7 GND, 8 NC. J7 is the only other off-board connector (ST-LINK)."
+		(exclude_from_sim no)
+		(at 12.7 200.05 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left bottom)
+		)
+		(uuid "b7e4c1a0-3f8d-4c2e-9a51-6d0e8f12b445")
+	)
+	(text "4. ESP32 link is chosen with 0603 0R. Fit R51-R52 for UART (default). Fit R46-R50 instead for SPI (those five are DNP). Do not fit both sets. IO4 -> NRST via R37 stays connected either way (drive open-drain)."
+		(exclude_from_sim no)
+		(at 12.7 159.41 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left bottom)
+		)
+		(uuid "3d6ea166-43e8-4380-b73a-a910ab859c20")
+	)
+	(text "9. Sleep: PB5 (RUN) low turns off both channels of Q5, so VBAT_SW and 3V3_SW lose power. 3V3_SW feeds the RX threshold reference and the green power LED. CAN VCC stays on +3V3. SHDN is grounded. IO23 releases STB and R13 pulls it high, so the TCAN334G goes to standby (about 20uA). ESP32 deep-sleeps; STM32 stops. The 3.3V buck stays up."
+		(exclude_from_sim no)
+		(at 12.7 184.81 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left bottom)
+		)
+		(uuid "3dd1e6ae-d932-4264-b65e-c8b0950e69e4")
+	)
+	(text "6. UART is the fitted link, 3.3V, no flow control: ESP32 UART2 IO17/TX2 -> PA10 USART1_RX (R51), PA9 USART1_TX -> IO16/RX2 (R52)."
+		(exclude_from_sim no)
+		(at 12.7 169.57 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left bottom)
+		)
+		(uuid "4232bad1-d7e1-443d-9cca-2cde7e2a06df")
+	)
+	(text "3. VPW receiver: threshold = 1.185V / 0.3125 = 3.79V on bus (SAE: <3.5 passive, >4.25 active). PB4 high = bus active."
+		(exclude_from_sim no)
+		(at 12.7 154.33 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left bottom)
+		)
+		(uuid "55fb7a19-8e25-4a33-a7d9-5946ac967083")
+	)
+	(text "5. SPI, ESP32 master / STM32 SPI1 slave: IO27 SCK -> PA5, IO25 MOSI -> PA7, PA6 MISO -> IO26, IO14 CS -> PA4 (NSS, R45 keeps it high), PA0 DRDY -> IO13. LEDs: PB0 yellow J1850 activity, IO32 red CAN fault, IO33 blue CAN."
+		(exclude_from_sim no)
+		(at 12.7 164.49 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left bottom)
+		)
+		(uuid "562fd192-b31e-45c8-ae8a-641bb4455046")
+	)
+	(text "10. Wake: U13 trips when J1850 rises through about 3.88V and drives VPW_BUS_WAKE high. D14 ORs that onto BUS_WAKE (ESP32 IO34 and STM32 PB1). R65 holds BUS_WAKE low otherwise. A CAN wake drives RXD low; with R64 fitted, Q7 pulls BUS_WAKE high and C35 holds it about 10ms. Remove R64 to leave BUS_WAKE as VPW-only. Firmware then drives STB low and sets RUN high."
+		(exclude_from_sim no)
+		(at 12.7 189.89 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left bottom)
+		)
+		(uuid "5fd87af2-a69f-4253-bc4d-24a13e4865d6")
+	)
+	(text "NOTES:"
+		(exclude_from_sim no)
+		(at 12.7 138.49 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left bottom)
+		)
+		(uuid "c06e2e4f-0975-4c12-9d44-9160dff214ca")
+	)
+	(text "8. USB-C: CH340C (3.3V) = ESP32 programming/serial with esptool auto-reset (Q3/Q4). USB 5V -> F1 -> D13 -> VBAT runs the logic on the bench; J1850 needs the 12V input."
+		(exclude_from_sim no)
+		(at 12.7 179.73 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left bottom)
+		)
+		(uuid "d45e2c14-c278-4996-b64a-9c0403675e9e")
+	)
+	(text "1. STM32G031K8U6 pins per DS12992 UFQFPN32: VDD 4, VSS 5, NRST 6, PA0 7, PA4 11, PA5 12, PA6 13, PA7 14, PB0 15, PA9 19, PA10 21, SWDIO 24, SWCLK 25, PB3 27, PB4 28. Same footprint as the C031."
+		(exclude_from_sim no)
+		(at 12.7 144.17 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left bottom)
+		)
+		(uuid "d80ada76-be35-4745-9c11-79713f6e9e9a")
+	)
+	(text "7. Buck now makes 3.3V directly (R2 = 33.2k). No 5V rail on rev C."
+		(exclude_from_sim no)
+		(at 12.7 174.65 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left bottom)
+		)
+		(uuid "dd527d0e-2fba-4e1f-b243-2f6b138be87d")
+	)
+	(text "2. VPW driver: PB3 high -> Q1 on -> Q2 on -> bus 6.5-7.5V. C23 + R26/R27 give ~4us rise, ~10us fall. R25 keeps bus passive in reset."
+		(exclude_from_sim no)
+		(at 12.7 149.25 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left bottom)
+		)
+		(uuid "fa5ac21e-d6e5-4e5b-b736-dee62e1bbdfc")
+	)
+	(sheet
+		(at 15.24 54.61)
+		(size 81.28 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a9d62f18-7c33-4e80-b1d4-6f8e0c2a4b02")
+		(property "Sheetname" "Transceivers"
+			(at 15.24 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "transceivers.kicad_sch"
+			(at 15.24 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "J1850_CAN_Bridge"
+				(path "/247319be-ab7d-4529-aa4c-85e193b985ff"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 15.24 13.97)
+		(size 81.28 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c3a1e7d0-2b4f-4a91-9c5e-11b0d4a8e201")
+		(property "Sheetname" "Power"
+			(at 15.24 12.7 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 15.24 40.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "J1850_CAN_Bridge"
+				(path "/247319be-ab7d-4529-aa4c-85e193b985ff"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 15.24 95.25)
+		(size 81.28 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "f14b90ce-5d27-4c6a-8e31-9a7c5b6d3e03")
+		(property "Sheetname" "Microcontrollers"
+			(at 15.24 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcus.kicad_sch"
+			(at 15.24 121.92 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "J1850_CAN_Bridge"
+				(path "/247319be-ab7d-4529-aa4c-85e193b985ff"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

@@ -1,0 +1,10 @@
+(fp_lib_table
+	(version 7)
+	(lib
+		(name "J1850_CAN_Bridge")
+		(type "KiCad")
+		(uri "${KIPRJMOD}/footprints/J1850_CAN_Bridge.pretty")
+		(options "")
+		(descr "Project footprints")
+	)
+)
