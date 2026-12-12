@@ -22,17 +22,6 @@
 		)
 		(uuid "17a8288e-b3f5-4b09-9c9a-b4520955d70a")
 	)
-	(text "12. Vehicle harness is J1 TE DT13-08PB (key B, mates DT06-08SB): 1 VBAT, 2 GND, 3 J1850, 4 GND, 5 CANH, 6 CANL, 7 GND, 8 NC. J7 is the only other off-board connector (ST-LINK)."
-		(exclude_from_sim no)
-		(at 12.7 200.05 0)
-		(effects
-			(font
-				(size 1.778 1.778)
-			)
-			(justify left bottom)
-		)
-		(uuid "b7e4c1a0-3f8d-4c2e-9a51-6d0e8f12b445")
-	)
 	(text "4. ESP32 link is chosen with 0603 0R. Fit R51-R52 for UART (default). Fit R46-R50 instead for SPI (those five are DNP). Do not fit both sets. IO4 -> NRST via R37 stays connected either way (drive open-drain)."
 		(exclude_from_sim no)
 		(at 12.7 159.41 0)
@@ -98,6 +87,17 @@
 			(justify left bottom)
 		)
 		(uuid "5fd87af2-a69f-4253-bc4d-24a13e4865d6")
+	)
+	(text "12. Vehicle harness is J1 TE DT13-08PB (key B, mates DT06-08SB): 1 VBAT, 2 GND, 3 J1850, 4 GND, 5 CANH, 6 CANL, 7 GND, 8 NC. J7 is the only other off-board connector (ST-LINK)."
+		(exclude_from_sim no)
+		(at 12.7 200.05 0)
+		(effects
+			(font
+				(size 1.778 1.778)
+			)
+			(justify left bottom)
+		)
+		(uuid "b7e4c1a0-3f8d-4c2e-9a51-6d0e8f12b445")
 	)
 	(text "NOTES:"
 		(exclude_from_sim no)

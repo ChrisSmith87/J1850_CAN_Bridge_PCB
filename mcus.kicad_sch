@@ -9178,7 +9178,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 79.756) (xy 95.25 79.756)
+			(xy 93.98 79.756) (xy 106.68 79.756)
 		)
 		(stroke
 			(width 0)
@@ -9205,16 +9205,6 @@
 			(type default)
 		)
 		(uuid "03cb331f-9372-4768-a697-a85058d7331a")
-	)
-	(wire
-		(pts
-			(xy 95.25 28.956) (xy 99.06 28.956)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "066ced97-081c-48af-b5ec-a63c9310edf0")
 	)
 	(wire
 		(pts
@@ -9268,16 +9258,6 @@
 	)
 	(wire
 		(pts
-			(xy 318.77 54.356) (xy 330.2 54.356)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ecaa999-3a12-4ebf-b438-7ab83b8f8c8a")
-	)
-	(wire
-		(pts
 			(xy 189.23 36.576) (xy 186.69 36.576)
 		)
 		(stroke
@@ -9285,16 +9265,6 @@
 			(type default)
 		)
 		(uuid "0ee0a1d8-25e9-4fcb-80ef-1a2e1c62ca5f")
-	)
-	(wire
-		(pts
-			(xy 95.25 79.756) (xy 106.68 79.756)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0ee9405b-943c-471e-be0c-1b85e1aa878f")
 	)
 	(wire
 		(pts
@@ -9468,7 +9438,7 @@
 	)
 	(wire
 		(pts
-			(xy 317.5 54.356) (xy 318.77 54.356)
+			(xy 317.5 54.356) (xy 330.2 54.356)
 		)
 		(stroke
 			(width 0)
@@ -9505,16 +9475,6 @@
 			(type default)
 		)
 		(uuid "32d93bbc-eeaf-4efe-8a51-ff2d51d8dd1b")
-	)
-	(wire
-		(pts
-			(xy 96.52 36.576) (xy 121.92 36.576)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3399b6df-7b3e-4361-befe-9a520c182155")
 	)
 	(wire
 		(pts
@@ -10328,7 +10288,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.25 82.296) (xy 95.25 84.836)
+			(xy 95.25 82.296) (xy 95.25 87.376)
 		)
 		(stroke
 			(width 0)
@@ -10528,7 +10488,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 36.576) (xy 96.52 36.576)
+			(xy 93.98 36.576) (xy 121.92 36.576)
 		)
 		(stroke
 			(width 0)
@@ -10538,7 +10498,7 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 28.956) (xy 95.25 28.956)
+			(xy 93.98 28.956) (xy 99.06 28.956)
 		)
 		(stroke
 			(width 0)
@@ -10705,16 +10665,6 @@
 			(type default)
 		)
 		(uuid "e4986c63-b5a3-45fc-bcb7-2d44478fdb4a")
-	)
-	(wire
-		(pts
-			(xy 95.25 84.836) (xy 95.25 87.376)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e59b1c26-dc3c-41ba-9cb7-85262640d97d")
 	)
 	(wire
 		(pts
@@ -19641,5 +19591,4 @@
 			(page "4")
 		)
 	)
-	(embedded_fonts no)
 )

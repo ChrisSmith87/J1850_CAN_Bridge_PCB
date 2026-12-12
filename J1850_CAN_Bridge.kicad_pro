@@ -243,7 +243,7 @@
       "internal_id": "",
       "mfg": "",
       "mpn": "",
-      "sch_revision": ""
+      "sch_revision": "C"
     },
     "layer_pairs": [],
     "layer_presets": [],
@@ -720,7 +720,7 @@
       {
         "filename": "J1850_CAN_Bridge.kicad_sch",
         "name": "J1850_CAN_Bridge",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "247319be-ab7d-4529-aa4c-85e193b985ff"
       }
     ],
     "used_designators": "",
@@ -728,8 +728,20 @@
   },
   "sheets": [
     [
-      "1fc61048-b143-480c-b07b-40e888a24ee3",
-      "Root"
+      "247319be-ab7d-4529-aa4c-85e193b985ff",
+      "J1850_CAN_Bridge"
+    ],
+    [
+      "c3a1e7d0-2b4f-4a91-9c5e-11b0d4a8e201",
+      "Power"
+    ],
+    [
+      "a9d62f18-7c33-4e80-b1d4-6f8e0c2a4b02",
+      "Transceivers"
+    ],
+    [
+      "f14b90ce-5d27-4c6a-8e31-9a7c5b6d3e03",
+      "Microcontrollers"
     ]
   ],
   "text_variables": {},
