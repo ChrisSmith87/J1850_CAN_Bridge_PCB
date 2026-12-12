@@ -8695,7 +8695,7 @@
 	)
 	(text "Receiver (bus > 3.8 V -> PB4 high)"
 		(exclude_from_sim no)
-		(at 213.6 93.98 0)
+		(at 269.24 91.44 0)
 		(effects
 			(font
 				(size 1.778 1.778)
@@ -8717,25 +8717,16 @@
 	)
 	(text "J1850 WAKE COMPARATOR  (trips at about 3.88V on the bus)"
 		(exclude_from_sim no)
-		(at 12.7 90.14 0)
+		(at 25.908 223.774 0)
 		(effects
 			(font
-				(size 1.778 1.778)
+				(size 2.032 2.032)
+				(thickness 0.4064)
+				(bold yes)
 			)
 			(justify left bottom)
 		)
 		(uuid "1a41f896-8d5b-4ac9-b912-4be1716109b4")
-	)
-	(text "JP2: bench load, no vehicle only"
-		(exclude_from_sim no)
-		(at 343.14 92.71 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "1a77657f-4c5f-4441-825f-3e88229ed4da")
 	)
 	(text "DISCRETE J1850 VPW TRANSCEIVER"
 		(exclude_from_sim no)
@@ -8798,7 +8789,7 @@
 	)
 	(text "on  (RXD low):  Vbe = -3.00 V"
 		(exclude_from_sim no)
-		(at 256.84 135.04 0)
+		(at 118.17 55.03 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8809,7 +8800,7 @@
 	)
 	(text "off (RXD high): Vbe = 0 V"
 		(exclude_from_sim no)
-		(at 256.84 132.34 0)
+		(at 118.17 52.33 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8842,7 +8833,7 @@
 	)
 	(text "independent of 8 V / 16 V battery"
 		(exclude_from_sim no)
-		(at 256.84 137.74 0)
+		(at 118.17 57.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8864,7 +8855,7 @@
 	)
 	(text "Q7 PNP  R64 10k / R66 100k, emitter +3V3"
 		(exclude_from_sim no)
-		(at 256.84 129.64 0)
+		(at 118.17 49.63 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8886,7 +8877,7 @@
 	)
 	(text "CAN wake option. R64 fitted: RXD low turns Q7 on and pulls BUS_WAKE high. Remove R64 for VPW-only wake."
 		(exclude_from_sim no)
-		(at 170.42 99.14 0)
+		(at 31.75 19.13 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8896,37 +8887,67 @@
 		(uuid "eeff0313-272b-4598-b7ec-e45d0b832dfe")
 	)
 	(junction
-		(at 268.21 68.58)
+		(at 283.21 114.3)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "03281015-feb1-4faf-a815-66af48844085")
+		(uuid "04d63231-166e-4cb3-86fb-cd441b5b5bd0")
 	)
 	(junction
-		(at 338.06 71.12)
+		(at 330.2 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "092c294d-c648-4d3f-bd3f-c2b4f6cc4c99")
 	)
 	(junction
-		(at 348.22 71.12)
+		(at 317.5 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0b45f1bf-e4ed-4008-9e28-42feae68df0d")
+		(uuid "09389c5a-bc6e-42bc-8178-85d7162d32c5")
 	)
 	(junction
-		(at 263.13 68.58)
+		(at 317.5 119.38)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0be05a9b-c237-4c20-89e6-84c5e77bb4eb")
+		(uuid "0987ad25-ea69-48e6-952d-5708604e9340")
 	)
 	(junction
-		(at 368.54 71.12)
+		(at 245.11 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3e832646-2b47-468d-8bca-aa4329d331a5")
+		(uuid "192e62e7-8451-4d00-8ee6-33dd788c656c")
 	)
 	(junction
-		(at 233.92 119.38)
+		(at 227.33 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "23bfe8ac-6ea5-4d94-8e3a-33e991f1d468")
+	)
+	(junction
+		(at 267.97 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "31d8cb89-6113-44b8-b784-9684cbac3fd9")
+	)
+	(junction
+		(at 264.16 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "32131250-003f-4748-9245-f20ff8d2fa46")
+	)
+	(junction
+		(at 308.61 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "37aabc65-1958-4405-ad63-854d0e32fdd4")
+	)
+	(junction
+		(at 97.79 242.57)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "3e2f2503-c59c-41b5-8e06-a8f9671efbca")
+	)
+	(junction
+		(at 95.25 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "48e323e8-8981-4f9c-8598-1f7ad036fc79")
@@ -8938,46 +8959,64 @@
 		(uuid "4c8e62b7-cf88-45fd-b22c-913344ba4b62")
 	)
 	(junction
-		(at 391.16 71.12)
+		(at 257.81 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "51caac72-b466-42a4-b19c-f9a6f5e7da06")
+		(uuid "51bfea52-a512-4fbe-b7c4-0101af43a41c")
 	)
 	(junction
-		(at 359.41 106.68)
+		(at 238.76 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "5d3b7fd8-6608-421f-97ad-aa26126c6053")
 	)
 	(junction
-		(at 236.46 76.2)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5f6f3ec5-43fb-40cc-934e-8099a117ee6b")
-	)
-	(junction
-		(at 114.3 93.98)
+		(at 67.31 231.14)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6114aeff-67e5-455b-a9b9-ef221dc2d43c")
 	)
 	(junction
-		(at 68.58 118.11)
+		(at 110.49 39.37)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "70d34742-e671-491d-ba66-59ffeece4a1a")
+		(uuid "9524ed66-8fae-4240-b90f-e9886adc6b12")
 	)
 	(junction
-		(at 289.8 71.12)
+		(at 82.55 39.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "960d49b3-17fd-4ef5-9581-01aa13f14841")
+	)
+	(junction
+		(at 270.51 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9671d998-1a38-4026-8db0-1c5616f56f5e")
+	)
+	(junction
+		(at 40.64 250.19)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9e98bb24-bf8a-4ae3-97ad-a42df873c4a9")
+	)
+	(junction
+		(at 289.56 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a01eda9f-12e4-43d0-b0d7-52f124245e08")
 	)
 	(junction
-		(at 205.98 114.3)
+		(at 67.31 34.29)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a7c3e1b4-6d28-4f0a-9c55-1b8e2d4f6a70")
+	)
+	(junction
+		(at 276.86 114.3)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ac46f763-6bf3-4223-9f07-8a7bf47d7855")
 	)
 	(junction
 		(at 75.3 176.53)
@@ -8986,16 +9025,10 @@
 		(uuid "b1a96a61-0780-4680-8369-52c9b6bde179")
 	)
 	(junction
-		(at 387.35 129.54)
+		(at 234.95 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "c0ffee01-0001-4000-8000-000000000002")
-	)
-	(junction
-		(at 391.16 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c0ffee01-0001-4000-8000-000000000003")
+		(uuid "b5f62549-64c0-4127-aba3-de6fb1eed4ef")
 	)
 	(junction
 		(at 34.66 176.53)
@@ -9004,54 +9037,42 @@
 		(uuid "c33f5228-7c4d-4cde-9d9b-91a94a59a340")
 	)
 	(junction
-		(at 387.35 109.22)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c5fef5dc-00f1-4e68-8480-857c31b5f462")
-	)
-	(junction
-		(at 58.42 118.11)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c622f283-1b28-4ae8-b76e-5e275bf9617f")
-	)
-	(junction
-		(at 394.97 101.6)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d1a14925-6b1a-4514-844f-0900172a9721")
-	)
-	(junction
-		(at 161.29 96.52)
+		(at 102.87 233.68)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dc095773-2ab8-47d2-95c1-0300210913b9")
 	)
 	(junction
-		(at 391.16 129.54)
+		(at 30.48 250.19)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "e1a2e9d3-bb8e-4b09-b8d2-dd64513cc043")
+		(uuid "df80459f-0276-4a65-a2b7-326ab0c83507")
 	)
 	(junction
-		(at 361.95 111.76)
+		(at 339.09 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "f752d8ff-69c5-44ca-90ac-50e0c759ae92")
+		(uuid "eeec6ad1-02a0-4ef2-9ea7-150d86305142")
 	)
 	(junction
-		(at 327.9 71.12)
+		(at 320.04 71.12)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "f828f2b5-41ee-48cc-a331-f9364d7964aa")
 	)
+	(junction
+		(at 351.79 71.12)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fa64a026-361f-4278-848d-5faa3741d73a")
+	)
 	(no_connect
-		(at 367.03 109.22)
-		(uuid "c1af314f-4078-4775-8c14-3a86d0c75e45")
+		(at 246.38 114.3)
+		(uuid "5ff4a3a3-4fa7-43c7-95c3-ce83300f895d")
 	)
 	(wire
 		(pts
-			(xy 359.41 106.68) (xy 367.03 106.68)
+			(xy 238.76 116.84) (xy 246.38 116.84)
 		)
 		(stroke
 			(width 0)
@@ -9071,27 +9092,7 @@
 	)
 	(wire
 		(pts
-			(xy 387.35 106.68) (xy 387.35 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "03c88baa-71cd-4db7-aa6f-8da4807ed02d")
-	)
-	(wire
-		(pts
-			(xy 231.38 76.2) (xy 236.46 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "042e4726-7ada-4520-9cdf-353b179a063a")
-	)
-	(wire
-		(pts
-			(xy 58.42 118.11) (xy 58.42 125.73)
+			(xy 30.48 248.92) (xy 30.48 250.19)
 		)
 		(stroke
 			(width 0)
@@ -9101,7 +9102,7 @@
 	)
 	(wire
 		(pts
-			(xy 311.39 71.12) (xy 315.2 71.12)
+			(xy 308.61 71.12) (xy 309.88 71.12)
 		)
 		(stroke
 			(width 0)
@@ -9111,33 +9112,43 @@
 	)
 	(wire
 		(pts
-			(xy 391.16 109.22) (xy 391.16 111.76)
+			(xy 257.81 66.04) (xy 257.81 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0d58fd0f-a168-4dbb-919c-af186970b967")
+		(uuid "0cf0c948-74a6-4186-8772-c023ebf89a42")
 	)
 	(wire
 		(pts
-			(xy 151.13 96.52) (xy 161.29 96.52)
+			(xy 74.93 233.68) (xy 74.93 250.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0e8b8150-5333-4793-9e90-60b48b8a0320")
+		(uuid "0dcd48bc-42d6-48cf-a531-e40b2ef39d96")
 	)
 	(wire
 		(pts
-			(xy 391.16 78.74) (xy 391.16 101.6)
+			(xy 276.86 114.3) (xy 283.21 114.3)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0f00e40b-5a8a-478a-98fa-382bdca7c849")
+		(uuid "0fc19132-a576-44ba-ba2e-b2c873c88d58")
+	)
+	(wire
+		(pts
+			(xy 97.79 242.57) (xy 97.79 246.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10d51929-8e33-4626-a62f-c1441f9d514c")
 	)
 	(wire
 		(pts
@@ -9151,13 +9162,23 @@
 	)
 	(wire
 		(pts
-			(xy 394.97 96.52) (xy 394.97 114.3)
+			(xy 74.93 233.68) (xy 77.47 233.68)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "15431ef3-7053-4487-af93-2d047c98f086")
+		(uuid "14143e38-b7a8-4846-a891-d6da1effa615")
+	)
+	(wire
+		(pts
+			(xy 257.81 67.31) (xy 257.81 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "158d30f9-df0f-45b8-a575-5a90d58349c6")
 	)
 	(wire
 		(pts
@@ -9171,7 +9192,17 @@
 	)
 	(wire
 		(pts
-			(xy 299.96 71.12) (xy 303.77 71.12)
+			(xy 351.79 71.12) (xy 351.79 73.66)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "17c97fbe-8ab8-49bf-af45-094087a47f4e")
+	)
+	(wire
+		(pts
+			(xy 299.96 71.12) (xy 300.99 71.12)
 		)
 		(stroke
 			(width 0)
@@ -9181,13 +9212,23 @@
 	)
 	(wire
 		(pts
-			(xy 338.06 71.12) (xy 348.22 71.12)
+			(xy 330.2 71.12) (xy 339.09 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "1bce6ce9-9158-4482-8b30-4efe2ebfb04e")
+	)
+	(wire
+		(pts
+			(xy 339.09 71.12) (xy 351.79 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "22d2ed1d-e04c-4447-bf5c-e1fee30cd7b4")
 	)
 	(wire
 		(pts
@@ -9201,7 +9242,7 @@
 	)
 	(wire
 		(pts
-			(xy 81.28 93.98) (xy 96.52 93.98)
+			(xy 53.34 231.14) (xy 57.15 231.14)
 		)
 		(stroke
 			(width 0)
@@ -9211,27 +9252,37 @@
 	)
 	(wire
 		(pts
-			(xy 361.95 96.52) (xy 372.11 96.52)
+			(xy 264.16 99.06) (xy 264.16 100.33)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "269915da-e5cc-4424-9a1f-e4b53ea0f8c5")
+		(uuid "25a74140-ba93-4aee-804d-d064fd9c5e1f")
 	)
 	(wire
 		(pts
-			(xy 58.42 118.11) (xy 68.58 118.11)
+			(xy 264.16 100.33) (xy 264.16 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "2a9c81a9-4f49-422d-a911-1776c5fb8040")
+		(uuid "265e85cd-c3a2-4e75-aeec-768e0fe95c53")
 	)
 	(wire
 		(pts
-			(xy 379.73 96.52) (xy 394.97 96.52)
+			(xy 30.48 250.19) (xy 40.64 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2ac9e1e9-362c-40e3-9056-fd8d3b39b37e")
+	)
+	(wire
+		(pts
+			(xy 259.08 100.33) (xy 264.16 100.33)
 		)
 		(stroke
 			(width 0)
@@ -9241,7 +9292,17 @@
 	)
 	(wire
 		(pts
-			(xy 383.54 137.16) (xy 383.54 139.7)
+			(xy 30.48 250.19) (xy 30.48 255.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2eb56ea1-4584-433a-a725-7512f330cdec")
+	)
+	(wire
+		(pts
+			(xy 276.86 123.19) (xy 276.86 124.46)
 		)
 		(stroke
 			(width 0)
@@ -9251,7 +9312,17 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 133.35) (xy 58.42 135.89)
+			(xy 95.25 236.22) (xy 97.79 236.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f7a8dce-6431-4831-85d3-9e0520e8f39f")
+	)
+	(wire
+		(pts
+			(xy 30.48 262.89) (xy 30.48 265.43)
 		)
 		(stroke
 			(width 0)
@@ -9261,17 +9332,7 @@
 	)
 	(wire
 		(pts
-			(xy 327.9 78.74) (xy 327.9 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "32f91bb5-28ba-48e7-9a73-cd05022efc62")
-	)
-	(wire
-		(pts
-			(xy 179.31 114.3) (xy 170.42 114.3)
+			(xy 40.64 34.29) (xy 31.75 34.29)
 		)
 		(stroke
 			(width 0)
@@ -9291,23 +9352,33 @@
 	)
 	(wire
 		(pts
-			(xy 284.72 71.12) (xy 289.8 71.12)
+			(xy 317.5 99.06) (xy 351.79 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3570278b-cf1d-4941-8057-c0b5ad1c0c62")
+	)
+	(wire
+		(pts
+			(xy 67.31 241.3) (xy 67.31 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3750367e-7088-4487-ab39-1a8cdb08df8f")
+	)
+	(wire
+		(pts
+			(xy 284.48 69.85) (xy 289.56 69.85)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "378d3ca8-b729-4c2f-ab92-30290c98b5bc")
-	)
-	(wire
-		(pts
-			(xy 350.52 111.76) (xy 367.03 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3aae28c8-bafa-4e5c-9b0e-6ee8f2b51c80")
 	)
 	(wire
 		(pts
@@ -9341,6 +9412,56 @@
 	)
 	(wire
 		(pts
+			(xy 339.09 71.12) (xy 339.09 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e44d438-1ce7-4699-b9b6-3fb760094d5e")
+	)
+	(wire
+		(pts
+			(xy 220.98 100.33) (xy 227.33 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "401ba39a-7be2-4be7-ac59-9da45ad82164")
+	)
+	(wire
+		(pts
+			(xy 264.16 99.06) (xy 308.61 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "40c0f205-0778-4cf6-9add-88e0c2473cf6")
+	)
+	(wire
+		(pts
+			(xy 330.2 72.39) (xy 330.2 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43ce0ca5-374d-42bb-b05d-b4c5ec88c525")
+	)
+	(wire
+		(pts
+			(xy 351.79 71.12) (xy 359.41 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44176eef-1de5-4c38-9174-bbcd238a8676")
+	)
+	(wire
+		(pts
 			(xy 75.3 168.91) (xy 77.84 168.91)
 		)
 		(stroke
@@ -9351,7 +9472,7 @@
 	)
 	(wire
 		(pts
-			(xy 192.01 119.38) (xy 178.04 119.38)
+			(xy 53.34 39.37) (xy 39.37 39.37)
 		)
 		(stroke
 			(width 0)
@@ -9381,6 +9502,16 @@
 	)
 	(wire
 		(pts
+			(xy 121.92 233.68) (xy 95.25 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e36e907-a9b5-4f43-a1cd-bc704942511f")
+	)
+	(wire
+		(pts
 			(xy 47.36 179.07) (xy 44.82 179.07)
 		)
 		(stroke
@@ -9388,6 +9519,16 @@
 			(type default)
 		)
 		(uuid "50fa313a-e18f-4616-96ac-ee6b3bfa3628")
+	)
+	(wire
+		(pts
+			(xy 74.93 250.19) (xy 40.64 250.19)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5366e056-c7fa-4095-adb4-eb2d13cfe2fa")
 	)
 	(wire
 		(pts
@@ -9401,17 +9542,17 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 118.11) (xy 129.54 118.11)
+			(xy 246.38 111.76) (xy 245.11 111.76)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "553a562d-4973-4610-bcc7-d5db998c418b")
+		(uuid "55b8d31c-34e4-4ba5-aebe-8aca22cb0e69")
 	)
 	(wire
 		(pts
-			(xy 104.14 93.98) (xy 114.3 93.98)
+			(xy 64.77 231.14) (xy 77.47 231.14)
 		)
 		(stroke
 			(width 0)
@@ -9421,7 +9562,37 @@
 	)
 	(wire
 		(pts
-			(xy 199.63 119.38) (xy 221.22 119.38)
+			(xy 110.49 39.37) (xy 114.3 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "583e3c5c-2d01-406d-8747-980352ab4082")
+	)
+	(wire
+		(pts
+			(xy 289.56 69.85) (xy 289.56 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d27a8e6-891a-4bd4-91ad-38c5bc874947")
+	)
+	(wire
+		(pts
+			(xy 264.16 114.3) (xy 270.51 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5fe172a2-dea5-40c1-917f-6a90aa47c344")
+	)
+	(wire
+		(pts
+			(xy 60.96 39.37) (xy 82.55 39.37)
 		)
 		(stroke
 			(width 0)
@@ -9431,13 +9602,23 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 96.52) (xy 176.53 96.52)
+			(xy 308.61 118.11) (xy 308.61 119.38)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "61c9bf0c-8325-49e3-af1d-619f688b8f42")
+		(uuid "62d6edcb-e74f-42fe-9064-3ba59f132537")
+	)
+	(wire
+		(pts
+			(xy 257.81 67.31) (xy 267.97 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "635ecdd7-6e50-40f6-a13d-c6cc62a13503")
 	)
 	(wire
 		(pts
@@ -9451,6 +9632,16 @@
 	)
 	(wire
 		(pts
+			(xy 245.11 100.33) (xy 251.46 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "65c62337-5563-4b6a-8468-7e6a40b60353")
+	)
+	(wire
+		(pts
 			(xy 121.02 179.07) (xy 121.02 163.83)
 		)
 		(stroke
@@ -9461,33 +9652,13 @@
 	)
 	(wire
 		(pts
-			(xy 263.13 68.58) (xy 268.21 68.58)
+			(xy 317.5 99.06) (xy 308.61 99.06)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "66629fc5-0e69-45d7-9db5-2b6a42412b07")
-	)
-	(wire
-		(pts
-			(xy 391.16 129.54) (xy 394.97 129.54)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "66b27099-8142-405a-b83a-b41e1240f7d3")
-	)
-	(wire
-		(pts
-			(xy 350.76 83.82) (xy 350.76 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "674ba335-63eb-4f43-98a4-5247e93c688a")
+		(uuid "6719188d-de75-4729-879b-89acd9a3b342")
 	)
 	(wire
 		(pts
@@ -9511,7 +9682,17 @@
 	)
 	(wire
 		(pts
-			(xy 68.58 125.73) (xy 68.58 128.27)
+			(xy 245.11 119.38) (xy 245.11 124.46)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c294e9b-ace0-4ddb-8b39-1508f49d6b68")
+	)
+	(wire
+		(pts
+			(xy 40.64 262.89) (xy 40.64 265.43)
 		)
 		(stroke
 			(width 0)
@@ -9521,13 +9702,23 @@
 	)
 	(wire
 		(pts
-			(xy 258.05 68.58) (xy 263.13 68.58)
+			(xy 40.64 255.27) (xy 40.64 250.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "6f281810-433f-4896-acd4-ad6c19bb6a64")
+		(uuid "6e86008e-cc70-49c2-9606-32dbf94a3e81")
+	)
+	(wire
+		(pts
+			(xy 246.38 119.38) (xy 245.11 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "711e538a-629d-4ed4-a1ab-cc0e4e1420af")
 	)
 	(wire
 		(pts
@@ -9541,7 +9732,37 @@
 	)
 	(wire
 		(pts
-			(xy 322.82 71.12) (xy 327.9 71.12)
+			(xy 245.11 100.33) (xy 245.11 111.76)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "747de592-0192-48db-a968-2d7851107020")
+	)
+	(wire
+		(pts
+			(xy 227.33 100.33) (xy 245.11 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74d5ab43-6a9c-4b37-9996-bfb7c5757b76")
+	)
+	(wire
+		(pts
+			(xy 227.33 97.79) (xy 227.33 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "74db1a5e-512b-4e0b-9cff-c3e0a6720c13")
+	)
+	(wire
+		(pts
+			(xy 317.5 71.12) (xy 320.04 71.12)
 		)
 		(stroke
 			(width 0)
@@ -9561,6 +9782,16 @@
 	)
 	(wire
 		(pts
+			(xy 339.09 80.01) (xy 339.09 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75dd766f-4908-4dfa-9e21-caf7903627e7")
+	)
+	(wire
+		(pts
 			(xy 34.66 176.53) (xy 29.58 176.53)
 		)
 		(stroke
@@ -9571,63 +9802,53 @@
 	)
 	(wire
 		(pts
-			(xy 391.16 71.12) (xy 401.32 71.12)
+			(xy 238.76 115.57) (xy 238.76 116.84)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "797e4b44-515c-44f2-a3a5-6fe99c76721c")
+		(uuid "7f0a1ada-2dd8-4a00-9688-440639f94468")
 	)
 	(wire
 		(pts
-			(xy 129.54 96.52) (xy 133.35 96.52)
+			(xy 351.79 99.06) (xy 351.79 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7ad21f03-fa18-4dcf-aa9d-ab572ffce894")
+		(uuid "82863ae1-2cf2-4363-bc0c-e334e433a883")
 	)
 	(wire
 		(pts
-			(xy 368.54 78.74) (xy 368.54 81.28)
+			(xy 97.79 242.57) (xy 102.87 242.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7dcb5192-28fe-46fd-a16b-ca7cb4c09c93")
+		(uuid "8496e984-e30b-4a2a-9f20-b0c0aea8c008")
 	)
 	(wire
 		(pts
-			(xy 338.06 78.74) (xy 338.06 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7ec56a40-813d-404f-bbe2-20c57aace0ce")
-	)
-	(wire
-		(pts
-			(xy 367.03 104.14) (xy 354.33 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8047d6a4-138e-4a24-a4c3-dc8e3334b20e")
-	)
-	(wire
-		(pts
-			(xy 186.93 114.3) (xy 213.6 114.3)
+			(xy 48.26 34.29) (xy 74.93 34.29)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "849f5ccd-f4a5-4cac-8800-007dafd5ea86")
+	)
+	(wire
+		(pts
+			(xy 308.61 119.38) (xy 317.5 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84e90d51-617a-4768-8c7d-f2708a672bf7")
 	)
 	(wire
 		(pts
@@ -9641,37 +9862,17 @@
 	)
 	(wire
 		(pts
-			(xy 368.54 71.12) (xy 391.16 71.12)
+			(xy 320.04 80.01) (xy 320.04 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "89b4af2d-c07f-4679-81f6-5f04c97e0841")
+		(uuid "904ecf73-35cb-4ed6-ab45-cedce367f152")
 	)
 	(wire
 		(pts
-			(xy 384.81 114.3) (xy 384.81 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a1d6206-cb89-4e44-9d3c-b3990227d028")
-	)
-	(wire
-		(pts
-			(xy 353.3 83.82) (xy 350.76 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "90930f32-bc0c-40c1-ae0b-6146f6cdb448")
-	)
-	(wire
-		(pts
-			(xy 161.29 104.14) (xy 161.29 106.68)
+			(xy 102.87 241.3) (xy 102.87 242.57)
 		)
 		(stroke
 			(width 0)
@@ -9681,7 +9882,7 @@
 	)
 	(wire
 		(pts
-			(xy 268.21 68.58) (xy 272.02 68.58)
+			(xy 267.97 67.31) (xy 271.78 67.31)
 		)
 		(stroke
 			(width 0)
@@ -9691,13 +9892,53 @@
 	)
 	(wire
 		(pts
-			(xy 398.78 109.22) (xy 398.78 111.76)
+			(xy 121.92 232.41) (xy 121.92 233.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "92e4ce35-6bf6-4100-8306-62e589869e17")
+	)
+	(wire
+		(pts
+			(xy 234.95 85.09) (xy 234.95 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "93c6f92a-b51b-4f91-b5d7-ffe3c64f0e4c")
+	)
+	(wire
+		(pts
+			(xy 317.5 118.11) (xy 317.5 119.38)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "9e853513-64c1-49c0-a74e-5bd97f8afcb7")
+	)
+	(wire
+		(pts
+			(xy 97.79 236.22) (xy 97.79 242.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9eaf6667-8aae-4d28-812a-0cd23583b51f")
+	)
+	(wire
+		(pts
+			(xy 330.2 80.01) (xy 330.2 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a399a2b3-d448-45b1-8049-0b73f9084a87")
 	)
 	(wire
 		(pts
@@ -9721,23 +9962,13 @@
 	)
 	(wire
 		(pts
-			(xy 348.22 71.12) (xy 368.54 71.12)
+			(xy 320.04 72.39) (xy 320.04 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a9fba2e4-2f59-4fac-946f-d85668bea4f1")
-	)
-	(wire
-		(pts
-			(xy 114.3 107.95) (xy 114.3 110.49)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "af1974c7-e820-486e-a3e7-a7e6d90d0c4d")
+		(uuid "a9428b00-5eef-4411-a666-569ce01dfff8")
 	)
 	(wire
 		(pts
@@ -9751,13 +9982,33 @@
 	)
 	(wire
 		(pts
-			(xy 252.97 78.74) (xy 255.51 78.74)
+			(xy 317.5 99.06) (xy 317.5 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b44266bc-7f8b-442e-aaec-51d489609e8b")
+	)
+	(wire
+		(pts
+			(xy 254 78.74) (xy 255.51 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "b6916089-a060-49da-8304-222f5ae202ff")
+	)
+	(wire
+		(pts
+			(xy 234.95 76.2) (xy 234.95 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b7752b55-d4a0-4633-b189-11c8c7e399c5")
 	)
 	(wire
 		(pts
@@ -9771,27 +10022,17 @@
 	)
 	(wire
 		(pts
-			(xy 383.54 129.54) (xy 391.16 129.54)
+			(xy 266.7 124.46) (xy 266.7 119.38)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "b9ad9d8b-7c43-44e8-9191-86a99dfcc333")
+		(uuid "ba90322d-aed1-4993-afa8-0a33aa8fff70")
 	)
 	(wire
 		(pts
-			(xy 384.81 109.22) (xy 387.35 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bb0d209c-4a25-4951-9e69-11058e1d9f95")
-	)
-	(wire
-		(pts
-			(xy 274.56 81.28) (xy 268.21 81.28)
+			(xy 274.32 81.28) (xy 267.97 81.28)
 		)
 		(stroke
 			(width 0)
@@ -9801,23 +10042,33 @@
 	)
 	(wire
 		(pts
-			(xy 282.18 81.28) (xy 289.8 81.28)
+			(xy 317.5 119.38) (xy 317.5 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb774a71-d282-411b-a2c1-a8a42c0ccca2")
+	)
+	(wire
+		(pts
+			(xy 270.51 114.3) (xy 270.51 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bd3d67af-6671-4288-96bf-c71ebe987701")
+	)
+	(wire
+		(pts
+			(xy 281.94 81.28) (xy 289.56 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "bfe3d82f-f362-4d0b-994e-5426ab06c5e2")
-	)
-	(wire
-		(pts
-			(xy 394.97 114.3) (xy 384.81 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c0ffee01-0001-4000-8000-0000000000b1")
 	)
 	(wire
 		(pts
@@ -9831,7 +10082,17 @@
 	)
 	(wire
 		(pts
-			(xy 221.22 119.38) (xy 249.16 119.38)
+			(xy 283.21 113.03) (xy 283.21 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5ee70d4-d359-41ce-8131-e6c0c6d783d9")
+	)
+	(wire
+		(pts
+			(xy 82.55 39.37) (xy 110.49 39.37)
 		)
 		(stroke
 			(width 0)
@@ -9841,17 +10102,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 99.06) (xy 151.13 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c64fcaf6-46f7-49c0-a091-f96ef5f72f41")
-	)
-	(wire
-		(pts
-			(xy 287.26 68.58) (xy 287.26 60.96)
+			(xy 287.26 67.31) (xy 287.26 60.96)
 		)
 		(stroke
 			(width 0)
@@ -9861,7 +10112,7 @@
 	)
 	(wire
 		(pts
-			(xy 391.16 137.16) (xy 391.16 139.7)
+			(xy 283.21 123.19) (xy 283.21 124.46)
 		)
 		(stroke
 			(width 0)
@@ -9871,27 +10122,7 @@
 	)
 	(wire
 		(pts
-			(xy 236.46 83.82) (xy 236.46 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce9616be-b00b-4c37-8c35-99389fa681dd")
-	)
-	(wire
-		(pts
-			(xy 348.22 81.28) (xy 353.3 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cedfd625-0b87-4ec2-978f-12322c6ff5d9")
-	)
-	(wire
-		(pts
-			(xy 327.9 71.12) (xy 338.06 71.12)
+			(xy 320.04 71.12) (xy 330.2 71.12)
 		)
 		(stroke
 			(width 0)
@@ -9901,7 +10132,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 93.98) (xy 156.21 93.98)
+			(xy 95.25 231.14) (xy 101.6 231.14)
 		)
 		(stroke
 			(width 0)
@@ -9911,7 +10142,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 93.98) (xy 114.3 100.33)
+			(xy 67.31 231.14) (xy 67.31 233.68)
 		)
 		(stroke
 			(width 0)
@@ -9921,13 +10152,13 @@
 	)
 	(wire
 		(pts
-			(xy 384.81 104.14) (xy 388.62 104.14)
+			(xy 266.7 119.38) (xy 264.16 119.38)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "d57febec-3a7a-4ad6-b129-954ae86b4ad0")
+		(uuid "db27e706-6c37-4a83-9c54-d07b03439bbc")
 	)
 	(wire
 		(pts
@@ -9941,7 +10172,17 @@
 	)
 	(wire
 		(pts
-			(xy 73.66 93.98) (xy 66.04 93.98)
+			(xy 276.86 114.3) (xy 276.86 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dd9e1c17-f2b7-453f-bd41-572faa46dd0d")
+	)
+	(wire
+		(pts
+			(xy 45.72 231.14) (xy 38.1 231.14)
 		)
 		(stroke
 			(width 0)
@@ -9951,17 +10192,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 118.11) (xy 129.54 96.52)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e52409d4-2fef-4bd9-90f3-aad9ad8e5219")
-	)
-	(wire
-		(pts
-			(xy 252.97 76.2) (xy 258.05 76.2)
+			(xy 254 76.2) (xy 257.81 76.2)
 		)
 		(stroke
 			(width 0)
@@ -9971,7 +10202,7 @@
 	)
 	(wire
 		(pts
-			(xy 284.72 68.58) (xy 287.26 68.58)
+			(xy 284.48 67.31) (xy 287.26 67.31)
 		)
 		(stroke
 			(width 0)
@@ -9981,7 +10212,7 @@
 	)
 	(wire
 		(pts
-			(xy 268.21 81.28) (xy 268.21 68.58)
+			(xy 267.97 81.28) (xy 267.97 67.31)
 		)
 		(stroke
 			(width 0)
@@ -9991,33 +10222,23 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 93.98) (xy 133.35 93.98)
+			(xy 283.21 114.3) (xy 283.21 115.57)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "edfa01cb-ec7c-4a7d-a9fc-3cf5e97e6ff1")
+		(uuid "ed9352a4-5054-423b-a564-9ff15bc6c1a9")
 	)
 	(wire
 		(pts
-			(xy 361.95 111.76) (xy 361.95 96.52)
+			(xy 270.51 114.3) (xy 276.86 114.3)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ee0a1f48-d6b6-41d2-bb75-74ba29bb272c")
-	)
-	(wire
-		(pts
-			(xy 289.8 71.12) (xy 292.34 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f07c42d3-4878-47a7-abf4-9ec5d55cab18")
+		(uuid "ef9f6d19-7938-4636-b85a-837f6e9c13d5")
 	)
 	(wire
 		(pts
@@ -10031,17 +10252,7 @@
 	)
 	(wire
 		(pts
-			(xy 348.22 78.74) (xy 348.22 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f26891f4-4285-4489-a576-1421b056c64e")
-	)
-	(wire
-		(pts
-			(xy 236.46 76.2) (xy 240.27 76.2)
+			(xy 231.38 76.2) (xy 241.3 76.2)
 		)
 		(stroke
 			(width 0)
@@ -10051,17 +10262,27 @@
 	)
 	(wire
 		(pts
-			(xy 391.16 101.6) (xy 398.78 101.6)
+			(xy 289.56 71.12) (xy 292.34 71.12)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f7102437-c075-4e47-9419-fc78f1ea7053")
+		(uuid "fe3837e4-88d2-4b72-9250-7fe2a23d7871")
 	)
 	(wire
 		(pts
-			(xy 384.81 106.68) (xy 387.35 106.68)
+			(xy 308.61 99.06) (xy 308.61 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fe4c692a-aa96-413b-9c1c-5f12da4ab7ba")
+	)
+	(wire
+		(pts
+			(xy 264.16 116.84) (xy 270.51 116.84)
 		)
 		(stroke
 			(width 0)
@@ -10071,7 +10292,7 @@
 	)
 	(wire
 		(pts
-			(xy 289.8 81.28) (xy 289.8 71.12)
+			(xy 289.56 81.28) (xy 289.56 71.12)
 		)
 		(stroke
 			(width 0)
@@ -10080,7 +10301,7 @@
 		(uuid "ffaffcc8-69e0-440b-8a2f-d1222dc89fe5")
 	)
 	(label "VPW_BUS_WAKE"
-		(at 178.04 119.38 180)
+		(at 39.37 39.37 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10089,18 +10310,8 @@
 		)
 		(uuid "253a0ea3-53a8-4be1-827b-113858d04271")
 	)
-	(label "WAKE_DIV"
-		(at 81.28 93.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "388cbd9b-8764-4ce5-96b9-d321eeeead29")
-	)
 	(label "RX_SENSE"
-		(at 394.97 101.6 0)
+		(at 264.16 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10109,28 +10320,8 @@
 		)
 		(uuid "3cff529e-36b9-4c38-a216-a54c6eb325da")
 	)
-	(label "RX_REF"
-		(at 394.97 129.54 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3e286f94-b0aa-4ce5-83e5-15d7e4fc2cc9")
-	)
-	(label "VPW_DRV"
-		(at 289.8 81.28 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "60a28742-d691-43b8-bac8-4b092ef3a11e")
-	)
 	(label "WAKE_IN"
-		(at 114.3 93.98 0)
+		(at 67.31 231.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10140,7 +10331,7 @@
 		(uuid "66fe0487-69eb-46d6-a7d8-b77870658453")
 	)
 	(label "VPW_BUS_WAKE"
-		(at 156.21 93.98 0)
+		(at 101.6 231.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10150,7 +10341,7 @@
 		(uuid "834696c3-fa23-4ef3-b693-735ac9446456")
 	)
 	(label "WAKE_REF"
-		(at 78.74 118.11 0)
+		(at 50.8 250.19 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10160,7 +10351,7 @@
 		(uuid "c47d89bd-c632-41ec-841d-49728b7af9e0")
 	)
 	(label "CAN_WAKE_B"
-		(at 188.34 114.3 0)
+		(at 49.67 34.29 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10171,7 +10362,7 @@
 	)
 	(global_label "VPW_RX"
 		(shape input)
-		(at 350.52 111.76 180)
+		(at 220.98 100.33 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10181,7 +10372,7 @@
 		)
 		(uuid "046043a9-b110-4b90-9383-a3d7378f556b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 350.52 111.76 0)
+			(at 220.98 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10261,7 +10452,7 @@
 	)
 	(global_label "J1850_BUS"
 		(shape input)
-		(at 66.04 93.98 180)
+		(at 38.1 231.14 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10270,7 +10461,7 @@
 		)
 		(uuid "28724d65-4e0f-437d-ab11-ca14b39eeba6")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 66.04 93.98 0)
+			(at 38.1 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10283,7 +10474,7 @@
 	)
 	(global_label "BUS_WAKE"
 		(shape input)
-		(at 206.84 119.38 0)
+		(at 114.3 39.37 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10293,7 +10484,7 @@
 		)
 		(uuid "79451771-cb5d-4119-be00-df350775128b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 206.84 119.38 0)
+			(at 114.3 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10306,7 +10497,7 @@
 	)
 	(global_label "J1850_BUS"
 		(shape input)
-		(at 401.32 71.12 0)
+		(at 359.41 71.12 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -10315,7 +10506,7 @@
 		)
 		(uuid "935ab0af-16bd-474f-ba6b-6066bc7fc400")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 401.32 71.12 0)
+			(at 359.41 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10351,7 +10542,7 @@
 	)
 	(global_label "CAN_RX"
 		(shape input)
-		(at 170.42 114.3 180)
+		(at 31.75 34.29 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -10361,7 +10552,7 @@
 		)
 		(uuid "b5e62c26-95a1-44ba-aa1b-d5f2ca53e0da")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 170.42 114.3 0)
+			(at 31.75 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10664,7 +10855,7 @@
 	)
 	(symbol
 		(lib_id "J2C:P8V0")
-		(at 359.41 106.68 0)
+		(at 238.76 115.57 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10674,7 +10865,7 @@
 		(dnp no)
 		(uuid "01668e8b-2d52-4046-a0f0-757db9699565")
 		(property "Reference" "#PWR066"
-			(at 359.41 106.68 0)
+			(at 238.76 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10685,7 +10876,7 @@
 			)
 		)
 		(property "Value" "8V0"
-			(at 359.41 103.12 0)
+			(at 238.76 112.01 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10695,7 +10886,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 359.41 106.68 0)
+			(at 238.76 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10706,7 +10897,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 359.41 106.68 0)
+			(at 238.76 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10717,7 +10908,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 359.41 106.68 0)
+			(at 238.76 115.57 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10741,7 +10932,7 @@
 	)
 	(symbol
 		(lib_id "J2C:R_V")
-		(at 391.16 125.73 0)
+		(at 283.21 109.22 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10751,7 +10942,7 @@
 		(dnp no)
 		(uuid "04f32c20-ffc6-4c39-b50a-4f986ccb4b5b")
 		(property "Reference" "R32"
-			(at 393.19 125.09 0)
+			(at 285.24 108.58 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10762,7 +10953,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 393.19 127.64 0)
+			(at 285.24 111.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10773,7 +10964,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 391.16 125.73 0)
+			(at 283.21 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10784,7 +10975,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C25804"
-			(at 391.16 125.73 0)
+			(at 283.21 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10795,7 +10986,7 @@
 			)
 		)
 		(property "Description" "1% - threshold ref 1.185V, from 3V3_SW"
-			(at 391.16 125.73 0)
+			(at 283.21 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10806,7 +10997,7 @@
 			)
 		)
 		(property "MPN" "10k"
-			(at 391.16 125.73 0)
+			(at 283.21 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10817,7 +11008,7 @@
 			)
 		)
 		(property "LCSC" "C25804"
-			(at 391.16 125.73 0)
+			(at 283.21 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10828,7 +11019,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25804"
-			(at 391.16 125.73 0)
+			(at 283.21 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11044,7 +11235,7 @@
 	)
 	(symbol
 		(lib_id "J2C:C_V")
-		(at 359.41 110.49 0)
+		(at 238.76 120.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11054,7 +11245,7 @@
 		(dnp no)
 		(uuid "13438545-d56d-4fd9-b819-7acbc624a4db")
 		(property "Reference" "C26"
-			(at 361.44 109.86 0)
+			(at 232.664 120.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11065,7 +11256,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 361.44 112.39 0)
+			(at 232.156 123.698 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11076,7 +11267,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 359.41 110.49 0)
+			(at 238.76 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11087,7 +11278,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C14663"
-			(at 359.41 110.49 0)
+			(at 238.76 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11098,7 +11289,7 @@
 			)
 		)
 		(property "Description" "X7R - LM393 VCC"
-			(at 359.41 110.49 0)
+			(at 238.76 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11109,7 +11300,7 @@
 			)
 		)
 		(property "MPN" "100nF"
-			(at 359.41 110.49 0)
+			(at 238.76 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11120,7 +11311,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 359.41 110.49 0)
+			(at 238.76 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11131,7 +11322,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C14663"
-			(at 359.41 110.49 0)
+			(at 238.76 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11158,7 +11349,7 @@
 	)
 	(symbol
 		(lib_id "J2C:R_V")
-		(at 391.16 133.35 0)
+		(at 283.21 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11168,7 +11359,7 @@
 		(dnp no)
 		(uuid "139c2f5d-b273-4965-9270-cb368e6f9c44")
 		(property "Reference" "R33"
-			(at 393.19 132.72 0)
+			(at 285.24 118.75 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11179,7 +11370,7 @@
 			)
 		)
 		(property "Value" "5.6k"
-			(at 393.19 135.25 0)
+			(at 285.24 121.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11190,7 +11381,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 391.16 133.35 0)
+			(at 283.21 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11201,7 +11392,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C23189"
-			(at 391.16 133.35 0)
+			(at 283.21 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11212,7 +11403,7 @@
 			)
 		)
 		(property "Description" "1%"
-			(at 391.16 133.35 0)
+			(at 283.21 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11223,7 +11414,7 @@
 			)
 		)
 		(property "MPN" "5.6k"
-			(at 391.16 133.35 0)
+			(at 283.21 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11234,7 +11425,7 @@
 			)
 		)
 		(property "LCSC" "C23189"
-			(at 391.16 133.35 0)
+			(at 283.21 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11245,7 +11436,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C23189"
-			(at 391.16 133.35 0)
+			(at 283.21 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11349,7 +11540,7 @@
 	)
 	(symbol
 		(lib_id "J2C:GND")
-		(at 58.42 135.89 0)
+		(at 30.48 265.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11359,7 +11550,7 @@
 		(dnp no)
 		(uuid "17dad61c-46eb-4eae-bc27-c40ce8f6bd1c")
 		(property "Reference" "#PWR019"
-			(at 58.42 135.89 0)
+			(at 30.48 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11370,7 +11561,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 58.42 139.7 0)
+			(at 30.48 269.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11380,7 +11571,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 135.89 0)
+			(at 30.48 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11391,7 +11582,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 135.89 0)
+			(at 30.48 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11402,7 +11593,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 58.42 135.89 0)
+			(at 30.48 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11425,122 +11616,8 @@
 		)
 	)
 	(symbol
-		(lib_id "J2C:CONN_2")
-		(at 359.65 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "17e870de-4237-4475-b7c2-2ab690454f0a")
-		(property "Reference" "JP2"
-			(at 355.84 77.47 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BENCH"
-			(at 355.84 88.9 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical"
-			(at 359.65 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C27543"
-			(at 359.65 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "jumper ON only when bench testing without a vehicle"
-			(at 359.65 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "BENCH"
-			(at 359.65 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C27543"
-			(at 359.65 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" "https://jlcpcb.com/partdetail/C27543"
-			(at 359.65 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "704d66e0-3d2d-4792-bcbe-cdf00ba20567")
-		)
-		(pin "2"
-			(uuid "7758d877-9625-4cfa-98cc-8455787d1ebd")
-		)
-		(instances
-			(project "J1850_CAN_Bridge"
-				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/a9d62f18-7c33-4e80-b1d4-6f8e0c2a4b02"
-					(reference "JP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "J2C:GND")
-		(at 327.9 81.28 0)
+		(at 320.04 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11550,7 +11627,7 @@
 		(dnp no)
 		(uuid "18de9330-882d-43a8-aac8-b4f479b4364b")
 		(property "Reference" "#PWR054"
-			(at 327.9 81.28 0)
+			(at 320.04 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11561,7 +11638,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 327.9 85.09 0)
+			(at 320.04 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11571,7 +11648,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 327.9 81.28 0)
+			(at 320.04 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11582,7 +11659,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 327.9 81.28 0)
+			(at 320.04 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11593,7 +11670,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 327.9 81.28 0)
+			(at 320.04 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11808,7 +11885,7 @@
 	)
 	(symbol
 		(lib_id "J2C:NPN")
-		(at 246.62 78.74 0)
+		(at 247.65 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11818,7 +11895,7 @@
 		(dnp no)
 		(uuid "1ce5b8b2-d702-4c20-b06b-8180459dc51d")
 		(property "Reference" "Q1"
-			(at 242.81 72.39 0)
+			(at 243.84 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11829,7 +11906,7 @@
 			)
 		)
 		(property "Value" "MMBT3904"
-			(at 242.81 83.82 0)
+			(at 243.84 83.82 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11840,7 +11917,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 246.62 78.74 0)
+			(at 247.65 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11851,7 +11928,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C426835"
-			(at 246.62 78.74 0)
+			(at 247.65 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11862,7 +11939,7 @@
 			)
 		)
 		(property "Description" "MMBT3904 NPN"
-			(at 246.62 78.74 0)
+			(at 247.65 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11873,7 +11950,7 @@
 			)
 		)
 		(property "MPN" "MMBT3904"
-			(at 246.62 78.74 0)
+			(at 247.65 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11884,7 +11961,7 @@
 			)
 		)
 		(property "LCSC" "C426835"
-			(at 246.62 78.74 0)
+			(at 247.65 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11895,7 +11972,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C426835"
-			(at 246.62 78.74 0)
+			(at 247.65 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12039,7 +12116,7 @@
 	)
 	(symbol
 		(lib_id "J2C:R_H")
-		(at 77.47 93.98 0)
+		(at 49.53 231.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12049,7 +12126,7 @@
 		(dnp no)
 		(uuid "20d63801-e4f7-433b-bef5-59a943aad133")
 		(property "Reference" "R53"
-			(at 77.47 91.694 0)
+			(at 49.53 228.854 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12059,7 +12136,7 @@
 			)
 		)
 		(property "Value" "470k"
-			(at 77.47 96.774 0)
+			(at 49.53 233.934 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12069,7 +12146,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 77.47 93.98 0)
+			(at 49.53 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12080,7 +12157,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C23178"
-			(at 77.47 93.98 0)
+			(at 49.53 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12091,7 +12168,7 @@
 			)
 		)
 		(property "Description" "wake divider, series with R54"
-			(at 77.47 93.98 0)
+			(at 49.53 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12102,7 +12179,7 @@
 			)
 		)
 		(property "MPN" "470k"
-			(at 77.47 93.98 0)
+			(at 49.53 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12113,7 +12190,7 @@
 			)
 		)
 		(property "LCSC" "C23178"
-			(at 77.47 93.98 0)
+			(at 49.53 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12124,7 +12201,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C23178"
-			(at 77.47 93.98 0)
+			(at 49.53 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12151,7 +12228,7 @@
 	)
 	(symbol
 		(lib_id "J2C:R_V")
-		(at 236.46 80.01 0)
+		(at 234.95 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12161,7 +12238,7 @@
 		(dnp no)
 		(uuid "24ac3432-aa8a-48e0-acad-1b835ebfde4e")
 		(property "Reference" "R25"
-			(at 238.492 79.375 0)
+			(at 236.982 80.645 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12172,7 +12249,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 238.492 81.915 0)
+			(at 236.982 83.185 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12183,7 +12260,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 236.46 80.01 0)
+			(at 234.95 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12194,7 +12271,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C25803"
-			(at 236.46 80.01 0)
+			(at 234.95 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12205,7 +12282,7 @@
 			)
 		)
 		(property "Description" "driver off while MCU in reset"
-			(at 236.46 80.01 0)
+			(at 234.95 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12216,7 +12293,7 @@
 			)
 		)
 		(property "MPN" "100k"
-			(at 236.46 80.01 0)
+			(at 234.95 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12227,7 +12304,7 @@
 			)
 		)
 		(property "LCSC" "C25803"
-			(at 236.46 80.01 0)
+			(at 234.95 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12238,7 +12315,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25803"
-			(at 236.46 80.01 0)
+			(at 234.95 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12265,7 +12342,7 @@
 	)
 	(symbol
 		(lib_id "J2C:GND")
-		(at 338.06 81.28 0)
+		(at 330.2 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12275,7 +12352,7 @@
 		(dnp no)
 		(uuid "24d5fa3b-ba85-457e-ac67-7cc2347f1cbe")
 		(property "Reference" "#PWR055"
-			(at 338.06 81.28 0)
+			(at 330.2 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12286,7 +12363,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 338.06 85.09 0)
+			(at 330.2 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12296,7 +12373,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 338.06 81.28 0)
+			(at 330.2 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12307,7 +12384,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 338.06 81.28 0)
+			(at 330.2 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12318,7 +12395,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 338.06 81.28 0)
+			(at 330.2 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12342,7 +12419,7 @@
 	)
 	(symbol
 		(lib_id "J2C:C_V")
-		(at 398.78 105.41 0)
+		(at 317.5 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12352,7 +12429,7 @@
 		(dnp no)
 		(uuid "2b882e32-ab59-4c03-ba12-15b950aabd57")
 		(property "Reference" "C24"
-			(at 400.81 104.78 0)
+			(at 319.53 113.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12363,7 +12440,7 @@
 			)
 		)
 		(property "Value" "100pF"
-			(at 400.81 107.31 0)
+			(at 319.53 116.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12374,7 +12451,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 398.78 105.41 0)
+			(at 317.5 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12385,7 +12462,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C14858"
-			(at 398.78 105.41 0)
+			(at 317.5 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12396,7 +12473,7 @@
 			)
 		)
 		(property "Description" "C0G - noise filter"
-			(at 398.78 105.41 0)
+			(at 317.5 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12407,7 +12484,7 @@
 			)
 		)
 		(property "MPN" "100pF"
-			(at 398.78 105.41 0)
+			(at 317.5 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12418,7 +12495,7 @@
 			)
 		)
 		(property "LCSC" "C14858"
-			(at 398.78 105.41 0)
+			(at 317.5 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12429,7 +12506,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C14858"
-			(at 398.78 105.41 0)
+			(at 317.5 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12456,7 +12533,7 @@
 	)
 	(symbol
 		(lib_id "J2C:GND")
-		(at 233.92 127 0)
+		(at 95.25 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12466,7 +12543,7 @@
 		(dnp no)
 		(uuid "2bd5d4b5-ba31-4e5d-84c3-3a1190956cc6")
 		(property "Reference" "#PWR095"
-			(at 233.92 127 0)
+			(at 95.25 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12477,7 +12554,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 233.92 130.84 0)
+			(at 95.25 50.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12487,7 +12564,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 233.92 127 0)
+			(at 95.25 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12498,7 +12575,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 233.92 127 0)
+			(at 95.25 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12509,7 +12586,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 233.92 127 0)
+			(at 95.25 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12533,7 +12610,7 @@
 	)
 	(symbol
 		(lib_id "J2C:PNP")
-		(at 278.37 71.12 0)
+		(at 278.13 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12543,7 +12620,7 @@
 		(dnp no)
 		(uuid "2be829de-9577-4411-a27e-52c1b70a48b2")
 		(property "Reference" "Q2"
-			(at 274.56 64.77 0)
+			(at 274.32 63.5 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12554,7 +12631,7 @@
 			)
 		)
 		(property "Value" "BCP53-16"
-			(at 274.56 76.2 0)
+			(at 274.32 74.422 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12565,7 +12642,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-			(at 278.37 71.12 0)
+			(at 278.13 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12576,7 +12653,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C85085"
-			(at 278.37 71.12 0)
+			(at 278.13 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12587,7 +12664,7 @@
 			)
 		)
 		(property "Description" "BCP53-16 PNP 1A, SOT-223 (tab = C)"
-			(at 278.37 71.12 0)
+			(at 278.13 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12598,7 +12675,7 @@
 			)
 		)
 		(property "MPN" "BCP53-16"
-			(at 278.37 71.12 0)
+			(at 278.13 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12609,7 +12686,7 @@
 			)
 		)
 		(property "LCSC" "C85085"
-			(at 278.37 71.12 0)
+			(at 278.13 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12620,7 +12697,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C85085"
-			(at 278.37 71.12 0)
+			(at 278.13 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12650,7 +12727,7 @@
 	)
 	(symbol
 		(lib_id "J2C:P3V3")
-		(at 176.53 96.52 0)
+		(at 121.92 232.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12660,7 +12737,7 @@
 		(dnp no)
 		(uuid "3145c489-9657-4454-a5c8-11fbe21798fd")
 		(property "Reference" "#PWR021"
-			(at 176.53 96.52 0)
+			(at 121.92 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12671,7 +12748,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 176.53 92.964 0)
+			(at 121.92 228.854 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12681,7 +12758,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 176.53 96.52 0)
+			(at 121.92 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12692,7 +12769,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 176.53 96.52 0)
+			(at 121.92 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12703,7 +12780,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 176.53 96.52 0)
+			(at 121.92 232.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12841,7 +12918,7 @@
 	)
 	(symbol
 		(lib_id "J2C:R_V")
-		(at 338.06 74.93 0)
+		(at 330.2 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12851,7 +12928,7 @@
 		(dnp no)
 		(uuid "3c499d79-fbc9-4823-8145-4c0580305656")
 		(property "Reference" "R29"
-			(at 340.092 74.295 0)
+			(at 332.232 75.565 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12862,7 +12939,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 340.092 76.835 0)
+			(at 332.232 78.105 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12873,7 +12950,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 338.06 74.93 0)
+			(at 330.2 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12884,7 +12961,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C25804"
-			(at 338.06 74.93 0)
+			(at 330.2 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12895,7 +12972,7 @@
 			)
 		)
 		(property "Description" "node load resistor"
-			(at 338.06 74.93 0)
+			(at 330.2 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12906,7 +12983,7 @@
 			)
 		)
 		(property "MPN" "10k"
-			(at 338.06 74.93 0)
+			(at 330.2 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12917,7 +12994,7 @@
 			)
 		)
 		(property "LCSC" "C25804"
-			(at 338.06 74.93 0)
+			(at 330.2 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12928,7 +13005,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25804"
-			(at 338.06 74.93 0)
+			(at 330.2 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13032,7 +13109,7 @@
 	)
 	(symbol
 		(lib_id "J2C:R_H")
-		(at 183.12 114.3 0)
+		(at 44.45 34.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13042,7 +13119,7 @@
 		(dnp no)
 		(uuid "42acba4f-1472-4ce5-980e-47c1c14e5e8b")
 		(property "Reference" "R64"
-			(at 183.12 111.54 0)
+			(at 44.45 31.53 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13052,7 +13129,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 183.12 117.34 0)
+			(at 44.45 37.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13062,7 +13139,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 183.12 114.3 0)
+			(at 44.45 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13073,7 +13150,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C25804"
-			(at 183.12 114.3 0)
+			(at 44.45 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13084,7 +13161,7 @@
 			)
 		)
 		(property "Description" "option: remove to leave BUS_WAKE as VPW-only"
-			(at 183.12 114.3 0)
+			(at 44.45 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13095,7 +13172,7 @@
 			)
 		)
 		(property "MPN" "10k"
-			(at 183.12 114.3 0)
+			(at 44.45 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13106,7 +13183,7 @@
 			)
 		)
 		(property "LCSC" "C25804"
-			(at 183.12 114.3 0)
+			(at 44.45 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13117,7 +13194,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25804"
-			(at 183.12 114.3 0)
+			(at 44.45 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13144,7 +13221,7 @@
 	)
 	(symbol
 		(lib_id "J2C:R_V")
-		(at 114.3 104.14 0)
+		(at 67.31 237.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13154,7 +13231,7 @@
 		(dnp no)
 		(uuid "44198702-276e-4d54-8a21-728ed149ab6c")
 		(property "Reference" "R55"
-			(at 116.332 103.505 0)
+			(at 69.342 236.855 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13165,7 +13242,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 116.332 106.045 0)
+			(at 69.342 239.395 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13176,7 +13253,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 114.3 104.14 0)
+			(at 67.31 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13187,7 +13264,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C25803"
-			(at 114.3 104.14 0)
+			(at 67.31 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13198,7 +13275,7 @@
 			)
 		)
 		(property "Description" "wake divider bottom. Trip = 0.579*670/100 = 3.88V on the bus"
-			(at 114.3 104.14 0)
+			(at 67.31 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13209,7 +13286,7 @@
 			)
 		)
 		(property "MPN" "100k"
-			(at 114.3 104.14 0)
+			(at 67.31 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13220,7 +13297,7 @@
 			)
 		)
 		(property "LCSC" "C25803"
-			(at 114.3 104.14 0)
+			(at 67.31 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13231,7 +13308,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25803"
-			(at 114.3 104.14 0)
+			(at 67.31 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13258,7 +13335,7 @@
 	)
 	(symbol
 		(lib_id "J2C:R_V")
-		(at 205.98 110.49 0)
+		(at 67.31 30.48 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13268,7 +13345,7 @@
 		(dnp no)
 		(uuid "446115c3-f1e6-41c9-b5a5-6198cb12f46f")
 		(property "Reference" "R66"
-			(at 208.24 109.34 0)
+			(at 69.57 29.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13279,7 +13356,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 208.24 111.94 0)
+			(at 69.57 31.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13290,7 +13367,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 205.98 110.49 0)
+			(at 67.31 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13301,7 +13378,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C25803"
-			(at 205.98 110.49 0)
+			(at 67.31 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13312,7 +13389,7 @@
 			)
 		)
 		(property "Description" "holds Q7 off while RXD is high, and if R64 is removed"
-			(at 205.98 110.49 0)
+			(at 67.31 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13323,7 +13400,7 @@
 			)
 		)
 		(property "MPN" "100k"
-			(at 205.98 110.49 0)
+			(at 67.31 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13334,7 +13411,7 @@
 			)
 		)
 		(property "LCSC" "C25803"
-			(at 205.98 110.49 0)
+			(at 67.31 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13345,7 +13422,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25803"
-			(at 205.98 110.49 0)
+			(at 67.31 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13372,7 +13449,7 @@
 	)
 	(symbol
 		(lib_id "J2C:GND")
-		(at 114.3 110.49 0)
+		(at 67.31 243.84 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13382,7 +13459,7 @@
 		(dnp no)
 		(uuid "4ed28856-4143-456e-977c-cc35248f5d4d")
 		(property "Reference" "#PWR017"
-			(at 114.3 110.49 0)
+			(at 67.31 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13393,7 +13470,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 114.3 114.3 0)
+			(at 67.31 247.65 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13403,7 +13480,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 114.3 110.49 0)
+			(at 67.31 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13414,7 +13491,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 114.3 110.49 0)
+			(at 67.31 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13425,7 +13502,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 114.3 110.49 0)
+			(at 67.31 243.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13449,7 +13526,7 @@
 	)
 	(symbol
 		(lib_id "J2C:R_H")
-		(at 100.33 93.98 0)
+		(at 60.96 231.14 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13459,7 +13536,7 @@
 		(dnp no)
 		(uuid "54a85a45-3fe7-425b-910f-f6d7ead58437")
 		(property "Reference" "R54"
-			(at 100.33 91.694 0)
+			(at 60.96 228.854 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13469,7 +13546,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 100.33 96.774 0)
+			(at 60.96 233.934 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13479,7 +13556,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 100.33 93.98 0)
+			(at 60.96 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13490,7 +13567,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C25803"
-			(at 100.33 93.98 0)
+			(at 60.96 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13501,7 +13578,7 @@
 			)
 		)
 		(property "Description" "wake divider"
-			(at 100.33 93.98 0)
+			(at 60.96 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13512,7 +13589,7 @@
 			)
 		)
 		(property "MPN" "100k"
-			(at 100.33 93.98 0)
+			(at 60.96 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13523,7 +13600,7 @@
 			)
 		)
 		(property "LCSC" "C25803"
-			(at 100.33 93.98 0)
+			(at 60.96 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13534,7 +13611,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25803"
-			(at 100.33 93.98 0)
+			(at 60.96 231.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13637,85 +13714,8 @@
 		)
 	)
 	(symbol
-		(lib_id "J2C:GND")
-		(at 161.29 106.68 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5d76c706-e944-462f-9690-25971b51139e")
-		(property "Reference" "#PWR022"
-			(at 161.29 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 161.29 110.49 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 161.29 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 161.29 106.68 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "13ca4895-c09e-4f6a-8ca0-0d0d7bc2df19")
-		)
-		(instances
-			(project "J1850_CAN_Bridge"
-				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/a9d62f18-7c33-4e80-b1d4-6f8e0c2a4b02"
-					(reference "#PWR022")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "J2C:P3V3")
-		(at 350.52 104.14 0)
+		(at 227.33 90.17 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13725,7 +13725,7 @@
 		(dnp no)
 		(uuid "62612fdc-5f2d-49dc-aa38-d1cd44b2f8d3")
 		(property "Reference" "#PWR061"
-			(at 350.52 104.14 0)
+			(at 227.33 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13736,7 +13736,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 350.52 100.58 0)
+			(at 227.33 86.61 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13746,7 +13746,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 350.52 104.14 0)
+			(at 227.33 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13757,7 +13757,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 350.52 104.14 0)
+			(at 227.33 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13768,7 +13768,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 350.52 104.14 0)
+			(at 227.33 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13792,7 +13792,7 @@
 	)
 	(symbol
 		(lib_id "J2C:C_V")
-		(at 161.29 100.33 0)
+		(at 102.87 237.49 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13802,7 +13802,7 @@
 		(dnp no)
 		(uuid "65b7e021-8c4a-4601-ac4b-fd24068105d9")
 		(property "Reference" "C32"
-			(at 163.322 99.695 0)
+			(at 104.902 236.855 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13813,7 +13813,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 163.322 102.235 0)
+			(at 104.902 239.395 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13824,7 +13824,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 161.29 100.33 0)
+			(at 102.87 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13835,7 +13835,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C14663"
-			(at 161.29 100.33 0)
+			(at 102.87 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13846,7 +13846,7 @@
 			)
 		)
 		(property "Description" "X7R - wake comparator supply"
-			(at 161.29 100.33 0)
+			(at 102.87 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13857,7 +13857,7 @@
 			)
 		)
 		(property "MPN" "100nF"
-			(at 161.29 100.33 0)
+			(at 102.87 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13868,7 +13868,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 161.29 100.33 0)
+			(at 102.87 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13879,7 +13879,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C14663"
-			(at 161.29 100.33 0)
+			(at 102.87 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13906,7 +13906,8 @@
 	)
 	(symbol
 		(lib_id "J2C:LM393")
-		(at 375.92 106.68 180)
+		(at 255.27 116.84 0)
+		(mirror y)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13916,7 +13917,7 @@
 		(dnp no)
 		(uuid "65dddd46-688d-4cc4-8bb4-045f24fef861")
 		(property "Reference" "U10"
-			(at 383.54 99.06 0)
+			(at 252.73 108.204 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13927,7 +13928,7 @@
 			)
 		)
 		(property "Value" "LM393"
-			(at 383.54 114.3 0)
+			(at 258.318 123.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13938,7 +13939,7 @@
 			)
 		)
 		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
-			(at 375.92 106.68 0)
+			(at 255.27 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13949,7 +13950,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C67470"
-			(at 375.92 106.68 0)
+			(at 255.27 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13960,7 +13961,7 @@
 			)
 		)
 		(property "Description" "LM393DR dual comparator (half 2 unused, tied off)"
-			(at 375.92 106.68 0)
+			(at 255.27 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13971,7 +13972,7 @@
 			)
 		)
 		(property "MPN" "LM393"
-			(at 375.92 106.68 0)
+			(at 255.27 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13982,7 +13983,7 @@
 			)
 		)
 		(property "LCSC" "C67470"
-			(at 375.92 106.68 0)
+			(at 255.27 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13993,7 +13994,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C67470"
-			(at 375.92 106.68 0)
+			(at 255.27 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14038,7 +14039,7 @@
 	)
 	(symbol
 		(lib_id "J2C:GND")
-		(at 359.41 114.3 0)
+		(at 238.76 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14048,7 +14049,7 @@
 		(dnp no)
 		(uuid "69d2a88d-c9c8-498f-9b0a-0167e1eeb24a")
 		(property "Reference" "#PWR067"
-			(at 359.41 114.3 0)
+			(at 238.76 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14059,7 +14060,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 359.41 118.11 0)
+			(at 238.76 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14069,7 +14070,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 359.41 114.3 0)
+			(at 238.76 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14080,7 +14081,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 359.41 114.3 0)
+			(at 238.76 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14091,7 +14092,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 359.41 114.3 0)
+			(at 238.76 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14115,7 +14116,7 @@
 	)
 	(symbol
 		(lib_id "J2C:GND")
-		(at 368.54 81.28 0)
+		(at 339.09 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14125,7 +14126,7 @@
 		(dnp no)
 		(uuid "6dd5bb02-dc30-4928-b55e-d0cea06172ab")
 		(property "Reference" "#PWR057"
-			(at 368.54 81.28 0)
+			(at 339.09 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14136,7 +14137,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 368.54 85.09 0)
+			(at 339.09 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14146,7 +14147,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 368.54 81.28 0)
+			(at 339.09 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14157,7 +14158,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 368.54 81.28 0)
+			(at 339.09 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14168,7 +14169,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 368.54 81.28 0)
+			(at 339.09 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14192,7 +14193,7 @@
 	)
 	(symbol
 		(lib_id "J2C:R_V")
-		(at 391.16 105.41 0)
+		(at 308.61 114.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14202,7 +14203,7 @@
 		(dnp no)
 		(uuid "6dd9514e-28f2-4d68-8804-901bde667eb8")
 		(property "Reference" "R31"
-			(at 393.19 104.78 0)
+			(at 310.64 113.67 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14213,7 +14214,7 @@
 			)
 		)
 		(property "Value" "15k"
-			(at 393.19 107.31 0)
+			(at 310.64 116.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14224,7 +14225,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 391.16 105.41 0)
+			(at 308.61 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14235,7 +14236,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C22809"
-			(at 391.16 105.41 0)
+			(at 308.61 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14246,7 +14247,7 @@
 			)
 		)
 		(property "Description" "1%"
-			(at 391.16 105.41 0)
+			(at 308.61 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14257,7 +14258,7 @@
 			)
 		)
 		(property "MPN" "15k"
-			(at 391.16 105.41 0)
+			(at 308.61 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14268,7 +14269,7 @@
 			)
 		)
 		(property "LCSC" "C22809"
-			(at 391.16 105.41 0)
+			(at 308.61 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14279,7 +14280,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C22809"
-			(at 391.16 105.41 0)
+			(at 308.61 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14306,7 +14307,7 @@
 	)
 	(symbol
 		(lib_id "J2C:D_HR")
-		(at 307.58 71.12 0)
+		(at 304.8 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14316,7 +14317,7 @@
 		(dnp no)
 		(uuid "7135a549-f845-4709-84ed-a6695eb7152c")
 		(property "Reference" "D10"
-			(at 307.58 68.834 0)
+			(at 304.8 68.834 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14326,7 +14327,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 307.58 73.914 0)
+			(at 304.8 73.914 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14336,7 +14337,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 307.58 71.12 0)
+			(at 304.8 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14347,7 +14348,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C81598"
-			(at 307.58 71.12 0)
+			(at 304.8 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14358,7 +14359,7 @@
 			)
 		)
 		(property "Description" "1N4148W - blocks bus->8V0 back-feed"
-			(at 307.58 71.12 0)
+			(at 304.8 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14369,7 +14370,7 @@
 			)
 		)
 		(property "MPN" "1N4148W"
-			(at 307.58 71.12 0)
+			(at 304.8 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14380,7 +14381,7 @@
 			)
 		)
 		(property "LCSC" "C81598"
-			(at 307.58 71.12 0)
+			(at 304.8 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14391,7 +14392,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C81598"
-			(at 307.58 71.12 0)
+			(at 304.8 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14418,7 +14419,7 @@
 	)
 	(symbol
 		(lib_id "J2C:TVS_V")
-		(at 368.54 74.93 0)
+		(at 339.09 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14428,7 +14429,7 @@
 		(dnp no)
 		(uuid "7a1de1aa-c1cb-442b-981a-acd7b273ac7c")
 		(property "Reference" "D11"
-			(at 370.572 74.295 0)
+			(at 341.122 75.565 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14439,7 +14440,7 @@
 			)
 		)
 		(property "Value" "SMAJ24A"
-			(at 370.572 76.835 0)
+			(at 341.122 78.105 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14450,7 +14451,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 368.54 74.93 0)
+			(at 339.09 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14461,7 +14462,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C10769"
-			(at 368.54 74.93 0)
+			(at 339.09 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14472,7 +14473,7 @@
 			)
 		)
 		(property "Description" "SMAJ24A TVS - ESD / transients"
-			(at 368.54 74.93 0)
+			(at 339.09 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14483,7 +14484,7 @@
 			)
 		)
 		(property "MPN" "SMAJ24A"
-			(at 368.54 74.93 0)
+			(at 339.09 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14494,7 +14495,7 @@
 			)
 		)
 		(property "LCSC" "C10769"
-			(at 368.54 74.93 0)
+			(at 339.09 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14505,7 +14506,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C10769"
-			(at 368.54 74.93 0)
+			(at 339.09 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14532,7 +14533,7 @@
 	)
 	(symbol
 		(lib_id "J2C:P3V3")
-		(at 205.98 106.68 0)
+		(at 67.31 26.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14542,7 +14543,7 @@
 		(dnp no)
 		(uuid "80488a70-577d-471d-9617-6fd24730cf3c")
 		(property "Reference" "#PWR094"
-			(at 205.98 106.68 0)
+			(at 67.31 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14553,7 +14554,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 205.98 102.64 0)
+			(at 67.31 22.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14563,7 +14564,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 205.98 106.68 0)
+			(at 67.31 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14574,7 +14575,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 205.98 106.68 0)
+			(at 67.31 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14585,7 +14586,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 205.98 106.68 0)
+			(at 67.31 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14609,7 +14610,7 @@
 	)
 	(symbol
 		(lib_id "J2C:R_H")
-		(at 375.92 96.52 0)
+		(at 255.27 100.33 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14619,7 +14620,7 @@
 		(dnp no)
 		(uuid "807e0008-e25c-46dd-a21e-3f95983f22a7")
 		(property "Reference" "R35"
-			(at 375.92 94.23 0)
+			(at 255.27 98.04 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14629,7 +14630,7 @@
 			)
 		)
 		(property "Value" "470k"
-			(at 375.92 99.31 0)
+			(at 255.27 103.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14639,7 +14640,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 375.92 96.52 0)
+			(at 255.27 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14650,7 +14651,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C23178"
-			(at 375.92 96.52 0)
+			(at 255.27 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14661,7 +14662,7 @@
 			)
 		)
 		(property "Description" "hysteresis (~0.2V at bus)"
-			(at 375.92 96.52 0)
+			(at 255.27 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14672,7 +14673,7 @@
 			)
 		)
 		(property "MPN" "470k"
-			(at 375.92 96.52 0)
+			(at 255.27 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14683,7 +14684,7 @@
 			)
 		)
 		(property "LCSC" "C23178"
-			(at 375.92 96.52 0)
+			(at 255.27 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14694,7 +14695,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C23178"
-			(at 375.92 96.52 0)
+			(at 255.27 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14833,7 +14834,7 @@
 	)
 	(symbol
 		(lib_id "J2C:GND")
-		(at 68.58 128.27 0)
+		(at 40.64 265.43 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14843,7 +14844,7 @@
 		(dnp no)
 		(uuid "83dec1d1-6fef-4133-bcff-ee85498c3c1b")
 		(property "Reference" "#PWR020"
-			(at 68.58 128.27 0)
+			(at 40.64 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14854,7 +14855,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 68.58 132.08 0)
+			(at 40.64 269.24 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14864,7 +14865,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 68.58 128.27 0)
+			(at 40.64 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14875,7 +14876,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 68.58 128.27 0)
+			(at 40.64 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14886,7 +14887,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 68.58 128.27 0)
+			(at 40.64 265.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14910,7 +14911,7 @@
 	)
 	(symbol
 		(lib_id "J2C:P3V3")
-		(at 223.76 106.68 0)
+		(at 85.09 26.67 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -14920,7 +14921,7 @@
 		(dnp no)
 		(uuid "857f44c2-c8d7-4293-a345-80f59166fc9f")
 		(property "Reference" "#PWR093"
-			(at 223.76 106.68 0)
+			(at 85.09 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14931,7 +14932,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 223.76 102.64 0)
+			(at 85.09 22.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14941,7 +14942,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 223.76 106.68 0)
+			(at 85.09 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14952,7 +14953,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 223.76 106.68 0)
+			(at 85.09 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14963,7 +14964,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 223.76 106.68 0)
+			(at 85.09 26.67 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15064,7 +15065,7 @@
 	)
 	(symbol
 		(lib_id "J2C:R_VR")
-		(at 258.05 72.39 0)
+		(at 257.81 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15074,7 +15075,7 @@
 		(dnp no)
 		(uuid "909bba30-ea52-4246-b209-fe0676f5ea4d")
 		(property "Reference" "R26"
-			(at 260.082 71.755 0)
+			(at 259.842 71.755 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15085,7 +15086,7 @@
 			)
 		)
 		(property "Value" "2.7k"
-			(at 260.082 74.295 0)
+			(at 259.842 74.295 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15096,7 +15097,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 258.05 72.39 0)
+			(at 257.81 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15107,7 +15108,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C13167"
-			(at 258.05 72.39 0)
+			(at 257.81 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15118,7 +15119,7 @@
 			)
 		)
 		(property "Description" "PNP base drive: sets rise slew with C23"
-			(at 258.05 72.39 0)
+			(at 257.81 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15129,7 +15130,7 @@
 			)
 		)
 		(property "MPN" "2.7k"
-			(at 258.05 72.39 0)
+			(at 257.81 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15140,7 +15141,7 @@
 			)
 		)
 		(property "LCSC" "C13167"
-			(at 258.05 72.39 0)
+			(at 257.81 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15151,7 +15152,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C13167"
-			(at 258.05 72.39 0)
+			(at 257.81 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15178,7 +15179,7 @@
 	)
 	(symbol
 		(lib_id "J2C:R_V")
-		(at 58.42 114.3 0)
+		(at 30.48 245.11 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15188,7 +15189,7 @@
 		(dnp no)
 		(uuid "9331cb65-0604-4f74-b4eb-c84479cc318f")
 		(property "Reference" "R56"
-			(at 60.452 113.665 0)
+			(at 32.512 244.475 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15199,7 +15200,7 @@
 			)
 		)
 		(property "Value" "470k"
-			(at 60.452 116.205 0)
+			(at 32.512 247.015 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15210,7 +15211,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 58.42 114.3 0)
+			(at 30.48 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15221,7 +15222,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C23178"
-			(at 58.42 114.3 0)
+			(at 30.48 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15232,7 +15233,7 @@
 			)
 		)
 		(property "Description" "wake reference top, 0.579V"
-			(at 58.42 114.3 0)
+			(at 30.48 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15243,7 +15244,7 @@
 			)
 		)
 		(property "MPN" "470k"
-			(at 58.42 114.3 0)
+			(at 30.48 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15254,7 +15255,7 @@
 			)
 		)
 		(property "LCSC" "C23178"
-			(at 58.42 114.3 0)
+			(at 30.48 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15265,7 +15266,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C23178"
-			(at 58.42 114.3 0)
+			(at 30.48 245.11 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15292,7 +15293,7 @@
 	)
 	(symbol
 		(lib_id "J2C:C_HR")
-		(at 278.37 81.28 0)
+		(at 278.13 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15302,7 +15303,7 @@
 		(dnp no)
 		(uuid "990b029c-b24c-4484-a559-1d990625daac")
 		(property "Reference" "C23"
-			(at 278.37 78.994 0)
+			(at 278.13 78.994 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15312,7 +15313,7 @@
 			)
 		)
 		(property "Value" "1nF"
-			(at 278.37 84.074 0)
+			(at 278.13 84.074 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15322,7 +15323,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 278.37 81.28 0)
+			(at 278.13 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15333,7 +15334,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C106246"
-			(at 278.37 81.28 0)
+			(at 278.13 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15344,7 +15345,7 @@
 			)
 		)
 		(property "Description" "C0G 50V - Miller waveshaping (~5 us edges)"
-			(at 278.37 81.28 0)
+			(at 278.13 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15355,7 +15356,7 @@
 			)
 		)
 		(property "MPN" "1nF"
-			(at 278.37 81.28 0)
+			(at 278.13 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15366,7 +15367,7 @@
 			)
 		)
 		(property "LCSC" "C106246"
-			(at 278.37 81.28 0)
+			(at 278.13 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15377,7 +15378,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C106246"
-			(at 278.37 81.28 0)
+			(at 278.13 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15404,7 +15405,7 @@
 	)
 	(symbol
 		(lib_id "J2C:R_V")
-		(at 233.92 123.19 0)
+		(at 95.25 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15414,7 +15415,7 @@
 		(dnp no)
 		(uuid "9b5660b3-b990-4bdb-915f-3876ad55f383")
 		(property "Reference" "R65"
-			(at 236.14 122.34 0)
+			(at 97.47 42.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15425,7 +15426,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 236.14 125.14 0)
+			(at 97.47 45.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15436,7 +15437,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 233.92 123.19 0)
+			(at 95.25 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15447,7 +15448,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C25803"
-			(at 233.92 123.19 0)
+			(at 95.25 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15458,7 +15459,7 @@
 			)
 		)
 		(property "Description" "BUS_WAKE idle low"
-			(at 233.92 123.19 0)
+			(at 95.25 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15469,7 +15470,7 @@
 			)
 		)
 		(property "MPN" "100k"
-			(at 233.92 123.19 0)
+			(at 95.25 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15480,7 +15481,7 @@
 			)
 		)
 		(property "LCSC" "C25803"
-			(at 233.92 123.19 0)
+			(at 95.25 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15491,7 +15492,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25803"
-			(at 233.92 123.19 0)
+			(at 95.25 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15518,7 +15519,7 @@
 	)
 	(symbol
 		(lib_id "J2C:GND")
-		(at 398.78 111.76 0)
+		(at 317.5 120.65 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15528,7 +15529,7 @@
 		(dnp no)
 		(uuid "9bd62dda-2738-4be8-9be6-212647627241")
 		(property "Reference" "#PWR060"
-			(at 398.78 111.76 0)
+			(at 317.5 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15539,7 +15540,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 398.78 115.57 0)
+			(at 317.5 124.46 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15549,7 +15550,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 398.78 111.76 0)
+			(at 317.5 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15560,7 +15561,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 398.78 111.76 0)
+			(at 317.5 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15571,7 +15572,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 398.78 111.76 0)
+			(at 317.5 120.65 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15595,7 +15596,7 @@
 	)
 	(symbol
 		(lib_id "J2C:L_H")
-		(at 319.01 71.12 0)
+		(at 313.69 71.12 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15605,7 +15606,7 @@
 		(dnp no)
 		(uuid "9f3746cb-e96f-494d-ac9d-a3485fc270f4")
 		(property "Reference" "L2"
-			(at 319.01 68.834 0)
+			(at 313.69 68.834 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15615,7 +15616,7 @@
 			)
 		)
 		(property "Value" "47uH"
-			(at 319.01 73.914 0)
+			(at 313.69 73.914 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15625,7 +15626,7 @@
 			)
 		)
 		(property "Footprint" "Inductor_SMD:L_0805_2012Metric"
-			(at 319.01 71.12 0)
+			(at 313.69 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15636,7 +15637,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C383408"
-			(at 319.01 71.12 0)
+			(at 313.69 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15647,7 +15648,7 @@
 			)
 		)
 		(property "Description" "TDK MLZ2012M470WT000 (as Rev C)"
-			(at 319.01 71.12 0)
+			(at 313.69 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15658,7 +15659,7 @@
 			)
 		)
 		(property "MPN" "47uH"
-			(at 319.01 71.12 0)
+			(at 313.69 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15669,7 +15670,7 @@
 			)
 		)
 		(property "LCSC" "C383408"
-			(at 319.01 71.12 0)
+			(at 313.69 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15680,7 +15681,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C383408"
-			(at 319.01 71.12 0)
+			(at 313.69 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15707,7 +15708,7 @@
 	)
 	(symbol
 		(lib_id "J2C:GND")
-		(at 249.16 127 0)
+		(at 110.49 46.99 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15717,7 +15718,7 @@
 		(dnp no)
 		(uuid "a917e739-6626-4748-b6cc-970aea434d0e")
 		(property "Reference" "#PWR096"
-			(at 249.16 127 0)
+			(at 110.49 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15728,7 +15729,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 249.16 130.84 0)
+			(at 110.49 50.83 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15738,7 +15739,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 249.16 127 0)
+			(at 110.49 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15749,7 +15750,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 249.16 127 0)
+			(at 110.49 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15760,7 +15761,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 249.16 127 0)
+			(at 110.49 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15784,7 +15785,7 @@
 	)
 	(symbol
 		(lib_id "J2C:C_V")
-		(at 68.58 121.92 0)
+		(at 40.64 259.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15794,7 +15795,7 @@
 		(dnp no)
 		(uuid "aa32a956-a155-45a3-b2dd-f70472450fa3")
 		(property "Reference" "C33"
-			(at 70.612 121.285 0)
+			(at 42.672 258.445 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15805,7 +15806,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 70.612 123.825 0)
+			(at 42.672 260.985 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15816,7 +15817,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 68.58 121.92 0)
+			(at 40.64 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15827,7 +15828,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C14663"
-			(at 68.58 121.92 0)
+			(at 40.64 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15838,7 +15839,7 @@
 			)
 		)
 		(property "Description" "X7R - reference bypass"
-			(at 68.58 121.92 0)
+			(at 40.64 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15849,7 +15850,7 @@
 			)
 		)
 		(property "MPN" "100nF"
-			(at 68.58 121.92 0)
+			(at 40.64 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15860,7 +15861,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 68.58 121.92 0)
+			(at 40.64 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15871,7 +15872,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C14663"
-			(at 68.58 121.92 0)
+			(at 40.64 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15898,7 +15899,7 @@
 	)
 	(symbol
 		(lib_id "J2C:D_HR")
-		(at 195.82 119.38 0)
+		(at 57.15 39.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -15908,7 +15909,7 @@
 		(dnp no)
 		(uuid "ae450c3e-6506-458b-8c52-acb3cbf19b2b")
 		(property "Reference" "D14"
-			(at 195.82 116.594 0)
+			(at 57.15 36.584 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15918,7 +15919,7 @@
 			)
 		)
 		(property "Value" "1N4148W"
-			(at 195.82 122.44 0)
+			(at 57.15 42.43 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15928,7 +15929,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SOD-123"
-			(at 195.82 119.38 0)
+			(at 57.15 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15939,7 +15940,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C81598"
-			(at 195.82 119.38 0)
+			(at 57.15 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15950,7 +15951,7 @@
 			)
 		)
 		(property "Description" "ORs the VPW comparator onto BUS_WAKE; blocks it from clamping the node low"
-			(at 195.82 119.38 0)
+			(at 57.15 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15961,7 +15962,7 @@
 			)
 		)
 		(property "MPN" "1N4148W"
-			(at 195.82 119.38 0)
+			(at 57.15 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15972,7 +15973,7 @@
 			)
 		)
 		(property "LCSC" "C81598"
-			(at 195.82 119.38 0)
+			(at 57.15 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15983,7 +15984,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C81598"
-			(at 195.82 119.38 0)
+			(at 57.15 39.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16010,7 +16011,7 @@
 	)
 	(symbol
 		(lib_id "J2C:GND")
-		(at 383.54 139.7 0)
+		(at 276.86 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16020,7 +16021,7 @@
 		(dnp no)
 		(uuid "afac2775-d4ee-48d2-bf20-d0ddece44e7e")
 		(property "Reference" "#PWR064"
-			(at 383.54 139.7 0)
+			(at 276.86 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16031,7 +16032,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 383.54 143.51 0)
+			(at 276.86 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16041,7 +16042,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 383.54 139.7 0)
+			(at 276.86 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16052,7 +16053,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 383.54 139.7 0)
+			(at 276.86 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16063,7 +16064,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 383.54 139.7 0)
+			(at 276.86 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16087,7 +16088,7 @@
 	)
 	(symbol
 		(lib_id "J2C:C_V")
-		(at 383.54 133.35 0)
+		(at 276.86 119.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16097,7 +16098,7 @@
 		(dnp no)
 		(uuid "b4d85196-72b3-48e0-88e4-b639bcc68178")
 		(property "Reference" "C25"
-			(at 385.57 132.72 0)
+			(at 272.288 117.602 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16108,7 +16109,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 385.57 135.25 0)
+			(at 270.256 121.412 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16119,7 +16120,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 383.54 133.35 0)
+			(at 276.86 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16130,7 +16131,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C14663"
-			(at 383.54 133.35 0)
+			(at 276.86 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16141,7 +16142,7 @@
 			)
 		)
 		(property "Description" "X7R"
-			(at 383.54 133.35 0)
+			(at 276.86 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16152,7 +16153,7 @@
 			)
 		)
 		(property "MPN" "100nF"
-			(at 383.54 133.35 0)
+			(at 276.86 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16163,7 +16164,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 383.54 133.35 0)
+			(at 276.86 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16174,7 +16175,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C14663"
-			(at 383.54 133.35 0)
+			(at 276.86 119.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16201,7 +16202,7 @@
 	)
 	(symbol
 		(lib_id "J2C:P3V3_SW")
-		(at 391.16 121.92 0)
+		(at 283.21 105.41 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16211,7 +16212,7 @@
 		(dnp no)
 		(uuid "b5bb4f01-d5b2-4693-953d-3b43752e8aac")
 		(property "Reference" "#PWR062"
-			(at 391.16 121.92 0)
+			(at 283.21 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16222,7 +16223,7 @@
 			)
 		)
 		(property "Value" "3V3_SW"
-			(at 391.16 118.36 0)
+			(at 283.21 101.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16232,7 +16233,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 391.16 121.92 0)
+			(at 283.21 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16243,7 +16244,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 391.16 121.92 0)
+			(at 283.21 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16254,7 +16255,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 391.16 121.92 0)
+			(at 283.21 105.41 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16278,7 +16279,7 @@
 	)
 	(symbol
 		(lib_id "J2C:R_V")
-		(at 391.16 74.93 0)
+		(at 351.79 77.47 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16288,7 +16289,7 @@
 		(dnp no)
 		(uuid "b7d41e9f-01b6-43d9-b91a-09427b884f3f")
 		(property "Reference" "R30"
-			(at 393.19 74.3 0)
+			(at 353.82 76.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16299,7 +16300,7 @@
 			)
 		)
 		(property "Value" "33k"
-			(at 393.19 76.83 0)
+			(at 353.82 79.37 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16310,7 +16311,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 391.16 74.93 0)
+			(at 351.79 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16321,7 +16322,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C4216"
-			(at 391.16 74.93 0)
+			(at 351.79 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16332,7 +16333,7 @@
 			)
 		)
 		(property "Description" "1% - bus divider (x0.3125)"
-			(at 391.16 74.93 0)
+			(at 351.79 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16343,7 +16344,7 @@
 			)
 		)
 		(property "MPN" "33k"
-			(at 391.16 74.93 0)
+			(at 351.79 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16354,7 +16355,7 @@
 			)
 		)
 		(property "LCSC" "C4216"
-			(at 391.16 74.93 0)
+			(at 351.79 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16365,7 +16366,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C4216"
-			(at 391.16 74.93 0)
+			(at 351.79 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16392,7 +16393,7 @@
 	)
 	(symbol
 		(lib_id "J2C:GND")
-		(at 391.16 139.7 0)
+		(at 283.21 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16402,7 +16403,7 @@
 		(dnp no)
 		(uuid "b84d55cc-953f-4e2b-8c70-759f837c4664")
 		(property "Reference" "#PWR063"
-			(at 391.16 139.7 0)
+			(at 283.21 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16413,7 +16414,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 391.16 143.51 0)
+			(at 283.21 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16423,7 +16424,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 391.16 139.7 0)
+			(at 283.21 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16434,7 +16435,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 391.16 139.7 0)
+			(at 283.21 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16445,7 +16446,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 391.16 139.7 0)
+			(at 283.21 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16469,7 +16470,7 @@
 	)
 	(symbol
 		(lib_id "J2C:P8V0")
-		(at 263.13 60.96 0)
+		(at 257.81 58.42 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16479,7 +16480,7 @@
 		(dnp no)
 		(uuid "bb01a042-d441-4cf4-ad6a-08e14fc8d657")
 		(property "Reference" "#PWR052"
-			(at 263.13 60.96 0)
+			(at 257.81 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16490,7 +16491,7 @@
 			)
 		)
 		(property "Value" "8V0"
-			(at 263.13 57.404 0)
+			(at 257.81 54.864 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16500,7 +16501,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 263.13 60.96 0)
+			(at 257.81 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16511,7 +16512,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 263.13 60.96 0)
+			(at 257.81 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16522,7 +16523,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 263.13 60.96 0)
+			(at 257.81 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16546,7 +16547,7 @@
 	)
 	(symbol
 		(lib_id "J2C:PNP23")
-		(at 221.22 114.3 0)
+		(at 82.55 34.29 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16556,7 +16557,7 @@
 		(dnp no)
 		(uuid "bd8d5e3c-f375-434c-a3aa-5bbcd6af7ba5")
 		(property "Reference" "Q7"
-			(at 227.34 108.64 0)
+			(at 88.67 28.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16567,7 +16568,7 @@
 			)
 		)
 		(property "Value" "MMBT3906"
-			(at 210.84 128.64 0)
+			(at 72.17 48.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16578,7 +16579,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 221.22 114.3 0)
+			(at 82.55 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16589,7 +16590,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C111114"
-			(at 221.22 114.3 0)
+			(at 82.55 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16600,7 +16601,7 @@
 			)
 		)
 		(property "Description" "MMBT3906 PNP, SOT-23 pin 1 base, 2 emitter, 3 collector. RXD low turns it on and pulls BUS_WAKE high"
-			(at 221.22 114.3 0)
+			(at 82.55 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16611,7 +16612,7 @@
 			)
 		)
 		(property "MPN" "MMBT3906"
-			(at 221.22 114.3 0)
+			(at 82.55 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16622,7 +16623,7 @@
 			)
 		)
 		(property "LCSC" "C111114"
-			(at 221.22 114.3 0)
+			(at 82.55 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16633,7 +16634,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C111114"
-			(at 221.22 114.3 0)
+			(at 82.55 34.29 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16663,7 +16664,7 @@
 	)
 	(symbol
 		(lib_id "J2C:R_V")
-		(at 350.52 107.95 0)
+		(at 227.33 93.98 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16673,7 +16674,7 @@
 		(dnp no)
 		(uuid "bde2f922-6b13-4b2d-bd50-1c8f69cb3263")
 		(property "Reference" "R34"
-			(at 352.55 107.32 0)
+			(at 229.36 93.35 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16684,7 +16685,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 352.55 109.85 0)
+			(at 229.36 95.88 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16695,7 +16696,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 350.52 107.95 0)
+			(at 227.33 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16706,7 +16707,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C23162"
-			(at 350.52 107.95 0)
+			(at 227.33 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16717,7 +16718,7 @@
 			)
 		)
 		(property "Description" "open-collector pull-up to 3.3V"
-			(at 350.52 107.95 0)
+			(at 227.33 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16728,7 +16729,7 @@
 			)
 		)
 		(property "MPN" "4.7k"
-			(at 350.52 107.95 0)
+			(at 227.33 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16739,7 +16740,7 @@
 			)
 		)
 		(property "LCSC" "C23162"
-			(at 350.52 107.95 0)
+			(at 227.33 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16750,7 +16751,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C23162"
-			(at 350.52 107.95 0)
+			(at 227.33 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16777,7 +16778,7 @@
 	)
 	(symbol
 		(lib_id "J2C:P3V3")
-		(at 58.42 110.49 0)
+		(at 30.48 241.3 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -16787,7 +16788,7 @@
 		(dnp no)
 		(uuid "beb972d3-5c17-4dad-86a5-426378009233")
 		(property "Reference" "#PWR018"
-			(at 58.42 110.49 0)
+			(at 30.48 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16798,7 +16799,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 58.42 106.934 0)
+			(at 30.48 237.744 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -16808,7 +16809,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 58.42 110.49 0)
+			(at 30.48 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16819,7 +16820,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 58.42 110.49 0)
+			(at 30.48 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16830,7 +16831,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 58.42 110.49 0)
+			(at 30.48 241.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -16847,83 +16848,6 @@
 			(project "J1850_CAN_Bridge"
 				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/a9d62f18-7c33-4e80-b1d4-6f8e0c2a4b02"
 					(reference "#PWR018")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "J2C:GND")
-		(at 391.16 111.76 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c0ffee01-0001-4000-8000-0000000000aa")
-		(property "Reference" "#PWR110"
-			(at 391.16 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 391.16 115.57 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 391.16 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 391.16 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 391.16 111.76 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9b77972c-0a3b-402c-a898-a522cf1c9015")
-		)
-		(instances
-			(project "J1850_CAN_Bridge"
-				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/a9d62f18-7c33-4e80-b1d4-6f8e0c2a4b02"
-					(reference "#PWR110")
 					(unit 1)
 				)
 			)
@@ -17125,7 +17049,7 @@
 	)
 	(symbol
 		(lib_id "J2C:R_V")
-		(at 58.42 129.54 0)
+		(at 30.48 259.08 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17135,7 +17059,7 @@
 		(dnp no)
 		(uuid "ca041fe5-c2b7-4a14-b5b0-632e141611c6")
 		(property "Reference" "R57"
-			(at 60.452 128.905 0)
+			(at 32.512 258.445 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17146,7 +17070,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 60.452 131.445 0)
+			(at 32.512 260.985 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17157,7 +17081,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 58.42 129.54 0)
+			(at 30.48 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17168,7 +17092,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C25803"
-			(at 58.42 129.54 0)
+			(at 30.48 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17179,7 +17103,7 @@
 			)
 		)
 		(property "Description" "wake reference bottom"
-			(at 58.42 129.54 0)
+			(at 30.48 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17190,7 +17114,7 @@
 			)
 		)
 		(property "MPN" "100k"
-			(at 58.42 129.54 0)
+			(at 30.48 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17201,7 +17125,7 @@
 			)
 		)
 		(property "LCSC" "C25803"
-			(at 58.42 129.54 0)
+			(at 30.48 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17212,7 +17136,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25803"
-			(at 58.42 129.54 0)
+			(at 30.48 259.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17238,122 +17162,8 @@
 		)
 	)
 	(symbol
-		(lib_id "J2C:R_V")
-		(at 348.22 74.93 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "cc212d45-daee-46cb-892c-2e2171049683")
-		(property "Reference" "R38"
-			(at 350.252 74.295 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "1k"
-			(at 350.252 76.835 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 348.22 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C17513"
-			(at 348.22 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "bench load (no vehicle): faster passive edge"
-			(at 348.22 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "1k"
-			(at 348.22 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17513"
-			(at 348.22 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" "https://jlcpcb.com/partdetail/C17513"
-			(at 348.22 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4550d7f2-b66f-43d2-b8fb-32332f6d41a8")
-		)
-		(pin "2"
-			(uuid "1d8b51c7-475e-407e-888c-d386f5f1b7fd")
-		)
-		(instances
-			(project "J1850_CAN_Bridge"
-				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/a9d62f18-7c33-4e80-b1d4-6f8e0c2a4b02"
-					(reference "R38")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "J2C:C_V")
-		(at 249.16 123.19 0)
+		(at 110.49 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17363,7 +17173,7 @@
 		(dnp no)
 		(uuid "cec3678d-18eb-47f9-9295-8e2ae6a896ab")
 		(property "Reference" "C35"
-			(at 251.34 122.34 0)
+			(at 112.67 42.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17374,7 +17184,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 251.34 125.14 0)
+			(at 112.67 45.13 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17385,7 +17195,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 249.16 123.19 0)
+			(at 110.49 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17396,7 +17206,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C14663"
-			(at 249.16 123.19 0)
+			(at 110.49 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17407,7 +17217,7 @@
 			)
 		)
 		(property "Description" "holds BUS_WAKE high about 10ms after a CAN wake pulse"
-			(at 249.16 123.19 0)
+			(at 110.49 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17418,7 +17228,7 @@
 			)
 		)
 		(property "MPN" "100nF"
-			(at 249.16 123.19 0)
+			(at 110.49 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17429,7 +17239,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 249.16 123.19 0)
+			(at 110.49 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17440,7 +17250,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C14663"
-			(at 249.16 123.19 0)
+			(at 110.49 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17544,7 +17354,7 @@
 	)
 	(symbol
 		(lib_id "J2C:GND")
-		(at 388.62 104.14 0)
+		(at 266.7 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17554,7 +17364,7 @@
 		(dnp no)
 		(uuid "dbca9224-aefd-4d65-96d7-1cff696c870a")
 		(property "Reference" "#PWR065"
-			(at 388.62 104.14 0)
+			(at 266.7 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17565,7 +17375,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 388.62 107.95 0)
+			(at 266.7 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17575,7 +17385,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 388.62 104.14 0)
+			(at 266.7 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17586,7 +17396,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 388.62 104.14 0)
+			(at 266.7 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17597,7 +17407,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 388.62 104.14 0)
+			(at 266.7 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17621,7 +17431,7 @@
 	)
 	(symbol
 		(lib_id "J2C:C_V")
-		(at 327.9 74.93 0)
+		(at 320.04 76.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17631,7 +17441,7 @@
 		(dnp no)
 		(uuid "dc97169e-eb61-42d3-ab81-f1af68dc3b5c")
 		(property "Reference" "C17"
-			(at 329.932 74.295 0)
+			(at 322.072 75.565 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17642,7 +17452,7 @@
 			)
 		)
 		(property "Value" "330pF"
-			(at 329.932 76.835 0)
+			(at 322.072 78.105 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17653,7 +17463,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 327.9 74.93 0)
+			(at 320.04 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17664,7 +17474,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C1664"
-			(at 327.9 74.93 0)
+			(at 320.04 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17675,7 +17485,7 @@
 			)
 		)
 		(property "Description" "C0G 50V - bus filter (as Rev C)"
-			(at 327.9 74.93 0)
+			(at 320.04 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17686,7 +17496,7 @@
 			)
 		)
 		(property "MPN" "330pF"
-			(at 327.9 74.93 0)
+			(at 320.04 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17697,7 +17507,7 @@
 			)
 		)
 		(property "LCSC" "C1664"
-			(at 327.9 74.93 0)
+			(at 320.04 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17708,7 +17518,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C1664"
-			(at 327.9 74.93 0)
+			(at 320.04 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17735,7 +17545,7 @@
 	)
 	(symbol
 		(lib_id "J2C:R_V")
-		(at 263.13 64.77 0)
+		(at 257.81 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17745,7 +17555,7 @@
 		(dnp no)
 		(uuid "e2ce7cac-9da2-47e5-b645-9d35a7804f1e")
 		(property "Reference" "R27"
-			(at 265.162 64.135 0)
+			(at 259.842 61.595 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17756,7 +17566,7 @@
 			)
 		)
 		(property "Value" "510R"
-			(at 265.162 66.675 0)
+			(at 259.842 64.135 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17767,7 +17577,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 263.13 64.77 0)
+			(at 257.81 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17778,7 +17588,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C23193"
-			(at 263.13 64.77 0)
+			(at 257.81 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17789,7 +17599,7 @@
 			)
 		)
 		(property "Description" "PNP turn-off: sets fall slew with C23 (10k was too slow)"
-			(at 263.13 64.77 0)
+			(at 257.81 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17800,7 +17610,7 @@
 			)
 		)
 		(property "MPN" "510R"
-			(at 263.13 64.77 0)
+			(at 257.81 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17811,7 +17621,7 @@
 			)
 		)
 		(property "LCSC" "C23193"
-			(at 263.13 64.77 0)
+			(at 257.81 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17822,7 +17632,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C23193"
-			(at 263.13 64.77 0)
+			(at 257.81 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17849,84 +17659,7 @@
 	)
 	(symbol
 		(lib_id "J2C:GND")
-		(at 350.76 86.36 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e85ec33f-af46-40e9-b5a9-6912da600794")
-		(property "Reference" "#PWR056"
-			(at 350.76 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 350.76 90.17 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 350.76 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 350.76 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 350.76 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7d59cb25-50b8-4c4d-9721-550354292856")
-		)
-		(instances
-			(project "J1850_CAN_Bridge"
-				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/a9d62f18-7c33-4e80-b1d4-6f8e0c2a4b02"
-					(reference "#PWR056")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "J2C:GND")
-		(at 236.46 86.36 0)
+		(at 234.95 86.36 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17936,7 +17669,7 @@
 		(dnp no)
 		(uuid "f2fd406f-72fe-4c82-93a5-1962f631a656")
 		(property "Reference" "#PWR050"
-			(at 236.46 86.36 0)
+			(at 234.95 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17947,7 +17680,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 236.46 90.17 0)
+			(at 234.95 90.17 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17957,7 +17690,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 236.46 86.36 0)
+			(at 234.95 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17968,7 +17701,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 236.46 86.36 0)
+			(at 234.95 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17979,7 +17712,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 236.46 86.36 0)
+			(at 234.95 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18003,7 +17736,7 @@
 	)
 	(symbol
 		(lib_id "J2C:GND")
-		(at 354.33 104.14 0)
+		(at 245.11 124.46 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18013,7 +17746,7 @@
 		(dnp no)
 		(uuid "f7bc018f-1065-40fb-9805-da0ee933956e")
 		(property "Reference" "#PWR068"
-			(at 354.33 104.14 0)
+			(at 245.11 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18024,7 +17757,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 354.33 107.95 0)
+			(at 245.11 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18034,7 +17767,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 354.33 104.14 0)
+			(at 245.11 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18045,7 +17778,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 354.33 104.14 0)
+			(at 245.11 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18056,7 +17789,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 354.33 104.14 0)
+			(at 245.11 124.46 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18080,7 +17813,7 @@
 	)
 	(symbol
 		(lib_id "J2C:TLV3691")
-		(at 142.24 96.52 0)
+		(at 86.36 233.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18090,7 +17823,7 @@
 		(dnp no)
 		(uuid "f8a2fcc1-c644-4675-b386-f8352cd90101")
 		(property "Reference" "U13"
-			(at 135.89 90.17 0)
+			(at 80.01 227.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18101,7 +17834,7 @@
 			)
 		)
 		(property "Value" "TLV3691"
-			(at 135.89 104.14 0)
+			(at 80.01 241.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18112,7 +17845,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-353_SC-70-5"
-			(at 142.24 96.52 0)
+			(at 86.36 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18123,7 +17856,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C180352"
-			(at 142.24 96.52 0)
+			(at 86.36 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18134,7 +17867,7 @@
 			)
 		)
 		(property "Description" "TI TLV3691IDCKR nanopower comparator, 75nA, push-pull, SC-70-5"
-			(at 142.24 96.52 0)
+			(at 86.36 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18145,7 +17878,7 @@
 			)
 		)
 		(property "MPN" "TLV3691"
-			(at 142.24 96.52 0)
+			(at 86.36 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18156,7 +17889,7 @@
 			)
 		)
 		(property "LCSC" "C180352"
-			(at 142.24 96.52 0)
+			(at 86.36 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18167,7 +17900,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C180352"
-			(at 142.24 96.52 0)
+			(at 86.36 233.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18203,7 +17936,7 @@
 	)
 	(symbol
 		(lib_id "J2C:GND")
-		(at 151.13 106.68 0)
+		(at 97.79 246.38 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18213,7 +17946,7 @@
 		(dnp no)
 		(uuid "fd0b0508-c0e4-450c-a657-3aecdf611ab0")
 		(property "Reference" "#PWR023"
-			(at 151.13 106.68 0)
+			(at 97.79 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18224,7 +17957,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 151.13 110.49 0)
+			(at 97.79 250.19 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18234,7 +17967,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 151.13 106.68 0)
+			(at 97.79 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18245,7 +17978,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 151.13 106.68 0)
+			(at 97.79 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18256,7 +17989,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 151.13 106.68 0)
+			(at 97.79 246.38 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
