@@ -7,6 +7,7 @@ import math, uuid
 from design import SYMBOLS, FP, P, PROJECT
 
 G = 2.54
+GRID = 1.27  # KiCad schematic grid; pin ends and part origins snap here
 LIB = "J2C"
 TWO_PIN = ("R", "C", "L", "D", "LED", "TVS", "SW")
 POWER_NETS = {"GND": "GND", "+3V3": "P3V3", "VBAT": "VBAT", "8V0": "P8V0",
@@ -18,7 +19,9 @@ def f(v):
     s = ("%.4f" % v).rstrip("0").rstrip(".")
     return "0" if s in ("-0", "") else s
 def R(v): return round(v, 3)
-def pt(x, y): return (R(x), R(y))
+def snap_grid(v):
+    return round(round(v / GRID) * GRID, 4)
+def pt(x, y): return (R(snap_grid(x)), R(snap_grid(y)))
 
 # ------------------------------------------------------------------ geometry of symbols (lib coords, y up)
 def _xf(orient):
@@ -200,7 +203,7 @@ class Sheet:
         self.pmap = {p["ref"]: p for p in P}
 
     def part(self, ref, x, y, orient="H"):
-        self.parts[ref] = (R(x), R(y), orient)
+        self.parts[ref] = (R(snap_grid(x)), R(snap_grid(y)), orient)
 
     def p(self, ref, num):
         x, y, o = self.parts[ref]
