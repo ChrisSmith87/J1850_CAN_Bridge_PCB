@@ -54,7 +54,7 @@ SYMBOLS = {
         "right": [("7", "CANH"), ("6", "CANL"), ("5", "SHDN")]},
     "PESD2CAN": {"kind": "box", "w": 10.16, "left": [("2", "CANH"), ("1", "CANL")], "right": [("3", "GND")]},
     "USB_C": {"kind": "box", "w": 12.7,
-        "left": [("A1", "GND"), ("A12", "GND"), ("B1", "GND"), ("B12", "GND"), ("S1", "SHIELD")],
+        "left": [("A1", "GND"), ("A12", "GND"), ("B1", "GND"), ("B12", "GND"), ("SH", "SHIELD")],
         "right": [("A4", "VBUS"), ("A9", "VBUS"), ("B4", "VBUS"), ("B9", "VBUS"), ("A5", "CC1"), ("B5", "CC2"),
                   ("A6", "D+"), ("B6", "D+"), ("A7", "D-"), ("B7", "D-"), ("A8", "SBU1"), ("B8", "SBU2")]},
     "USBLC6": {"kind": "box", "w": 10.16,
@@ -232,7 +232,7 @@ part("JP1", "CONN_2", "TERM", "HDR2", {"1": "CAN_TERM", "2": "CANL"}, "jumper: 1
 
 # ------------------------------------------------------------------ USB-C: CH340C programming/serial + 5 V bench power
 B = "USB"
-usb = {"S1": "GND"}
+usb = {"SH": "GND"}
 for n in ("A1", "A12", "B1", "B12"): usb[n] = "GND"
 for n in ("A4", "A9", "B4", "B9"): usb[n] = "VBUS"
 usb.update({"A5": "CC1", "B5": "CC2", "A6": "USB_DP", "B6": "USB_DP", "A7": "USB_DN", "B7": "USB_DN"})
