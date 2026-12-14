@@ -44,7 +44,7 @@
 		)
 		(uuid "3dd1e6ae-d932-4264-b65e-c8b0950e69e4")
 	)
-	(text "6. UART is the fitted link, 3.3V, no flow control: ESP32 UART2 IO17/TX2 -> PA10 USART1_RX (R51), PA9 USART1_TX -> IO16/RX2 (R52)."
+	(text "6. UART is the fitted link, 3.3V, no flow control: ESP32 UART2 IO17/TX2 -> PB7 USART1_RX (R51), PB6 USART1_TX -> IO16/RX2 (R52). PA9/PA10 are unused."
 		(exclude_from_sim no)
 		(at 12.7 169.57 0)
 		(effects

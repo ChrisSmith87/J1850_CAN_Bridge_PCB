@@ -1539,7 +1539,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 2.54 5.08 270)
 					(length 2.54)
 					(name "D2"
@@ -1557,7 +1557,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 2.54 -5.08 90)
 					(length 2.54)
 					(name "S2"
@@ -1575,7 +1575,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -5.08 0 0)
 					(length 2.54)
 					(name "G2"
@@ -1727,7 +1727,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 2.54 -5.08 90)
 					(length 2.54)
 					(name "S1"
@@ -1745,7 +1745,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -5.08 0 0)
 					(length 2.54)
 					(name "G1"
@@ -1763,7 +1763,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 2.54 5.08 270)
 					(length 2.54)
 					(name "D1"
@@ -1910,7 +1910,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -7.62 2.54 0)
 					(length 2.54)
 					(name "S1"
@@ -1928,7 +1928,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at -7.62 0 0)
 					(length 2.54)
 					(name "G1"
@@ -1946,7 +1946,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -7.62 -2.54 0)
 					(length 2.54)
 					(name "D2"
@@ -1964,7 +1964,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 7.62 -2.54 180)
 					(length 2.54)
 					(name "S2"
@@ -1982,7 +1982,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin input line
 					(at 7.62 0 180)
 					(length 2.54)
 					(name "G2"
@@ -2000,7 +2000,244 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "D1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "J1850_CAN_Bridge:DMP2200UDW-13_SW"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "DMP2200UDW-13"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "J1850_CAN_Bridge:SOT-363-6_L2.0-W1.3-P0.65-LS2.1-BL"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C2760654.pdf"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "DIODES(美台)"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "DMP2200UDW-13"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C2760654"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "MOSFETs"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DMP2200UDW-13_SW_0_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center -3.81 3.81)
+					(radius 0.38)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin passive line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "S1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "G1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "D2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name "S2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "G2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
 					(at 7.62 2.54 180)
 					(length 2.54)
 					(name "D1"
@@ -2136,7 +2373,7 @@
 						(type none)
 					)
 				)
-				(pin unspecified line
+				(pin power_out line
 					(at -6.35 3.81 0)
 					(length 2.54)
 					(name "1"
@@ -2154,7 +2391,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin power_out line
 					(at -6.35 1.27 0)
 					(length 2.54)
 					(name "2"
@@ -2172,7 +2409,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -6.35 -1.27 0)
 					(length 2.54)
 					(name "3"
@@ -2190,7 +2427,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at -6.35 -3.81 0)
 					(length 2.54)
 					(name "4"
@@ -2208,7 +2445,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 6.35 -3.81 180)
 					(length 2.54)
 					(name "5"
@@ -2226,7 +2463,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 6.35 -1.27 180)
 					(length 2.54)
 					(name "6"
@@ -2244,7 +2481,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 6.35 1.27 180)
 					(length 2.54)
 					(name "7"
@@ -2262,7 +2499,7 @@
 						)
 					)
 				)
-				(pin unspecified line
+				(pin passive line
 					(at 6.35 3.81 180)
 					(length 2.54)
 					(name "8"
@@ -2273,6 +2510,161 @@
 						)
 					)
 					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "J1850_CAN_Bridge:D_Schottky_OR"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "D_Schottky_OR"
+				(at 0 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Schottky diode, cathode is a power output for OR-ing / reverse-protection"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "diode Schottky power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "D_Schottky_OR_0_1"
+				(polyline
+					(pts
+						(xy -1.905 0.635) (xy -1.905 1.27) (xy -1.27 1.27) (xy -1.27 -1.27) (xy -0.635 -1.27) (xy -0.635 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 1.27) (xy 1.27 -1.27) (xy -1.27 0) (xy 1.27 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "D_Schottky_OR_1_1"
+				(pin power_out line
+					(at -3.81 0 0)
+					(length 2.54)
+					(name "K"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 3.81 0 180)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7536,18 +7928,6 @@
 		(uuid "2fa38679-e878-48ef-9ead-035741f4bb2b")
 	)
 	(rectangle
-		(start 72.39 -20.32)
-		(end 214.63 30.48)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(fill
-			(type none)
-		)
-		(uuid "c0349183-506e-4651-a966-4a3883c481d7")
-	)
-	(rectangle
 		(start 16.51 57.15)
 		(end 158.75 107.95)
 		(stroke
@@ -7650,12 +8030,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "17e8127f-42a5-4eba-8843-78983d1e325b")
-	)
-	(junction
-		(at 93.98 134.62)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "22cb4634-2c76-4560-9f14-2fbeca32d6de")
 	)
 	(junction
 		(at 74.93 27.94)
@@ -7784,12 +8158,8 @@
 		(uuid "fd7dba6b-defd-4418-bc27-a70d3f3e4d38")
 	)
 	(no_connect
-		(at 64.77 139.7)
-		(uuid "a8462d7b-e737-4484-834b-bb19b23f72af")
-	)
-	(no_connect
-		(at 64.77 137.16)
-		(uuid "f294ee42-620c-4b88-a6cc-eb7744f43b6a")
+		(at 77.47 132.08)
+		(uuid "2d6119ef-b2f1-4340-ad37-8e6616f319b5")
 	)
 	(wire
 		(pts
@@ -7833,7 +8203,7 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 134.62) (xy 64.77 134.62)
+			(xy 59.69 137.16) (xy 64.77 137.16)
 		)
 		(stroke
 			(width 0)
@@ -7903,6 +8273,16 @@
 	)
 	(wire
 		(pts
+			(xy 93.98 135.89) (xy 93.98 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1304fd67-1260-4e7d-8695-b8efccbf24ce")
+	)
+	(wire
+		(pts
 			(xy 128.27 27.94) (xy 128.27 21.59)
 		)
 		(stroke
@@ -7910,6 +8290,16 @@
 			(type default)
 		)
 		(uuid "154d13a4-b3eb-44a7-9411-8c788b31e2bd")
+	)
+	(wire
+		(pts
+			(xy 59.69 132.08) (xy 64.77 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "18a98654-28f4-4a69-9878-ca1139889682")
 	)
 	(wire
 		(pts
@@ -7963,16 +8353,6 @@
 	)
 	(wire
 		(pts
-			(xy 185.42 78.74) (xy 204.47 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "256a5027-75eb-4ed2-8bfb-f70a0f142db6")
-	)
-	(wire
-		(pts
 			(xy 184.15 34.29) (xy 184.15 33.02)
 		)
 		(stroke
@@ -8010,6 +8390,16 @@
 			(type default)
 		)
 		(uuid "2a0b478a-6013-42df-ade5-e2859997ddc0")
+	)
+	(wire
+		(pts
+			(xy 77.47 137.16) (xy 83.82 137.16)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a7365bc-1e42-4e96-a92f-5c9062a19678")
 	)
 	(wire
 		(pts
@@ -8093,16 +8483,6 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 132.08) (xy 77.47 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "52442a1b-500b-4956-acb8-1eaed8195476")
-	)
-	(wire
-		(pts
 			(xy 130.81 76.2) (xy 134.62 76.2)
 		)
 		(stroke
@@ -8123,7 +8503,7 @@
 	)
 	(wire
 		(pts
-			(xy 173.99 78.74) (xy 177.8 78.74)
+			(xy 173.99 78.74) (xy 204.47 78.74)
 		)
 		(stroke
 			(width 0)
@@ -8150,6 +8530,16 @@
 			(type default)
 		)
 		(uuid "5edaa38c-f69d-4e94-b32e-6a0c3fa28575")
+	)
+	(wire
+		(pts
+			(xy 77.47 139.7) (xy 83.82 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5f847059-cb70-4cfb-a0c9-b998a505bac2")
 	)
 	(wire
 		(pts
@@ -8243,16 +8633,6 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 137.16) (xy 77.47 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "829794dc-f7c2-4438-8623-bab92a7fca97")
-	)
-	(wire
-		(pts
 			(xy 35.56 85.09) (xy 38.1 85.09)
 		)
 		(stroke
@@ -8270,16 +8650,6 @@
 			(type default)
 		)
 		(uuid "898ed6a3-6044-46f1-b13c-2e99a0bcb30c")
-	)
-	(wire
-		(pts
-			(xy 77.47 134.62) (xy 93.98 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "97bc2ed3-b86c-4299-9e96-cd5f17d77617")
 	)
 	(wire
 		(pts
@@ -8433,16 +8803,6 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 132.08) (xy 64.77 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf46df7c-7c6e-4529-835b-404240cd2d93")
-	)
-	(wire
-		(pts
 			(xy 74.93 38.1) (xy 74.93 36.83)
 		)
 		(stroke
@@ -8490,16 +8850,6 @@
 			(type default)
 		)
 		(uuid "ca9e4c28-1ab3-4553-92c0-74346091c5bd")
-	)
-	(wire
-		(pts
-			(xy 93.98 132.08) (xy 93.98 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ce2be710-dcf4-4d48-bd4b-7a810f5e0045")
 	)
 	(wire
 		(pts
@@ -8573,16 +8923,6 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 139.7) (xy 77.47 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "df2c796c-d746-4d48-b263-ae1a9024d741")
-	)
-	(wire
-		(pts
 			(xy 147.32 66.04) (xy 152.4 66.04)
 		)
 		(stroke
@@ -8600,6 +8940,16 @@
 			(type default)
 		)
 		(uuid "e9760574-6003-4c32-bd3f-ce577ff3747b")
+	)
+	(wire
+		(pts
+			(xy 43.18 134.62) (xy 64.77 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eab7d02b-7665-48bb-aa83-ec35c964ffec")
 	)
 	(wire
 		(pts
@@ -8633,13 +8983,23 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 134.62) (xy 93.98 140.97)
+			(xy 93.98 134.62) (xy 77.47 134.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "f47e5dc3-86af-4d10-829c-e343a1e7d1e4")
+		(uuid "f8c7443a-4ec2-40b6-b7cf-8c87953f802f")
+	)
+	(wire
+		(pts
+			(xy 62.23 139.7) (xy 64.77 139.7)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ff09c8e6-77e4-476d-88a4-a5bc2b5f19b1")
 	)
 	(wire
 		(pts
@@ -8693,7 +9053,7 @@
 	)
 	(global_label "CANH"
 		(shape input)
-		(at 83.82 137.16 0)
+		(at 83.82 139.7 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8703,7 +9063,7 @@
 		)
 		(uuid "308c23d4-1d5a-4b05-b17a-6e06ac4fd579")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 83.82 137.16 0)
+			(at 83.82 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8716,7 +9076,7 @@
 	)
 	(global_label "CANL"
 		(shape input)
-		(at 83.82 139.7 0)
+		(at 83.82 137.16 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8726,7 +9086,7 @@
 		)
 		(uuid "5b56b65e-4278-45b7-8419-97d04f8f3818")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 83.82 139.7 0)
+			(at 83.82 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8763,7 +9123,7 @@
 	)
 	(global_label "J1850_BUS"
 		(shape input)
-		(at 59.69 134.62 180)
+		(at 59.69 137.16 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8773,7 +9133,7 @@
 		)
 		(uuid "cb8b76af-b2a5-4f97-94af-f1e365cad534")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 59.69 134.62 0)
+			(at 59.69 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9928,7 +10288,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:D_Schottky")
+		(lib_id "J1850_CAN_Bridge:D_Schottky_OR")
 		(at 34.29 27.94 180)
 		(unit 1)
 		(body_style 1)
@@ -10111,6 +10471,83 @@
 			(project "J1850_CAN_Bridge"
 				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/c3a1e7d0-2b4f-4a91-9c5e-11b0d4a8e201"
 					(reference "#PWR045")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 43.18 134.62 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "366b93df-6336-4d53-b579-3a76290634d1")
+		(property "Reference" "#PWR104"
+			(at 43.18 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 43.18 138.43 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 43.18 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 43.18 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 43.18 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1b7d5b41-2e86-490e-8f55-f64e987a9b3b")
+		)
+		(instances
+			(project "J1850_CAN_Bridge"
+				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/c3a1e7d0-2b4f-4a91-9c5e-11b0d4a8e201"
+					(reference "#PWR104")
 					(unit 1)
 				)
 			)
@@ -10493,118 +10930,6 @@
 			(project "J1850_CAN_Bridge"
 				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/c3a1e7d0-2b4f-4a91-9c5e-11b0d4a8e201"
 					(reference "C22")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 181.61 78.74 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5b89dd21-a48a-464d-bb83-b8ea38901b1b")
-		(property "Reference" "R23"
-			(at 181.61 76.708 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10R"
-			(at 181.61 81.026 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
-			(at 181.61 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C17415"
-			(at 181.61 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 181.61 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "10R"
-			(at 181.61 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17415"
-			(at 181.61 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" "https://jlcpcb.com/partdetail/C17415"
-			(at 181.61 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "29c25c3c-6b26-41f2-84f8-fae955d1b62e")
-		)
-		(pin "2"
-			(uuid "24acb946-34a0-46e4-aaaf-2e98231ab56c")
-		)
-		(instances
-			(project "J1850_CAN_Bridge"
-				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/c3a1e7d0-2b4f-4a91-9c5e-11b0d4a8e201"
-					(reference "R23")
 					(unit 1)
 				)
 			)
@@ -11039,7 +11364,6 @@
 		)
 	)
 	(symbol
-		(lib_name "2N7002DW-7-F_1")
 		(lib_id "J1850_CAN_Bridge:2N7002DW-7-F")
 		(at 50.8 77.47 90)
 		(unit 1)
@@ -12629,7 +12953,7 @@
 		)
 	)
 	(symbol
-		(lib_id "J1850_CAN_Bridge:DMP2200UDW-13")
+		(lib_id "J1850_CAN_Bridge:DMP2200UDW-13_SW")
 		(at 123.19 78.74 0)
 		(unit 1)
 		(body_style 1)
@@ -13098,6 +13422,83 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 62.23 139.7 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "cf579aec-319f-48be-b169-baa06c4b83ed")
+		(property "Reference" "#PWR105"
+			(at 62.23 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 62.23 143.51 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 62.23 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 62.23 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 62.23 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6e396406-685b-4301-8d81-60b56dddd783")
+		)
+		(instances
+			(project "J1850_CAN_Bridge"
+				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/c3a1e7d0-2b4f-4a91-9c5e-11b0d4a8e201"
+					(reference "#PWR105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:D_Schottky")
 		(at 134.62 38.1 270)
 		(unit 1)
@@ -13325,7 +13726,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 93.98 140.97 0)
+		(at 93.98 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13335,7 +13736,7 @@
 		(dnp no)
 		(uuid "e379548f-198c-433c-bb5e-dd7037ebe666")
 		(property "Reference" "#PWR103"
-			(at 93.98 140.97 0)
+			(at 93.98 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13346,7 +13747,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 93.98 144.78 0)
+			(at 93.98 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13356,7 +13757,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 93.98 140.97 0)
+			(at 93.98 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13367,7 +13768,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 93.98 140.97 0)
+			(at 93.98 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13378,7 +13779,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 93.98 140.97 0)
+			(at 93.98 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

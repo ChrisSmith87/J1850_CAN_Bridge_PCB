@@ -1,113 +1,65 @@
-Qty,References,Value,Footprint,LCSC,JLCPCB,Fit,Part / notes
-1,C1,10uF 50V,C_1206_3216Metric,C13585,https://jlcpcb.com/partdetail/C13585,yes,"X7R 1206 [JLCPCB basic part is X5R 50V, same size and voltage]"
-1,C2,100nF 50V,C_0603_1608Metric,C14663,https://jlcpcb.com/partdetail/C14663,yes,X7R 0603
-1,C3,100nF,C_0603_1608Metric,C14663,https://jlcpcb.com/partdetail/C14663,yes,X7R 0603
-2,C4 C5,22uF 10V,C_1206_3216Metric,C5672,https://jlcpcb.com/partdetail/C5672,yes,X5R 1206
-1,C7,22uF 10V,C_1206_3216Metric,C5672,https://jlcpcb.com/partdetail/C5672,yes,X5R 1206 - bulk at ESP32
-1,C8,10uF,C_0805_2012Metric,C15850,https://jlcpcb.com/partdetail/C15850,yes,X5R 0805
-3,C9 C11 C25,100nF,C_0603_1608Metric,C14663,https://jlcpcb.com/partdetail/C14663,yes,X7R
-1,C10,1uF,C_0603_1608Metric,C15849,https://jlcpcb.com/partdetail/C15849,yes,X7R [JLCPCB basic part is X5R 50V]
-1,C14,100nF,C_0603_1608Metric,C14663,https://jlcpcb.com/partdetail/C14663,yes,"X7R - CAN VCC, always on for wake"
-1,C17,330pF,C_0603_1608Metric,C1664,https://jlcpcb.com/partdetail/C1664,yes,C0G 50V - bus filter (as Rev C)
-1,C21,1uF 50V,C_0805_2012Metric,C28323,https://jlcpcb.com/partdetail/C28323,yes,X7R 0805
-1,C22,1uF,C_0805_2012Metric,C28323,https://jlcpcb.com/partdetail/C28323,yes,X7R 0805 25V [order the 50V part; it covers the 25V spec]
-1,C23,1nF,C_0603_1608Metric,C106246,https://jlcpcb.com/partdetail/C106246,yes,C0G 50V - Miller waveshaping (~5 us edges)
-1,C24,100pF,C_0603_1608Metric,C14858,https://jlcpcb.com/partdetail/C14858,yes,C0G - noise filter
-1,C26,100nF,C_0603_1608Metric,C14663,https://jlcpcb.com/partdetail/C14663,yes,X7R - LM393 VCC
-1,C27,100nF,C_0603_1608Metric,C14663,https://jlcpcb.com/partdetail/C14663,yes,X7R - VDD
-1,C28,4.7uF,C_0603_1608Metric,C19666,https://jlcpcb.com/partdetail/C19666,yes,"X5R - VDD bulk [16V rating, for the 3.3V rail]"
-1,C29,100nF,C_0603_1608Metric,C14663,https://jlcpcb.com/partdetail/C14663,yes,X7R - NRST filter
-1,C31,100nF,C_0603_1608Metric,C14663,https://jlcpcb.com/partdetail/C14663,yes,X7R - CH340C VCC
-1,C32,100nF,C_0603_1608Metric,C14663,https://jlcpcb.com/partdetail/C14663,yes,X7R - wake comparator supply
-1,C33,100nF,C_0603_1608Metric,C14663,https://jlcpcb.com/partdetail/C14663,yes,X7R - reference bypass
-1,C35,100nF,C_0603_1608Metric,C14663,https://jlcpcb.com/partdetail/C14663,yes,holds BUS_WAKE high about 10ms after a CAN wake pulse
-1,D1,SS26,D_SMA,C727056,https://jlcpcb.com/partdetail/C727056,yes,SS26 60V 2A Schottky - reverse polarity
-1,D2,SMBJ24A,D_SMB,C5353267,https://jlcpcb.com/partdetail/C5353267,yes,SMBJ24A 600W TVS
-1,D3,SS26,D_SMA,C727056,https://jlcpcb.com/partdetail/C727056,yes,SS26 catch diode
-1,D4,GREEN PWR,LED_0603_1608Metric,C72043,https://jlcpcb.com/partdetail/C72043,yes,Green 0603
-1,D5,YELLOW J1850,LED_0603_1608Metric,C72038,https://jlcpcb.com/partdetail/C72038,yes,"Yellow 0603, J1850 activity"
-1,D6,BLUE CAN,LED_0603_1608Metric,C72041,https://jlcpcb.com/partdetail/C72041,yes,Blue 0603
-1,D7,PESD2CAN,SOT-23,C75176,https://jlcpcb.com/partdetail/C75176,yes,"Nexperia PESD2CAN,215"
-1,D10,1N4148W,D_SOD-123,C81598,https://jlcpcb.com/partdetail/C81598,yes,1N4148W - blocks bus->8V0 back-feed
-1,D11,SMAJ24A,D_SMA,C10769,https://jlcpcb.com/partdetail/C10769,yes,SMAJ24A TVS - ESD / transients
-1,D12,RED FAULT,LED_0603_1608Metric,C2286,https://jlcpcb.com/partdetail/C2286,yes,"Red 0603, CAN fault"
-1,D13,B5819W,D_SOD-123,C8598,https://jlcpcb.com/partdetail/C8598,yes,B5819W 40V 1A Schottky - USB 5V OR-ing into VBAT
-1,D14,1N4148W,D_SOD-123,C81598,https://jlcpcb.com/partdetail/C81598,yes,ORs the VPW comparator onto BUS_WAKE; blocks it from clamping the node low
-1,F1,PTC 500mA,Fuse_1206_3216Metric,C75464,https://jlcpcb.com/partdetail/C75464,yes,"Bourns MF-NSMF050-2 (1206, 0.5 A hold)"
-1,J1,DT13-08PB,DT13-08PB,C17285006,https://jlcpcb.com/partdetail/C17285006,yes,"TE DEUTSCH DT13-08PB vehicle I/O, key B, mates DT06-08SB. 1 VBAT, 2 GND, 3 J1850, 4 GND, 5 CANH, 6 CANL, 7 GND, 8 NC [TE DT13-08PB is not a JLCPCB basic part; LCSC C17285006]"
-1,J3,ESP PROG,PinHeader_1x06_P2.54mm_Vertical,C2847672,https://jlcpcb.com/partdetail/C2847672,yes,1x6: 3V3 TX RX EN IO0 GND (USB-UART)
-1,J7,ST-LINK,IDC-Header_2x05_P2.54mm_Vertical,C5665,https://jlcpcb.com/partdetail/C5665,yes,"Shrouded 2x5 IDC, 2.54mm, for the ST-LINK V2 ribbon (case legend RST/SWCLK). Pin 3 SWIM and pins 7-10 (probe 3.3V and 5V outputs) stay open."
-1,J8,USB-C,USB_C_Receptacle_HRO_TYPE-C-31-M-12,C165948,https://jlcpcb.com/partdetail/C165948,yes,"HRO TYPE-C-31-M-12 (LCSC C165948), USB 2.0 16-pin receptacle"
-1,JP1,TERM,PinHeader_1x02_P2.54mm_Vertical,C27543,https://jlcpcb.com/partdetail/C27543,yes,jumper: 120R on/off
-1,JP2,BENCH,PinHeader_1x02_P2.54mm_Vertical,C27543,https://jlcpcb.com/partdetail/C27543,yes,jumper ON only when bench testing without a vehicle
-1,L1,22uH,L_Bourns_SRN6045TA,C2044314,https://jlcpcb.com/partdetail/C2044314,yes,Bourns SRN6045TA-220M
-1,L2,47uH,L_0805_2012Metric,C383408,https://jlcpcb.com/partdetail/C383408,yes,TDK MLZ2012M470WT000 (as Rev C)
-1,Q1,MMBT3904,SOT-23,C426835,https://jlcpcb.com/partdetail/C426835,yes,MMBT3904 NPN
-1,Q2,BCP53-16,SOT-223-3_TabPin2,C85085,https://jlcpcb.com/partdetail/C85085,yes,"BCP53-16 PNP 1A, SOT-223 (tab = C)"
-1,Q3,MMBT3904,SOT-23,C426835,https://jlcpcb.com/partdetail/C426835,yes,auto-reset: DTR/RTS -> EN
-1,Q4,MMBT3904,SOT-23,C426835,https://jlcpcb.com/partdetail/C426835,yes,auto-reset: DTR/RTS -> IO0
-1,Q5,DMP2200UDW,SOT-363_SC-70-6,C2760654,https://jlcpcb.com/partdetail/C2760654,yes,"Diodes DMP2200UDW-13 dual P-channel, SOT-363, -20V. Vgs +/-8V. Rdson 260mohm at -4.5V, 500mohm at -2.5V. FET1 (S1/G1/D1, pins 1/2/6) switches VBAT to VBAT_SW. FET2 (S2/G2/D2, pins 4/5/3) switches +3V3 to 3V3_SW"
-1,Q6,2N7002DW,SOT-363_SC-70-6,C83571,https://jlcpcb.com/partdetail/C83571,yes,"Diodes 2N7002DW-7-F dual N-channel, SOT-363, 60V. Vgs(th) 1.0-2.0V at 250uA. Gates share SW_GATE. D1 (pin 6) pulls 8V0_DIV down, D2 (pin 3) pulls CAN_GATE down"
-1,Q7,DMP2200UDW,SOT-363_SC-70-6,C2760654,https://jlcpcb.com/partdetail/C2760654,yes,"Diodes DMP2200UDW-13 dual P-channel, SOT-363. Same as Q5. FET1 source +3V3, gate CAN_WAKE_B, drain BUS_WAKE. FET2 unused: G2=S2=+3V3, D2 NC"
-1,R1,100k,R_0603_1608Metric,C25803,https://jlcpcb.com/partdetail/C25803,yes,1% 0603
-1,R2,33.2k,R_0603_1608Metric,C2933200,https://jlcpcb.com/partdetail/C2933200,yes,1% (Vout=0.765*(1+33.2/10)=3.30V)
-1,R3,10k,R_0603_1608Metric,C25804,https://jlcpcb.com/partdetail/C25804,yes,1% 0603
-1,R4,1k,R_0603_1608Metric,C21190,https://jlcpcb.com/partdetail/C21190,yes,"awake indicator, powered from 3V3_SW"
-4,R5 R6 R42 R43,10k,R_0603_1608Metric,C25804,https://jlcpcb.com/partdetail/C25804,yes,
-1,R7,1k,R_0603_1608Metric,C21190,https://jlcpcb.com/partdetail/C21190,yes,"J1850 activity LED, STM32 PB0"
-1,R8,1k,R_0603_1608Metric,C21190,https://jlcpcb.com/partdetail/C21190,yes,
-1,R9,100k,R_0603_1608Metric,C25803,https://jlcpcb.com/partdetail/C25803,yes,1% - battery sense
-1,R10,22k,R_0603_1608Metric,C31850,https://jlcpcb.com/partdetail/C31850,yes,1%
-1,R13,10k,R_0603_1608Metric,C25804,https://jlcpcb.com/partdetail/C25804,yes,STB pull-up overcomes the internal pull-down: standby until IO23 drives it low
-1,R14,120R,R_1206_3216Metric,C17909,https://jlcpcb.com/partdetail/C17909,yes,termination
-1,R23,10R,R_0805_2012Metric,C17415,https://jlcpcb.com/partdetail/C17415,yes,0805 - surge limit into 78L08
-1,R24,4.7k,R_0603_1608Metric,C23162,https://jlcpcb.com/partdetail/C23162,yes,
-1,R25,100k,R_0603_1608Metric,C25803,https://jlcpcb.com/partdetail/C25803,yes,driver off while MCU in reset
-1,R26,2.7k,R_0603_1608Metric,C13167,https://jlcpcb.com/partdetail/C13167,yes,PNP base drive: sets rise slew with C23
-1,R27,510R,R_0603_1608Metric,C23193,https://jlcpcb.com/partdetail/C23193,yes,PNP turn-off: sets fall slew with C23 (10k was too slow)
-1,R28,22R,R_1206_3216Metric,C17958,https://jlcpcb.com/partdetail/C17958,yes,1206 - output current limit
-1,R29,10k,R_0603_1608Metric,C25804,https://jlcpcb.com/partdetail/C25804,yes,node load resistor
-1,R30,33k,R_0603_1608Metric,C4216,https://jlcpcb.com/partdetail/C4216,yes,1% - bus divider (x0.3125)
-1,R31,15k,R_0603_1608Metric,C22809,https://jlcpcb.com/partdetail/C22809,yes,1%
-1,R32,10k,R_0603_1608Metric,C25804,https://jlcpcb.com/partdetail/C25804,yes,"1% - threshold ref 1.185V, from 3V3_SW"
-1,R33,5.6k,R_0603_1608Metric,C23189,https://jlcpcb.com/partdetail/C23189,yes,1%
-1,R34,4.7k,R_0603_1608Metric,C23162,https://jlcpcb.com/partdetail/C23162,yes,open-collector pull-up to 3.3V
-1,R35,470k,R_0603_1608Metric,C23178,https://jlcpcb.com/partdetail/C23178,yes,hysteresis (~0.2V at bus)
-1,R36,1k,R_0603_1608Metric,C21190,https://jlcpcb.com/partdetail/C21190,yes,"CAN fault LED, ESP32 IO32"
-1,R37,1k,R_0603_1608Metric,C21190,https://jlcpcb.com/partdetail/C21190,yes,ESP32 IO4 -> NRST (drive open-drain)
-1,R38,1k,R_0805_2012Metric,C17513,https://jlcpcb.com/partdetail/C17513,yes,bench load (no vehicle): faster passive edge
-1,R40,5.1k,R_0603_1608Metric,C23186,https://jlcpcb.com/partdetail/C23186,yes,1% - CC1 pull-down (5 V sink)
-1,R41,5.1k,R_0603_1608Metric,C23186,https://jlcpcb.com/partdetail/C23186,yes,1% - CC2 pull-down (5 V sink)
-1,R44,1k,R_0603_1608Metric,C21190,https://jlcpcb.com/partdetail/C21190,yes,CH340 TX -> ESP RXD0 (lets a J3 adapter override)
-1,R45,10k,R_0603_1608Metric,C25804,https://jlcpcb.com/partdetail/C25804,yes,SPI chip-select pull-up (keeps the STM32 deselected while the ESP32 boots)
-1,R46,0R,R_0603_1608Metric,C21189,https://jlcpcb.com/partdetail/C21189,DNP,"0603 0R SPI link, DNP (IO27 SCK -> PA5). Fit only for SPI."
-1,R47,0R,R_0603_1608Metric,C21189,https://jlcpcb.com/partdetail/C21189,DNP,"0603 0R SPI link, DNP (IO25 MOSI -> PA7). Fit only for SPI."
-1,R48,0R,R_0603_1608Metric,C21189,https://jlcpcb.com/partdetail/C21189,DNP,"0603 0R SPI link, DNP (PA6 MISO -> IO26). Fit only for SPI."
-1,R49,0R,R_0603_1608Metric,C21189,https://jlcpcb.com/partdetail/C21189,DNP,"0603 0R SPI link, DNP (IO14 CS -> PA4 NSS). Fit only for SPI."
-1,R50,0R,R_0603_1608Metric,C21189,https://jlcpcb.com/partdetail/C21189,DNP,"0603 0R SPI link, DNP (PA0 DRDY -> IO13). Fit only for SPI."
-1,R51,0R,R_0603_1608Metric,C21189,https://jlcpcb.com/partdetail/C21189,yes,"0603 0R UART link, fit (IO17 TX2 -> PA10 USART1_RX). Omit when SPI is fitted."
-1,R52,0R,R_0603_1608Metric,C21189,https://jlcpcb.com/partdetail/C21189,yes,"0603 0R UART link, fit (PA9 USART1_TX -> IO16 RX2). Omit when SPI is fitted."
-1,R53,470k,R_0603_1608Metric,C23178,https://jlcpcb.com/partdetail/C23178,yes,"wake divider, series with R54"
-1,R54,100k,R_0603_1608Metric,C25803,https://jlcpcb.com/partdetail/C25803,yes,wake divider
-1,R55,100k,R_0603_1608Metric,C25803,https://jlcpcb.com/partdetail/C25803,yes,wake divider bottom. Trip = 0.579*670/100 = 3.88V on the bus
-1,R56,470k,R_0603_1608Metric,C23178,https://jlcpcb.com/partdetail/C23178,yes,"wake reference top, 0.579V"
-1,R57,100k,R_0603_1608Metric,C25803,https://jlcpcb.com/partdetail/C25803,yes,wake reference bottom
-1,R58,47k,R_0603_1608Metric,C25819,https://jlcpcb.com/partdetail/C25819,yes,"8V0-switch gate pull-up, FET off until RUN. Divider with R59"
-1,R59,75k,R_0603_1608Metric,C23242,https://jlcpcb.com/partdetail/C23242,yes,"gate divider with R58: |Vgs| 4.62V at 12V and 7.70V at 20V, so at least 4.5V for 260mohm and under the DMP2200 +/-8V gate limit"
-1,R60,10k,R_0603_1608Metric,C25804,https://jlcpcb.com/partdetail/C25804,yes,RUN to both Q6 gates
-1,R61,100k,R_0603_1608Metric,C25803,https://jlcpcb.com/partdetail/C25803,yes,holds RUN low while PB5 is high-Z (reset and stop)
-1,R62,100k,R_0603_1608Metric,C25803,https://jlcpcb.com/partdetail/C25803,yes,"3V3-switch gate pull-up, FET off until RUN"
-1,R64,10k,R_0603_1608Metric,C25804,https://jlcpcb.com/partdetail/C25804,yes,option: remove to leave BUS_WAKE as VPW-only
-1,R65,100k,R_0603_1608Metric,C25803,https://jlcpcb.com/partdetail/C25803,yes,BUS_WAKE idle low
-1,R66,100k,R_0603_1608Metric,C25803,https://jlcpcb.com/partdetail/C25803,yes,"holds Q7 FET1 off while RXD is high, and if R64 is removed"
-1,SW1,RESET,SW_SPST_TL3342,,,yes,E-Switch TL3342 [E-Switch TL3342 is not a confirmed JLCPCB part; order it separately]
-1,SW2,BOOT,SW_SPST_TL3342,,,yes,E-Switch TL3342 [E-Switch TL3342 is not a confirmed JLCPCB part; order it separately]
-1,U1,LMR16006XDDCR,SOT-23-6,C87080,https://jlcpcb.com/partdetail/C87080,yes,TI LMR16006XDDCR 60V 0.6A buck -> 3.3V
-1,U3,ESP32-WROOM-32E-N4,ESP32-WROOM-32,C701341,https://jlcpcb.com/partdetail/C701341,yes,Espressif ESP32-WROOM-32E-N4
-1,U5,TCAN334GDR,SOIC-8_3.9x4.9mm_P1.27mm,C189939,https://jlcpcb.com/partdetail/C189939,yes,"TI TCAN334GDR. VCC on always-on +3V3 so standby wake still runs. SHDN grounded (internal pull-down, high disables wake). STB high = standby, internal pull-down"
-1,U8,STM32G031K8U6,UFQFPN-32-1EP_5x5mm_P0.5mm_EP3.5x3.5mm,C432207,https://jlcpcb.com/partdetail/C432207,yes,"ST STM32G031K8U6 UFQFPN32 - J1850 VPW coprocessor, SPI1 slave or USART1"
-1,U9,78L08,SOT-89-3,C39490,https://jlcpcb.com/partdetail/C39490,yes,"L78L08ACUTR / MC78L08ACHT1G, 8V 100mA, SOT-89"
-1,U10,LM393,SOIC-8_3.9x4.9mm_P1.27mm,C67470,https://jlcpcb.com/partdetail/C67470,yes,"LM393DR dual comparator (half 2 unused, tied off)"
-1,U11,USBLC6-2SC6,SOT-23-6,C7519,https://jlcpcb.com/partdetail/C7519,yes,ST USBLC6-2SC6 USB ESD (flow-through)
-1,U12,CH340C,SOIC-16_3.9x9.9mm_P1.27mm,C84681,https://jlcpcb.com/partdetail/C84681,yes,"WCH CH340C USB-UART, internal clock, 3.3 V (V3 tied to VCC)"
-1,U13,TLV3691,SOT-353_SC-70-5,C180352,https://jlcpcb.com/partdetail/C180352,yes,"TI TLV3691IDCKR nanopower comparator, 75nA, push-pull, SC-70-5"
+"Reference","Value","Datasheet","Footprint","Qty","DNP","MPN","LCSC"
+"C1","10uF 50V","https://jlcpcb.com/partdetail/C13585","Capacitor_SMD:C_1206_3216Metric","1","","10uF 50V","C13585"
+"C2","100nF 50V","https://jlcpcb.com/partdetail/C14663","Capacitor_SMD:C_0603_1608Metric","1","","100nF 50V","C14663"
+"C3,C9,C11,C14,C25,C26,C27,C29,C31,C32,C33,C35","100nF","https://jlcpcb.com/partdetail/C14663","Capacitor_SMD:C_0603_1608Metric","12","","100nF","C14663"
+"C4,C5,C7","22uF 10V","https://jlcpcb.com/partdetail/C5672","Capacitor_SMD:C_1206_3216Metric","3","","22uF 10V","C5672"
+"C8","10uF","https://jlcpcb.com/partdetail/C15850","Capacitor_SMD:C_0805_2012Metric","1","","10uF","C15850"
+"C10,C15","1uF","https://jlcpcb.com/partdetail/C14663,https://jlcpcb.com/partdetail/C15849","Capacitor_SMD:C_0603_1608Metric","2","","100nF,1uF","C14663,C15849"
+"C17","330pF","https://jlcpcb.com/partdetail/C1664","Capacitor_SMD:C_0603_1608Metric","1","","330pF","C1664"
+"C21","1uF 50V","https://jlcpcb.com/partdetail/C28323","Capacitor_SMD:C_0805_2012Metric","1","","1uF 50V","C28323"
+"C22","1uF","https://jlcpcb.com/partdetail/C28323","Capacitor_SMD:C_0805_2012Metric","1","","1uF","C28323"
+"C23","1nF","https://jlcpcb.com/partdetail/C106246","Capacitor_SMD:C_0603_1608Metric","1","","1nF","C106246"
+"C24","100pF","https://jlcpcb.com/partdetail/C14858","Capacitor_SMD:C_0603_1608Metric","1","","100pF","C14858"
+"C28","4.7uF","https://jlcpcb.com/partdetail/C19666","Capacitor_SMD:C_0603_1608Metric","1","","4.7uF","C19666"
+"D1,D3","SS26","https://jlcpcb.com/partdetail/C727056","Diode_SMD:D_SMA","2","","SS26","C727056"
+"D2","SMBJ24A","https://jlcpcb.com/partdetail/C5353267","Diode_SMD:D_SMB","1","","SMBJ24A","C5353267"
+"D4","Green","https://jlcpcb.com/partdetail/C72043","LED_SMD:LED_0603_1608Metric","1","","GREEN PWR","C72043"
+"D5","Yellow","https://jlcpcb.com/partdetail/C72038","LED_SMD:LED_0603_1608Metric","1","","YELLOW J1850","C72038"
+"D6","Blue","https://jlcpcb.com/partdetail/C72041","LED_SMD:LED_0603_1608Metric","1","","BLUE CAN","C72041"
+"D7","PESD2CANFD60","https://jlcpcb.com/partdetail/C46460371","Package_TO_SOT_SMD:SOT-23","1","","PESD2CANFD60LT-QR","C46460371"
+"D10,D14","1N4148W","https://jlcpcb.com/partdetail/C81598","Diode_SMD:D_SOD-123","2","","1N4148W","C81598"
+"D11","SMAJ24A","https://jlcpcb.com/partdetail/C10769","Diode_SMD:D_SMA","1","","SMAJ24A","C10769"
+"D12","Red","https://jlcpcb.com/partdetail/C2286","LED_SMD:LED_0603_1608Metric","1","","RED FAULT","C2286"
+"D13","B5819W","https://jlcpcb.com/partdetail/C8598","Diode_SMD:D_SOD-123","1","","B5819W","C8598"
+"F1","PTC 500mA","https://jlcpcb.com/partdetail/C75464","Fuse:Fuse_1206_3216Metric","1","","PTC 500mA","C75464"
+"J1","DT13-08PB","https://jlcpcb.com/partdetail/C17285006","J1850_CAN_Bridge:DT13-08PB","1","","DT13-08PB","C17285006"
+"J3","ESP PROG","https://jlcpcb.com/partdetail/C2847672","Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical","1","","ESP PROG","C2847672"
+"J7","ST-LINK","https://jlcpcb.com/partdetail/C5665","Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical","1","","ST-LINK","C5665"
+"J8","USB-C","https://www.usb.org/sites/default/files/documents/usb_type-c.zip","Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12","1","","USB-C","C165948"
+"L1","22uH","https://jlcpcb.com/partdetail/C2044314","Inductor_SMD:L_Bourns_SRN6045TA","1","","22uH","C2044314"
+"L2","47uH","https://jlcpcb.com/partdetail/C383408","Inductor_SMD:L_0805_2012Metric","1","","47uH","C383408"
+"Q1,Q3,Q4","MMBT3904","https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf","Package_TO_SOT_SMD:SOT-23","3","","MMBT3904","C426835"
+"Q2","BCP53-16","http://www.onsemi.com/pub_link/Collateral/BCP53T1-D.PDF","Package_TO_SOT_SMD:SOT-223-3_TabPin2","1","","BCP53-16","C85085"
+"Q5,Q7","DMP2200UDW","https://jlcpcb.com/partdetail/C2760654","Package_TO_SOT_SMD:SOT-363_SC-70-6","2","","DMP2200UDW","C2760654"
+"Q6","2N7002DW","https://jlcpcb.com/partdetail/C83571","Package_TO_SOT_SMD:SOT-363_SC-70-6","1","","2N7002DW","C83571"
+"R1,R9,R25,R54,R55,R57,R61,R62,R65,R66","100k","https://jlcpcb.com/partdetail/C25803","Resistor_SMD:R_0603_1608Metric","10","","100k","C25803"
+"R2","33.2k","https://jlcpcb.com/partdetail/C2933200","Resistor_SMD:R_0603_1608Metric","1","","33.2k","C2933200"
+"R3,R5,R6,R13,R29,R32,R42,R43,R45,R64","10k","https://jlcpcb.com/partdetail/C25804","Resistor_SMD:R_0603_1608Metric","10","","10k","C25804"
+"R4,R7,R8,R36,R37,R44","1k","https://jlcpcb.com/partdetail/C21190","Resistor_SMD:R_0603_1608Metric","6","","1k","C21190"
+"R10","22k","https://jlcpcb.com/partdetail/C31850","Resistor_SMD:R_0603_1608Metric","1","","22k","C31850"
+"R11,R12,R51,R52","0R","https://jlcpcb.com/partdetail/C15402,https://jlcpcb.com/partdetail/C21189","Resistor_SMD:R_0603_1608Metric","4","","0R","C15402,C21189"
+"R14","120R","https://jlcpcb.com/partdetail/C17909","Resistor_SMD:R_1206_3216Metric","1","","120R","C17909"
+"R24,R34","4.7k","https://jlcpcb.com/partdetail/C23162","Resistor_SMD:R_0603_1608Metric","2","","4.7k","C23162"
+"R26","2.7k","https://jlcpcb.com/partdetail/C13167","Resistor_SMD:R_0603_1608Metric","1","","2.7k","C13167"
+"R27","510R","https://jlcpcb.com/partdetail/C23193","Resistor_SMD:R_0603_1608Metric","1","","510R","C23193"
+"R28","22R","https://jlcpcb.com/partdetail/C17958","Resistor_SMD:R_1206_3216Metric","1","","22R","C17958"
+"R30","33k","https://jlcpcb.com/partdetail/C4216","Resistor_SMD:R_0603_1608Metric","1","","33k","C4216"
+"R31","15k","https://jlcpcb.com/partdetail/C22809","Resistor_SMD:R_0603_1608Metric","1","","15k","C22809"
+"R33","5.6k","https://jlcpcb.com/partdetail/C23189","Resistor_SMD:R_0603_1608Metric","1","","5.6k","C23189"
+"R35,R53,R56","470k","https://jlcpcb.com/partdetail/C23178","Resistor_SMD:R_0603_1608Metric","3","","470k","C23178"
+"R40,R41","5.1k","https://jlcpcb.com/partdetail/C23186","Resistor_SMD:R_0603_1608Metric","2","","5.1k","C23186"
+"R46,R47,R48,R49,R50","0R","https://jlcpcb.com/partdetail/C21189","Resistor_SMD:R_0603_1608Metric","5","DNP","0R","C21189"
+"R58","47k","https://jlcpcb.com/partdetail/C25819","Resistor_SMD:R_0603_1608Metric","1","","47k","C25819"
+"R59","75k","https://jlcpcb.com/partdetail/C23242","Resistor_SMD:R_0603_1608Metric","1","","75k","C23242"
+"R60","100","https://jlcpcb.com/partdetail/C25804","Resistor_SMD:R_0603_1608Metric","1","","10k","C25804"
+"SW1","RESET","","Button_Switch_SMD:SW_SPST_TL3342","1","","RESET",""
+"SW2","BOOT","","Button_Switch_SMD:SW_SPST_TL3342","1","","BOOT",""
+"U1","LMR16006XDDCR","http://www.ti.com/lit/ds/symlink/lmr16006y-q1.pdf","Package_TO_SOT_SMD:SOT-23-6","1","","LMR16006XDDCR","C87080"
+"U3","ESP32-WROOM-32E-N4","https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32e_esp32-wroom-32ue_datasheet_en.pdf","RF_Module:ESP32-WROOM-32E","1","","ESP32-WROOM-32E-N4","C701341"
+"U5","TCAN334GDR","http://www.ti.com/lit/ds/symlink/tcan337.pdf","Package_SO:SOIC-8_3.9x4.9mm_P1.27mm","1","","TCAN334GDR","C189939"
+"U8","STM32G031K8U6","https://www.st.com/resource/en/datasheet/stm32g031k8.pdf","Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm","1","","STM32G031K8U6","C432207"
+"U9","78L08","http://www.st.com/content/ccc/resource/technical/document/datasheet/15/55/e5/aa/23/5b/43/fd/CD00000446.pdf/files/CD00000446.pdf/jcr:content/translations/en.CD00000446.pdf","Package_TO_SOT_SMD:SOT-89-3","1","","78L08","C39490"
+"U10","LM393","http://www.ti.com/lit/ds/symlink/lm393.pdf","Package_SO:SOIC-8_3.9x4.9mm_P1.27mm","1","","LM393","C67470"
+"U11","USBLC6-2SC6","https://www.st.com/resource/en/datasheet/usblc6-2.pdf","Package_TO_SOT_SMD:SOT-23-6","1","","USBLC6-2SC6","C7519"
+"U12","CH340C","https://datasheet.lcsc.com/szlcsc/Jiangsu-Qin-Heng-CH340C_C84681.pdf","Package_SO:SOIC-16_3.9x9.9mm_P1.27mm","1","","CH340C","C84681"
+"U13","TLV3691","https://jlcpcb.com/partdetail/C180352","Package_TO_SOT_SMD:SOT-353_SC-70-5","1","","TLV3691","C180352"

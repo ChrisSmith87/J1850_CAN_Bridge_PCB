@@ -30,15 +30,15 @@ ESP32 GPIOs used by firmware (ESP32-WROOM-32E module pin in parentheses):
 
 | ESP32 GPIO | Direction | Connects to | Net | Notes |
 |---|---|---|---|---|
-| IO17 / TX2 (28) | out | STM32 PA10 USART1_RX via R51 | ESP_TX → STM_RX | UART2 to the coprocessor |
-| IO16 / RX2 (27) | in | STM32 PA9 USART1_TX via R52 | ESP_RX ← STM_TX | UART2 from the coprocessor |
-| IO4 (26) | open-drain out | STM32 NRST via R37 1 k | ESP_STM_RST | Hold low to reset the STM32 |
+| IO17 / TX2 (28) | out | STM32 PB7 USART1_RX via R51 | ESP_TX → STM_RX | UART2 to the coprocessor |
+| IO16 / RX2 (27) | in | STM32 PB6 USART1_TX via R52 | ESP_RX ← STM_TX | UART2 from the coprocessor |
+| IO4 (26) | open-drain out | STM32 NRST (PF2) via R37 1 k | ESP_STM_RST | Hold low to reset the STM32 |
 | IO21 (33) | out | TCAN334G TXD | CAN_TX | TWAI TX |
-| IO22 (36) | in | TCAN334G RXD | CAN_RX | TWAI RX |
-| IO39 (5) | in | same CAN_RX net | CAN_RX | Second copy of RXD (RTC-capable) |
+| IO22 (36) | in | TCAN334G RXD via R12 0 Ω | CAN_RX | TWAI RX |
+| IO39 (5) | in | TCAN334G RXD via R11 0 Ω | CAN_RX | Same RXD, RTC-capable. Not a TWAI pin |
 | IO23 (37) | out | TCAN334G STB | CAN_STB | Drive low for normal mode. R13 pulls STB high (standby) |
 | IO32 (8) | out | red LED D12 via R36 | LED_CAN_FAULT | CAN fault LED |
-| IO33 (9) | out | blue LED D6 via R8 | LED_CAN | CAN activity LED |
+| IO33 (9) | out | blue LED D6 via R8 | LED_CAN_ACT | CAN activity LED |
 | IO34 (6) | in | BUS_WAKE | BUS_WAKE | High on J1850 or CAN wake. RTC-capable |
 | IO35 (7) | analog in | VBAT divider R9/R10 | VSENSE | Battery / USB-vs-12 V sense |
 | IO0 (25) | in | BOOT switch SW2, CH340 auto-reset | IO0 | Programming |
@@ -52,12 +52,12 @@ STM32 coprocessor pins that firmware uses:
 
 | STM32 | Function |
 |---|---|
-| PA9 / PA10 | USART1 TX / RX (UART link to the ESP32) |
+| PB6 / PB7 | USART1 TX / RX (UART link to the ESP32). PA9/PA10 are unconnected |
 | PB3 | VPW_TX, high = drive the J1850 bus active |
 | PB4 | VPW_RX, high = bus active |
-| PB0 | yellow J1850 activity LED |
+| PB0 | yellow J1850 activity LED (D4) |
 | PB1 | BUS_WAKE input |
-| PB5 | RUN, high = 8 V rail and 3V3_SW on |
+| PB5 | RUN (PWR_EN), high = 8 V rail and 3V3_SW on |
 
 ## Discrete VPW transceiver
 
