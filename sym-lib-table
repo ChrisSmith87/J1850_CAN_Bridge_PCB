@@ -1,0 +1,10 @@
+(sym_lib_table
+	(version 7)
+	(lib
+		(name "J1850_CAN_Bridge")
+		(type "KiCad")
+		(uri "${KIPRJMOD}/libraries/J1850_CAN_Bridge.kicad_sym")
+		(options "")
+		(descr "Downloaded LCSC/EasyEDA symbols for remaining J2C parts")
+	)
+)
