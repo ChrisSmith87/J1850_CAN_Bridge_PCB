@@ -14105,7 +14105,7 @@
 		(dnp no)
 		(uuid "4e4553c6-0a51-4a7a-9239-66bc58624a27")
 		(property "Reference" "R37"
-			(at 274.32 47.244 0)
+			(at 274.32 47.498 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -14115,7 +14115,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 274.32 52.324 0)
+			(at 274.574 51.816 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -15361,7 +15361,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+		(property "Footprint" "Connector_USB:USB_C_Receptacle_G-Switch_GT-USB-7051x"
 			(at 31.75 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -15372,7 +15372,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
+		(property "Datasheet" "https://datasheet.lcsc.com/lcsc/2108072030_G-Switch-GT-USB-7051A_C2843970.pdf"
 			(at 31.75 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -15383,7 +15383,7 @@
 				)
 			)
 		)
-		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
+		(property "Description" "USB 2.0 Type-C vertical SMT receptacle, G-Switch GT-USB-7051A. LCSC C2843970."
 			(at 31.75 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -15394,7 +15394,7 @@
 				)
 			)
 		)
-		(property "MPN" "USB-C"
+		(property "MPN" "GT-USB-7051A"
 			(at 31.75 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -15405,7 +15405,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C165948"
+		(property "LCSC" "C2843970"
 			(at 31.75 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -15416,7 +15416,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "https://jlcpcb.com/partdetail/C165948"
+		(property "JLCPCB" "https://jlcpcb.com/partdetail/C2843970"
 			(at 31.75 170.18 0)
 			(hide yes)
 			(show_name no)

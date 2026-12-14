@@ -7,20 +7,20 @@ The STM32 interfaces with the main processor, the ESP32 via UART. The ESP32 is r
 
 ## Board Connector
 
-Vehicle I/O is **J1**, a TE Deutsch **DT13-08PB** right-angle 8-pin sealed header (key B). It mates with a **DT06-08SB** plug. This is the only vehicle harness connector; J7 is ST-LINK only.
+Vehicle I/O is **J1**, a TE Deutsch **DT13-08PB** right-angle 8-pin sealed header (key B). It mates with a **DT06-08SB** plug. **J9** is an optional JST XA **B05B-XASK-1** vertical 5-pin header (LCSC C265079, mates XAP-05V-1) if the DT is DNP. J7 is ST-LINK only. **J8** is a vertical USB-C receptacle (G-Switch **GT-USB-7051A**, LCSC C2843970) for ESP32 programming.
 
 Cavity numbering is 1–4 on one row and 5–8 on the other, as marked on the DT housing.
 
 | Pin | Net | Function |
 |---|---|---|
 | 1 | VBAT_IN | Vehicle 12 V supply. Reverse-polarity protected by D1 (SS26) into VBAT. |
-| 2 | GND | Vehicle ground |
-| 3 | J1850_BUS | SAE J1850 VPW bus |
-| 4 | GND | Vehicle ground |
-| 5 | CANH | CAN high |
-| 6 | CANL | CAN low |
-| 7 | GND | Vehicle ground |
-| 8 | — | No connect |
+| 2 | J1850_BUS | SAE J1850 VPW bus |
+| 3 | — | No connect |
+| 4 | — | No connect |
+| 5 | — | No connect |
+| 6 | CANH | CAN high |
+| 7 | CANL | CAN low |
+| 8 | GND | Vehicle ground |
 
 ## Block connections
 
