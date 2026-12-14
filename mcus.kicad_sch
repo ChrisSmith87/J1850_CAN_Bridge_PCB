@@ -7882,6 +7882,10 @@
 			(embedded_fonts no)
 		)
 		(symbol "Transistor_BJT:MMBT3904"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -7935,6 +7939,28 @@
 				)
 			)
 			(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "NPN"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=B 2=E 3=C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -8930,6 +8956,12 @@
 		(uuid "84b6fc97-60f1-43c6-93c0-5b28eee8c88d")
 	)
 	(junction
+		(at 49.53 55.88)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "899f7b2e-d675-4e08-9cd3-02db9c700790")
+	)
+	(junction
 		(at 64.77 162.56)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -8952,8 +8984,24 @@
 		(uuid "1bf61ad8-127c-4dec-9fe5-1eb7d3d009b0")
 	)
 	(no_connect
+		(at 300.99 57.15)
+		(uuid "21240695-f032-47d6-b1d4-17d5beba822e")
+	)
+	(no_connect
 		(at 100.33 83.82)
 		(uuid "2db0243a-0090-43ca-83e1-2fdd622279a0")
+	)
+	(no_connect
+		(at 336.55 82.55)
+		(uuid "340c777a-a02a-4bcc-aefe-33cd0a35f6e4")
+	)
+	(no_connect
+		(at 336.55 72.39)
+		(uuid "3b041728-68f2-496b-a518-2f97adc0ee61")
+	)
+	(no_connect
+		(at 300.99 87.63)
+		(uuid "48321986-4664-4509-90cd-2d490a50831e")
 	)
 	(no_connect
 		(at 312.42 118.11)
@@ -8962,6 +9010,14 @@
 	(no_connect
 		(at 100.33 63.5)
 		(uuid "507405bb-5743-456d-abc6-99ca500489fe")
+	)
+	(no_connect
+		(at 300.99 85.09)
+		(uuid "57825cea-db43-49c2-864f-2cbabfeff7d4")
+	)
+	(no_connect
+		(at 300.99 59.69)
+		(uuid "5c04d249-a7eb-460b-9a1c-0a992d17fb08")
 	)
 	(no_connect
 		(at 166.37 180.34)
@@ -8974,6 +9030,10 @@
 	(no_connect
 		(at 100.33 73.66)
 		(uuid "6cc547aa-5808-4c18-9197-2bb0a11ec014")
+	)
+	(no_connect
+		(at 336.55 54.61)
+		(uuid "6d3dcb84-8e5a-412d-9343-2431de295879")
 	)
 	(no_connect
 		(at 100.33 55.88)
@@ -8996,6 +9056,10 @@
 		(uuid "a9689a7e-047f-4f87-998d-be16c5a9ee0a")
 	)
 	(no_connect
+		(at 336.55 69.85)
+		(uuid "c4c5d159-6084-4831-a6fa-00517018a548")
+	)
+	(no_connect
 		(at 46.99 185.42)
 		(uuid "d1674966-8b30-45ca-8e35-7760811a7340")
 	)
@@ -9004,12 +9068,32 @@
 		(uuid "d1df50ca-d36f-4062-aa44-46b6acc70ccc")
 	)
 	(no_connect
+		(at 300.99 54.61)
+		(uuid "e2d797b7-23d7-46a8-9e2b-5143e2bb5058")
+	)
+	(no_connect
+		(at 336.55 74.93)
+		(uuid "e4fec84e-6fb5-4f56-9c0e-4282be8624a6")
+	)
+	(no_connect
+		(at 336.55 52.07)
+		(uuid "e52f18b7-f8f8-4bf0-ab7d-9cf72b936043")
+	)
+	(no_connect
+		(at 300.99 69.85)
+		(uuid "e8907156-87dc-45a3-9f6e-5e8a73ab99bf")
+	)
+	(no_connect
 		(at 166.37 177.8)
 		(uuid "f08f07c8-59bf-4ac2-9151-9e55e294e11e")
 	)
 	(no_connect
 		(at 325.12 118.11)
 		(uuid "f9aa2598-74c6-478f-a358-ed80b96b3438")
+	)
+	(no_connect
+		(at 336.55 57.15)
+		(uuid "fb9fdf40-2b6d-41ef-8e27-194ca1358ca1")
 	)
 	(wire
 		(pts
@@ -9123,7 +9207,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 53.34) (xy 39.37 53.34)
+			(xy 49.53 55.88) (xy 39.37 55.88)
 		)
 		(stroke
 			(width 0)
@@ -10123,7 +10207,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 53.34) (xy 49.53 58.42)
+			(xy 49.53 53.34) (xy 49.53 55.88)
 		)
 		(stroke
 			(width 0)
@@ -10383,7 +10467,7 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 53.34) (xy 39.37 57.15)
+			(xy 39.37 55.88) (xy 39.37 57.15)
 		)
 		(stroke
 			(width 0)
@@ -10520,6 +10604,16 @@
 			(type default)
 		)
 		(uuid "d596e8be-7596-4773-b727-7a04d1ebc892")
+	)
+	(wire
+		(pts
+			(xy 49.53 55.88) (xy 49.53 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5d3a856-e18e-4cd3-aea4-f41920ef4e80")
 	)
 	(wire
 		(pts
@@ -11757,7 +11851,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C84681"
+		(property "Datasheet" "https://datasheet.lcsc.com/szlcsc/Jiangsu-Qin-Heng-CH340C_C84681.pdf"
 			(at 156.21 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -11768,7 +11862,7 @@
 				)
 			)
 		)
-		(property "Description" "WCH CH340C USB-UART, internal clock, 3.3 V (V3 tied to VCC)"
+		(property "Description" "USB serial converter, crystal-less, UART, SOIC-16"
 			(at 156.21 175.26 0)
 			(hide yes)
 			(show_name no)
@@ -11922,7 +12016,7 @@
 				)
 			)
 		)
-		(property "Description" "E-Switch TL3342"
+		(property "Description" "Single Pole Single Throw (SPST) switch"
 			(at 116.84 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -12034,7 +12128,7 @@
 				)
 			)
 		)
-		(property "Description" "0603 0R UART link, fit (IO17 TX2 -> PA10 USART1_RX). Omit when SPI is fitted."
+		(property "Description" "Resistor"
 			(at 201.93 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -12146,7 +12240,7 @@
 				)
 			)
 		)
-		(property "Description" "0603 0R SPI link, DNP (IO25 MOSI -> PA7). Fit only for SPI."
+		(property "Description" "Resistor"
 			(at 201.93 60.96 0)
 			(hide yes)
 			(show_name no)
@@ -12258,7 +12352,7 @@
 				)
 			)
 		)
-		(property "Description" "0603 0R UART link, fit (PA9 USART1_TX -> IO16 RX2). Omit when SPI is fitted."
+		(property "Description" "Resistor"
 			(at 201.93 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -12526,7 +12620,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 49.53 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -12638,7 +12732,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 214.63 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -12751,7 +12845,7 @@
 				)
 			)
 		)
-		(property "Description" "Shrouded 2x5 IDC, 2.54mm, for the ST-LINK V2 ribbon (case legend RST/SWCLK). Pin 3 SWIM and pins 7-10 (probe 3.3V and 5V outputs) stay open."
+		(property "Description" "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 317.5 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -12889,7 +12983,7 @@
 				)
 			)
 		)
-		(property "Description" "X7R - VDD"
+		(property "Description" "Unpolarized capacitor"
 			(at 283.21 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -13235,7 +13329,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 58.42 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -13349,7 +13443,7 @@
 				)
 			)
 		)
-		(property "Description" "1x6: 3V3 TX RX EN IO0 GND (USB-UART)"
+		(property "Description" "Generic connector, single row, 01x06, script generated (kicad-library-utils/schlib/autogen/connector/)"
 			(at 135.89 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -13475,7 +13569,7 @@
 				)
 			)
 		)
-		(property "Description" "X7R"
+		(property "Description" "Unpolarized capacitor"
 			(at 34.29 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -13565,7 +13659,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:UFQFPN-32-1EP_5x5mm_P0.5mm_EP3.5x3.5mm"
+		(property "Footprint" "Package_DFN_QFN:QFN-32-1EP_5x5mm_P0.5mm_EP3.45x3.45mm"
 			(at 318.77 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -13576,7 +13670,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C432207"
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32g031k8.pdf"
 			(at 318.77 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -13587,7 +13681,7 @@
 				)
 			)
 		)
-		(property "Description" "ST STM32G031K8U6 UFQFPN32 - J1850 VPW coprocessor, SPI1 slave or USART1"
+		(property "Description" "STMicroelectronics Arm Cortex-M0+ MCU, 64KB flash, 8KB RAM, 64 MHz, 1.7-3.6V, 30 GPIO, UFQFPN32"
 			(at 318.77 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -13792,7 +13886,7 @@
 				)
 			)
 		)
-		(property "Description" "M3 mounting hole"
+		(property "Description" "Mounting Hole without connection"
 			(at 91.44 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -14052,7 +14146,7 @@
 				)
 			)
 		)
-		(property "Description" "ESP32 IO4 -> NRST (drive open-drain)"
+		(property "Description" "Resistor"
 			(at 274.32 49.53 0)
 			(hide yes)
 			(show_name no)
@@ -14243,7 +14337,7 @@
 				)
 			)
 		)
-		(property "Description" "1% - CC1 pull-down (5 V sink)"
+		(property "Description" "Resistor"
 			(at 53.34 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -14355,7 +14449,7 @@
 				)
 			)
 		)
-		(property "Description" "Blue 0603"
+		(property "Description" "Light emitting diode"
 			(at 322.58 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -14389,6 +14483,17 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C72041"
+			(at 322.58 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
 			(at 322.58 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -14777,7 +14882,7 @@
 				)
 			)
 		)
-		(property "Description" "X7R - NRST filter"
+		(property "Description" "Unpolarized capacitor"
 			(at 283.21 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -14889,7 +14994,7 @@
 				)
 			)
 		)
-		(property "Description" "Yellow 0603, J1850 activity"
+		(property "Description" "Light emitting diode"
 			(at 334.01 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -14923,6 +15028,17 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C72038"
+			(at 334.01 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
 			(at 334.01 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -15155,7 +15271,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 214.63 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -15256,7 +15372,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C165948"
+		(property "Datasheet" "https://www.usb.org/sites/default/files/documents/usb_type-c.zip"
 			(at 31.75 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -15267,7 +15383,7 @@
 				)
 			)
 		)
-		(property "Description" "HRO TYPE-C-31-M-12 (LCSC C165948), USB 2.0 16-pin receptacle"
+		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
 			(at 31.75 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -15424,7 +15540,7 @@
 				)
 			)
 		)
-		(property "Description" "Bourns MF-NSMF050-2 (1206, 0.5 A hold)"
+		(property "Description" "Fuse"
 			(at 62.23 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -15613,7 +15729,7 @@
 				)
 			)
 		)
-		(property "Description" "0603 0R SPI link, DNP (PA6 MISO -> IO26). Fit only for SPI."
+		(property "Description" "Resistor"
 			(at 201.93 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -15725,7 +15841,7 @@
 				)
 			)
 		)
-		(property "Description" "M3 mounting hole"
+		(property "Description" "Mounting Hole without connection"
 			(at 60.96 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -15833,7 +15949,7 @@
 				)
 			)
 		)
-		(property "Description" "awake indicator, powered from 3V3_SW"
+		(property "Description" "Resistor"
 			(at 300.99 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -15947,7 +16063,7 @@
 				)
 			)
 		)
-		(property "Description" "Green 0603"
+		(property "Description" "Light emitting diode"
 			(at 300.99 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -15981,6 +16097,17 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C72043"
+			(at 300.99 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
 			(at 300.99 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -16138,7 +16265,7 @@
 				)
 			)
 		)
-		(property "Description" "X5R - VDD bulk"
+		(property "Description" "Unpolarized capacitor"
 			(at 273.05 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -16404,7 +16531,7 @@
 				)
 			)
 		)
-		(property "Description" "M3 mounting hole"
+		(property "Description" "Mounting Hole without connection"
 			(at 45.72 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -16513,7 +16640,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 109.22 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -16704,7 +16831,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 110.49 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -16816,7 +16943,7 @@
 				)
 			)
 		)
-		(property "Description" "0603 0R SPI link, DNP (IO14 CS -> PA4 NSS). Fit only for SPI."
+		(property "Description" "Resistor"
 			(at 201.93 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -16930,7 +17057,7 @@
 				)
 			)
 		)
-		(property "Description" "E-Switch TL3342"
+		(property "Description" "Single Pole Single Throw (SPST) switch"
 			(at 39.37 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -17044,7 +17171,7 @@
 				)
 			)
 		)
-		(property "Description" "X7R - CH340C VCC"
+		(property "Description" "Unpolarized capacitor"
 			(at 130.81 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -17158,7 +17285,7 @@
 				)
 			)
 		)
-		(property "Description" "SPI chip-select pull-up (keeps the STM32 deselected while the ESP32 boots)"
+		(property "Description" "Resistor"
 			(at 355.6 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -17270,7 +17397,7 @@
 				)
 			)
 		)
-		(property "Description" "0603 0R SPI link, DNP (IO27 SCK -> PA5). Fit only for SPI."
+		(property "Description" "Resistor"
 			(at 201.93 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -17613,7 +17740,7 @@
 				)
 			)
 		)
-		(property "Description" "0603 0R SPI link, DNP (PA0 DRDY -> IO13). Fit only for SPI."
+		(property "Description" "Resistor"
 			(at 201.93 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -17802,7 +17929,7 @@
 				)
 			)
 		)
-		(property "Description" "CH340 TX -> ESP RXD0 (lets a J3 adapter override)"
+		(property "Description" "Resistor"
 			(at 177.8 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -17914,7 +18041,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Resistor"
 			(at 322.58 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -18015,7 +18142,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C7519"
+		(property "Datasheet" "https://www.st.com/resource/en/datasheet/usblc6-2.pdf"
 			(at 100.33 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -18026,7 +18153,7 @@
 				)
 			)
 		)
-		(property "Description" "ST USBLC6-2SC6 USB ESD (flow-through)"
+		(property "Description" "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6"
 			(at 100.33 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -18150,7 +18277,7 @@
 				)
 			)
 		)
-		(property "Description" "CAN fault LED, ESP32 IO32"
+		(property "Description" "Resistor"
 			(at 311.15 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -18416,7 +18543,7 @@
 				)
 			)
 		)
-		(property "Description" "J1850 activity LED, STM32 PB0"
+		(property "Description" "Resistor"
 			(at 334.01 171.45 0)
 			(hide yes)
 			(show_name no)
@@ -18530,7 +18657,7 @@
 				)
 			)
 		)
-		(property "Description" "1% - CC2 pull-down (5 V sink)"
+		(property "Description" "Resistor"
 			(at 53.34 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -18719,7 +18846,7 @@
 				)
 			)
 		)
-		(property "Description" "M3 mounting hole"
+		(property "Description" "Mounting Hole without connection"
 			(at 76.2 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -18902,7 +19029,7 @@
 				)
 			)
 		)
-		(property "Description" "Red 0603, CAN fault"
+		(property "Description" "Light emitting diode"
 			(at 311.15 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -18936,6 +19063,17 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C2286"
+			(at 311.15 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
 			(at 311.15 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -19091,7 +19229,7 @@
 				)
 			)
 		)
-		(property "Description" "B5819W 40V 1A Schottky - USB 5V OR-ing into VBAT"
+		(property "Description" "Schottky diode"
 			(at 77.47 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -19192,7 +19330,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C426835"
+		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf"
 			(at 228.6 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -19203,7 +19341,7 @@
 				)
 			)
 		)
-		(property "Description" "auto-reset: DTR/RTS -> EN"
+		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
 			(at 228.6 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -19237,6 +19375,28 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C426835"
+			(at 228.6 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "NPN"
+			(at 228.6 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=B 2=E 3=C"
 			(at 228.6 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -19307,7 +19467,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C426835"
+		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf"
 			(at 228.6 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -19318,7 +19478,7 @@
 				)
 			)
 		)
-		(property "Description" "auto-reset: DTR/RTS -> IO0"
+		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
 			(at 228.6 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -19352,6 +19512,28 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C426835"
+			(at 228.6 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "NPN"
+			(at 228.6 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=B 2=E 3=C"
 			(at 228.6 185.42 0)
 			(hide yes)
 			(show_name no)
@@ -19434,7 +19616,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
 			(at 300.99 163.83 0)
 			(hide yes)
 			(show_name no)
@@ -19565,7 +19747,7 @@
 				)
 			)
 		)
-		(property "Footprint" "RF_Module:ESP32-WROOM-32"
+		(property "Footprint" "RF_Module:ESP32-WROOM-32E"
 			(at 85.09 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -19576,7 +19758,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C701341"
+		(property "Datasheet" "https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32e_esp32-wroom-32ue_datasheet_en.pdf"
 			(at 85.09 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -19587,7 +19769,7 @@
 				)
 			)
 		)
-		(property "Description" "Espressif ESP32-WROOM-32E-N4"
+		(property "Description" "RF Module, ESP32-D0WD-V3 SoC, without PSRAM, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, onboard antenna, SMD"
 			(at 85.09 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -19880,7 +20062,7 @@
 				)
 			)
 		)
-		(property "Description" "X5R 0805"
+		(property "Description" "Unpolarized capacitor"
 			(at 24.13 48.26 0)
 			(hide yes)
 			(show_name no)
@@ -19994,7 +20176,7 @@
 				)
 			)
 		)
-		(property "Description" "X7R"
+		(property "Description" "Unpolarized capacitor"
 			(at 49.53 62.23 0)
 			(hide yes)
 			(show_name no)

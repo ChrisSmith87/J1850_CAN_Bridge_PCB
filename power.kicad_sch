@@ -11,6 +11,490 @@
 		(comment 1 "12V input, 3.3V buck, 8V0, sleep switches")
 	)
 	(lib_symbols
+		(symbol "2N7002DW-7-F_1"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "2N7002DW-7-F"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "J1850_CAN_Bridge:SOT-363_L2.0-W1.3-P0.65-LS2.1-TL"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/MOSFET_DIODES_2N7002DW-7-F_2N7002DW-7-F_C83571.html"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "2N7002DW-7-F"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "DIODES(美台)"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "2N7002DW-7-F"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C83571"
+				(at 0 -25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "MOSFETs"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "2N7002DW-7-F_1_1_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -0.51 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.51 2.29) (xy -0.51 -2.29)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.29) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.78) (xy 2.54 1.78) (xy 2.54 2.54) (xy 5.08 2.54) (xy 5.08 0.51)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 1.52 -0.51) (xy 1.52 0.51) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 2.54 0) (xy 2.54 -2.54) (xy 5.08 -2.54) (xy 5.08 -0.76)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.51) (xy 0 0.51)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.29) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -1.78) (xy 0 -1.78)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 0.51) (xy 4.32 -0.76) (xy 5.84 -0.76) (xy 5.08 0.51)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.1 0.51) (xy 5.59 0.51) (xy 4.57 0.51) (xy 4.06 0.51)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "2N7002DW-7-F_1_2_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -0.51 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.51 2.29) (xy -0.51 -2.29)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.29) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.78) (xy 2.54 1.78) (xy 2.54 2.54) (xy 5.08 2.54) (xy 5.08 0.51)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 1.52 -0.51) (xy 1.52 0.51) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 2.54 0) (xy 2.54 -2.54) (xy 5.08 -2.54) (xy 5.08 -0.76)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.51) (xy 0 0.51)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.29) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -1.78) (xy 0 -1.78)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 0.51) (xy 4.32 -0.76) (xy 5.84 -0.76) (xy 5.08 0.51)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.1 0.51) (xy 5.59 0.51) (xy 4.57 0.51) (xy 4.06 0.51)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Device:C"
 			(pin_numbers
 				(hide yes)
@@ -806,6 +1290,989 @@
 						)
 					)
 					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "J1850_CAN_Bridge:2N7002DW-7-F"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 0 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "2N7002DW-7-F"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "J1850_CAN_Bridge:SOT-363_L2.0-W1.3-P0.65-LS2.1-TL"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://lcsc.com/product-detail/MOSFET_DIODES_2N7002DW-7-F_2N7002DW-7-F_C83571.html"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "2N7002DW-7-F"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "DIODES(美台)"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "2N7002DW-7-F"
+				(at 0 -22.86 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C83571"
+				(at 0 -25.4 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "MOSFETs"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "2N7002DW-7-F_1_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -0.51 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.51 2.29) (xy -0.51 -2.29)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.29) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.78) (xy 2.54 1.78) (xy 2.54 2.54) (xy 5.08 2.54) (xy 5.08 0.51)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 1.52 -0.51) (xy 1.52 0.51) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 2.54 0) (xy 2.54 -2.54) (xy 5.08 -2.54) (xy 5.08 -0.76)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.51) (xy 0 0.51)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.29) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -1.78) (xy 0 -1.78)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 0.51) (xy 4.32 -0.76) (xy 5.84 -0.76) (xy 5.08 0.51)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.1 0.51) (xy 5.59 0.51) (xy 4.57 0.51) (xy 4.06 0.51)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "2N7002DW-7-F_2_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -0.51 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.51 2.29) (xy -0.51 -2.29)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.29) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 1.78) (xy 2.54 1.78) (xy 2.54 2.54) (xy 5.08 2.54) (xy 5.08 0.51)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 1.52 -0.51) (xy 1.52 0.51) (xy 0 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0) (xy 2.54 0) (xy 2.54 -2.54) (xy 5.08 -2.54) (xy 5.08 -0.76)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -0.51) (xy 0 0.51)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 -2.29) (xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 -1.78) (xy 0 -1.78)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 0.51) (xy 4.32 -0.76) (xy 5.84 -0.76) (xy 5.08 0.51)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 6.1 0.51) (xy 5.59 0.51) (xy 4.57 0.51) (xy 4.06 0.51)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "S1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "G1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "D1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "J1850_CAN_Bridge:DMP2200UDW-13"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "DMP2200UDW-13"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "J1850_CAN_Bridge:SOT-363-6_L2.0-W1.3-P0.65-LS2.1-BL"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C2760654.pdf"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "DIODES(美台)"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "DMP2200UDW-13"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C2760654"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "MOSFETs"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DMP2200UDW-13_0_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center -3.81 3.81)
+					(radius 0.38)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "S1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "G1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "D2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name "S2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "G2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "D1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "J1850_CAN_Bridge:DT13-08PB"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "CN"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "DT13-08PB"
+				(at 0 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "J1850_CAN_Bridge:CONN-TH_DT13-08PB"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C17285006.pdf"
+				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "TE Connectivity(泰科电子)"
+				(at 0 -16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "DT13-08PB"
+				(at 0 -19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C17285006"
+				(at 0 -21.59 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DT13-08PB_0_1"
+				(rectangle
+					(start -3.81 6.35)
+					(end 3.81 -6.35)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center -2.54 5.08)
+					(radius 0.38)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -6.35 3.81 0)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -6.35 1.27 0)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -6.35 -1.27 0)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -6.35 -3.81 0)
+					(length 2.54)
+					(name "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 6.35 -3.81 180)
+					(length 2.54)
+					(name "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 6.35 -1.27 180)
+					(length 2.54)
+					(name "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 6.35 1.27 180)
+					(length 2.54)
+					(name "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 6.35 3.81 180)
+					(length 2.54)
+					(name "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -1910,1179 +3377,6 @@
 						)
 					)
 					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "J2C:DNMOS"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "DNMOS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "DNMOS_0_1"
-				(rectangle
-					(start -5.7 6.6)
-					(end 5.7 -6.6)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.2576 4.3688) (xy -5 4.3688) (xy -5 0) (xy -6.35 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.2459 5.7404) (xy -1.2459 2.9972)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.2459 4.3688) (xy -3.2576 4.3688)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.8802 6.0147) (xy -0.8802 5.2832)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.8802 5.649) (xy 0.7672 5.649) (xy 0.7672 3.0886) (xy -0.8802 3.0886)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.8802 4.7346) (xy -0.8802 4.003)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.8802 3.4544) (xy -0.8802 2.7229)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.6944 4.3688) (xy 0.0472 4.6568) (xy 0.0472 4.0808) (xy -0.6944 4.3688)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.4 -2.54) (xy 6.35 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.4 -2.54) (xy -0.4 -4.3688) (xy 0.8802 -4.3688)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.4 -5.649) (xy -0.4 -6.1976)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.4 -6.1976) (xy -4.3 -6.1976) (xy -4.3 -2.54) (xy -6.35 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.4 6.1976) (xy 4.3 6.1976) (xy 4.3 2.54) (xy 6.35 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.4 5.649) (xy 0.4 6.1976)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.4 2.54) (xy -6.35 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.4 2.54) (xy 0.4 4.3688) (xy -0.8802 4.3688)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.6944 -4.3688) (xy -0.0472 -4.6568) (xy -0.0472 -4.0808) (xy 0.6944 -4.3688)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.8802 -3.4544) (xy 0.8802 -2.7229)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.8802 -4.7346) (xy 0.8802 -4.003)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.8802 -5.649) (xy -0.7672 -5.649) (xy -0.7672 -3.0886) (xy 0.8802 -3.0886)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.8802 -6.0147) (xy 0.8802 -5.2832)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.2459 -4.3688) (xy 3.2576 -4.3688)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.2459 -5.7404) (xy 1.2459 -2.9972)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.2576 -4.3688) (xy 5 -4.3688) (xy 5 0) (xy 6.35 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "DNMOS_1_1"
-				(pin passive line
-					(at -8.89 2.54 0)
-					(length 2.54)
-					(name "S1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -8.89 0 0)
-					(length 2.54)
-					(name "G1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -8.89 -2.54 0)
-					(length 2.54)
-					(name "D2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 8.89 -2.54 180)
-					(length 2.54)
-					(name "S2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 8.89 0 180)
-					(length 2.54)
-					(name "G2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 8.89 2.54 180)
-					(length 2.54)
-					(name "D1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "J2C:DPMOS"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "DPMOS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "DPMOS_0_1"
-				(rectangle
-					(start -5.7 6.6)
-					(end 5.7 -6.6)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.2576 4.3688) (xy -5 4.3688) (xy -5 0) (xy -6.35 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.2459 5.7404) (xy -1.2459 2.9972)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.2459 4.3688) (xy -3.2576 4.3688)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.8802 6.0147) (xy -0.8802 5.2832)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.8802 5.649) (xy 0.7672 5.649) (xy 0.7672 3.0886) (xy -0.8802 3.0886)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.8802 4.7346) (xy -0.8802 4.003)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.8802 3.4544) (xy -0.8802 2.7229)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.4 -2.54) (xy 6.35 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.4 -2.54) (xy -0.4 -4.3688) (xy 0.8802 -4.3688)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.4 -5.649) (xy -0.4 -6.1976)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.4 -6.1976) (xy -4.3 -6.1976) (xy -4.3 -2.54) (xy -6.35 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.1192 -4.3688) (xy 0.5648 -4.6568) (xy 0.5648 -4.0808) (xy -0.1192 -4.3688)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.1192 4.3688) (xy -0.5648 4.6568) (xy -0.5648 4.0808) (xy 0.1192 4.3688)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.4 6.1976) (xy 4.3 6.1976) (xy 4.3 2.54) (xy 6.35 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.4 5.649) (xy 0.4 6.1976)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.4 2.54) (xy -6.35 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.4 2.54) (xy 0.4 4.3688) (xy -0.8802 4.3688)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.8802 -3.4544) (xy 0.8802 -2.7229)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.8802 -4.7346) (xy 0.8802 -4.003)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.8802 -5.649) (xy -0.7672 -5.649) (xy -0.7672 -3.0886) (xy 0.8802 -3.0886)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.8802 -6.0147) (xy 0.8802 -5.2832)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.2459 -4.3688) (xy 3.2576 -4.3688)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.2459 -5.7404) (xy 1.2459 -2.9972)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.2576 -4.3688) (xy 5 -4.3688) (xy 5 0) (xy 6.35 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "DPMOS_1_1"
-				(pin passive line
-					(at -8.89 2.54 0)
-					(length 2.54)
-					(name "S1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -8.89 0 0)
-					(length 2.54)
-					(name "G1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -8.89 -2.54 0)
-					(length 2.54)
-					(name "D2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 8.89 -2.54 180)
-					(length 2.54)
-					(name "S2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 8.89 0 180)
-					(length 2.54)
-					(name "G2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 8.89 2.54 180)
-					(length 2.54)
-					(name "D1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "J2C:DT13_08PB"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "J"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "DT13-08PB"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" "J1850_CAN_Bridge:DT13-08PB"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://www.te.com/en/product-DT13-08PB.html"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "TE DEUTSCH DT13-08PB 8-pin right-angle sealed header, key B, mates DT06-08SB"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "DT13_08PB_0_1"
-				(rectangle
-					(start -6.35 11.43)
-					(end 5.08 -11.43)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "DT13_08PB_1_1"
-				(pin passive line
-					(at 7.62 8.89 180)
-					(length 2.54)
-					(name "VBAT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 6.35 180)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 3.81 180)
-					(length 2.54)
-					(name "J1850"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 1.27 180)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -1.27 180)
-					(length 2.54)
-					(name "CANH"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -3.81 180)
-					(length 2.54)
-					(name "CANL"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -6.35 180)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "7"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 7.62 -8.89 180)
-					(length 2.54)
-					(name "NC"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7242,6 +7536,18 @@
 		(uuid "2fa38679-e878-48ef-9ead-035741f4bb2b")
 	)
 	(rectangle
+		(start 72.39 -20.32)
+		(end 214.63 30.48)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c0349183-506e-4651-a966-4a3883c481d7")
+	)
+	(rectangle
 		(start 16.51 57.15)
 		(end 158.75 107.95)
 		(stroke
@@ -7328,22 +7634,28 @@
 		(uuid "e0d9479c-e603-4733-bb10-4b50fe34f9a5")
 	)
 	(junction
+		(at 50.8 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "032bf49d-a266-487d-a135-e2043ebe6581")
+	)
+	(junction
 		(at 52.07 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "05eaee30-1502-4f4e-8549-2739f5647005")
 	)
 	(junction
-		(at 71.12 139.7)
+		(at 172.72 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "0b7d4c9a-a7f9-4d1a-9b78-f51e0039dbda")
+		(uuid "17e8127f-42a5-4eba-8843-78983d1e325b")
 	)
 	(junction
-		(at 48.26 90.17)
+		(at 93.98 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "1e74096a-74ea-48dd-b428-32a8926b0ab9")
+		(uuid "22cb4634-2c76-4560-9f14-2fbeca32d6de")
 	)
 	(junction
 		(at 74.93 27.94)
@@ -7376,7 +7688,7 @@
 		(uuid "409c93fb-85f5-46fc-af04-8011383274fe")
 	)
 	(junction
-		(at 90.65 27.94)
+		(at 90.17 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "420a64fb-5466-41a7-aac6-8bb6cc2738bc")
@@ -7388,10 +7700,10 @@
 		(uuid "49ee836a-ca5f-455c-9cc1-33a9c1e33d30")
 	)
 	(junction
-		(at 71.12 132.08)
+		(at 57.15 74.93)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "580d33a0-9a9f-45d6-b692-319b8c34dfda")
+		(uuid "6a4ad441-66ff-41ec-8c58-d84210d128fa")
 	)
 	(junction
 		(at 153.67 41.91)
@@ -7406,13 +7718,13 @@
 		(uuid "7b9da854-03b4-4665-8618-e50c05911198")
 	)
 	(junction
-		(at 31.75 90.17)
+		(at 35.56 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9e6b91f6-e80c-4a6c-85ab-830abcb05d87")
 	)
 	(junction
-		(at 164.31 33.02)
+		(at 163.83 33.02)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b196f1f7-06b9-491c-a691-2da8402e8014")
@@ -7460,46 +7772,44 @@
 		(uuid "de19ef65-620f-4cc8-90c6-5bcf37c72bc8")
 	)
 	(junction
-		(at 174.47 33.02)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e9a89137-8a2b-44ec-ad47-a42e59f9a2c8")
-	)
-	(junction
 		(at 40.64 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fa437d09-c359-4515-a29a-514aac7bcd02")
 	)
 	(junction
-		(at 95.73 27.94)
+		(at 92.71 27.94)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fd7dba6b-defd-4418-bc27-a70d3f3e4d38")
 	)
 	(no_connect
-		(at 49.53 142.24)
-		(uuid "aaaa4d93-79ca-4a55-a49d-118a02013d8c")
+		(at 64.77 139.7)
+		(uuid "a8462d7b-e737-4484-834b-bb19b23f72af")
+	)
+	(no_connect
+		(at 64.77 137.16)
+		(uuid "f294ee42-620c-4b88-a6cc-eb7744f43b6a")
 	)
 	(wire
 		(pts
-			(xy 132.08 81.28) (xy 152.4 81.28)
+			(xy 68.58 74.93) (xy 80.01 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "00602ff3-5aa9-4f32-a26f-26b4b55695ce")
+		(uuid "02649f2f-a678-471c-9dc1-8c2a3acbaf1b")
 	)
 	(wire
 		(pts
-			(xy 49.53 127) (xy 71.12 127)
+			(xy 101.6 33.02) (xy 102.87 33.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "00c65a5f-62c9-4ece-9e35-e9fc13e2f4d0")
+		(uuid "031ab08e-b597-4ae9-a9ed-36ff46bfc990")
 	)
 	(wire
 		(pts
@@ -7513,6 +7823,26 @@
 	)
 	(wire
 		(pts
+			(xy 172.72 33.02) (xy 172.72 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "06c0cc08-f765-4281-9c08-a041375dddcc")
+	)
+	(wire
+		(pts
+			(xy 59.69 134.62) (xy 64.77 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "07ed440d-df47-45e9-ab0b-5c4fc8be692e")
+	)
+	(wire
+		(pts
 			(xy 153.67 49.53) (xy 153.67 50.8)
 		)
 		(stroke
@@ -7520,6 +7850,16 @@
 			(type default)
 		)
 		(uuid "0817d45b-77a8-49a7-ab85-07c69c275343")
+	)
+	(wire
+		(pts
+			(xy 55.88 74.93) (xy 58.42 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a366d7c-b30a-4133-baf2-ea354d49c7b4")
 	)
 	(wire
 		(pts
@@ -7543,23 +7883,23 @@
 	)
 	(wire
 		(pts
-			(xy 149.86 33.02) (xy 164.31 33.02)
+			(xy 63.5 82.55) (xy 63.5 85.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "0f40d161-bcfa-42fe-875d-24e5a5c8568b")
+		(uuid "10f0f2f8-d976-4117-9c17-6529859d6028")
 	)
 	(wire
 		(pts
-			(xy 39.37 81.28) (xy 50.8 81.28)
+			(xy 39.37 74.93) (xy 39.37 66.04)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "1019b8c7-82da-4e9c-a78d-1022f23b9e9b")
+		(uuid "110224af-93c2-42d5-9833-9ddfa4da7a29")
 	)
 	(wire
 		(pts
@@ -7573,13 +7913,13 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 90.17) (xy 77.47 78.74)
+			(xy 130.81 78.74) (xy 139.7 78.74)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "15b39e65-28f8-4db3-bbb4-0b79ff740a0e")
+		(uuid "1dd4382b-64a4-4efc-a4c7-0a2b5b63c73f")
 	)
 	(wire
 		(pts
@@ -7603,7 +7943,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 38.1) (xy 130.02 38.1)
+			(xy 128.27 38.1) (xy 129.54 38.1)
 		)
 		(stroke
 			(width 0)
@@ -7623,16 +7963,6 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 137.16) (xy 54.61 137.16)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "252a9a99-984e-4c71-affc-55b96bccf105")
-	)
-	(wire
-		(pts
 			(xy 185.42 78.74) (xy 204.47 78.74)
 		)
 		(stroke
@@ -7640,6 +7970,16 @@
 			(type default)
 		)
 		(uuid "256a5027-75eb-4ed2-8bfb-f70a0f142db6")
+	)
+	(wire
+		(pts
+			(xy 184.15 34.29) (xy 184.15 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27eb57c5-935a-42f0-9ed5-55a5198e11fe")
 	)
 	(wire
 		(pts
@@ -7653,13 +7993,33 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 76.2) (xy 68.58 76.2)
+			(xy 45.72 74.93) (xy 39.37 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "309a0951-cf19-4126-8a0e-4b5332851dbb")
+		(uuid "28aa75a5-cf5f-4231-b870-02ddc416472e")
+	)
+	(wire
+		(pts
+			(xy 114.3 81.28) (xy 115.57 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a0b478a-6013-42df-ade5-e2859997ddc0")
+	)
+	(wire
+		(pts
+			(xy 80.01 74.93) (xy 80.01 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "30d4e0cd-676d-4513-b7c0-dae227ad722d")
 	)
 	(wire
 		(pts
@@ -7683,43 +8043,23 @@
 	)
 	(wire
 		(pts
-			(xy 90.65 27.94) (xy 95.73 27.94)
+			(xy 50.8 85.09) (xy 63.5 85.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "34207ad5-99d4-4e20-9a9f-ee5869d64e5f")
+		(uuid "336d33b4-6ce2-4d66-a028-daf307a50558")
 	)
 	(wire
 		(pts
-			(xy 31.75 100.33) (xy 31.75 101.6)
+			(xy 35.56 95.25) (xy 35.56 96.52)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "3558bf41-7916-42f7-b67b-80152703c8fb")
-	)
-	(wire
-		(pts
-			(xy 50.8 78.74) (xy 48.26 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3653d7a8-c9a4-4f83-9860-ecb457c30d4c")
-	)
-	(wire
-		(pts
-			(xy 71.12 143.51) (xy 71.12 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "404820cb-3212-4aad-80c7-18435e5cccb2")
 	)
 	(wire
 		(pts
@@ -7730,26 +8070,6 @@
 			(type default)
 		)
 		(uuid "410de510-7309-47b8-b774-2d0836f2b33b")
-	)
-	(wire
-		(pts
-			(xy 102.87 33.02) (xy 103.35 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4410a32d-77e8-410a-9231-d0211a34df7a")
-	)
-	(wire
-		(pts
-			(xy 132.08 78.74) (xy 139.7 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "44a22502-193c-4f27-889a-a0b746f3fc0b")
 	)
 	(wire
 		(pts
@@ -7773,23 +8093,33 @@
 	)
 	(wire
 		(pts
-			(xy 48.26 78.74) (xy 48.26 90.17)
+			(xy 93.98 132.08) (xy 77.47 132.08)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "4f059a5c-195e-4647-bc30-957ab37fc554")
+		(uuid "52442a1b-500b-4956-acb8-1eaed8195476")
 	)
 	(wire
 		(pts
-			(xy 68.58 81.28) (xy 73.66 81.28)
+			(xy 130.81 76.2) (xy 134.62 76.2)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "504f84c7-9676-4bfc-81e9-baeed5f77257")
+		(uuid "53e3d37a-e22a-47b3-b6a2-1b03cb6cd6c2")
+	)
+	(wire
+		(pts
+			(xy 57.15 74.93) (xy 57.15 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53fba63f-1715-4b55-8943-4ff0f90d46c4")
 	)
 	(wire
 		(pts
@@ -7803,23 +8133,13 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 139.7) (xy 49.53 139.7)
+			(xy 45.72 85.09) (xy 50.8 85.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "565f4139-55c0-43d9-b35c-fe3283133136")
-	)
-	(wire
-		(pts
-			(xy 49.53 134.62) (xy 54.61 134.62)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "573ad726-578f-4db1-ab31-540b3dcaa028")
+		(uuid "5da64c97-9f60-4617-bf39-04b9c35f4a37")
 	)
 	(wire
 		(pts
@@ -7843,7 +8163,7 @@
 	)
 	(wire
 		(pts
-			(xy 164.31 40.64) (xy 164.31 43.18)
+			(xy 163.83 41.91) (xy 163.83 43.18)
 		)
 		(stroke
 			(width 0)
@@ -7863,23 +8183,13 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 90.17) (xy 31.75 92.71)
+			(xy 35.56 85.09) (xy 35.56 87.63)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "6874c604-a77b-430c-a617-86d868595f4e")
-	)
-	(wire
-		(pts
-			(xy 71.12 127) (xy 71.12 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "68e01a82-fc83-4378-a58c-b9f0699da588")
 	)
 	(wire
 		(pts
@@ -7913,7 +8223,7 @@
 	)
 	(wire
 		(pts
-			(xy 174.47 33.02) (xy 184.15 33.02)
+			(xy 149.86 33.02) (xy 184.15 33.02)
 		)
 		(stroke
 			(width 0)
@@ -7923,7 +8233,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 78.74) (xy 114.3 78.74)
+			(xy 101.6 78.74) (xy 115.57 78.74)
 		)
 		(stroke
 			(width 0)
@@ -7933,27 +8243,17 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 124.46) (xy 63.5 124.46)
+			(xy 83.82 137.16) (xy 77.47 137.16)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "7e6979ad-d435-4e34-8470-14e3c4240212")
+		(uuid "829794dc-f7c2-4438-8623-bab92a7fca97")
 	)
 	(wire
 		(pts
-			(xy 73.66 81.28) (xy 73.66 83.82)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7eafe0bd-26bc-4fc0-8cd1-325261c44457")
-	)
-	(wire
-		(pts
-			(xy 31.75 90.17) (xy 34.29 90.17)
+			(xy 35.56 85.09) (xy 38.1 85.09)
 		)
 		(stroke
 			(width 0)
@@ -7973,17 +8273,17 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 78.74) (xy 68.58 78.74)
+			(xy 77.47 134.62) (xy 93.98 134.62)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "89f6ad76-a041-48d5-8c45-6fb5b0cce98a")
+		(uuid "97bc2ed3-b86c-4299-9e96-cd5f17d77617")
 	)
 	(wire
 		(pts
-			(xy 149.86 48.26) (xy 149.86 41.91)
+			(xy 149.86 49.53) (xy 149.86 41.91)
 		)
 		(stroke
 			(width 0)
@@ -7993,7 +8293,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.73 33.02) (xy 95.73 27.94)
+			(xy 92.71 33.02) (xy 92.71 27.94)
 		)
 		(stroke
 			(width 0)
@@ -8003,13 +8303,23 @@
 	)
 	(wire
 		(pts
-			(xy 174.47 40.64) (xy 174.47 43.18)
+			(xy 172.72 41.91) (xy 172.72 43.18)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "a37c62ce-0629-4877-ae7f-855f2aec95c9")
+	)
+	(wire
+		(pts
+			(xy 130.81 81.28) (xy 152.4 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a4faa419-4f4a-4a32-beba-deba56d602b7")
 	)
 	(wire
 		(pts
@@ -8033,7 +8343,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.02 38.1) (xy 130.02 48.26)
+			(xy 129.54 38.1) (xy 129.54 49.53)
 		)
 		(stroke
 			(width 0)
@@ -8053,27 +8363,7 @@
 	)
 	(wire
 		(pts
-			(xy 95.73 27.94) (xy 102.87 27.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ab7369f0-2e35-43d2-9889-42820a3a889a")
-	)
-	(wire
-		(pts
-			(xy 80.01 78.74) (xy 80.01 76.2)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "af37ab02-96bf-4815-9328-1585c699f5c1")
-	)
-	(wire
-		(pts
-			(xy 130.02 48.26) (xy 149.86 48.26)
+			(xy 129.54 49.53) (xy 149.86 49.53)
 		)
 		(stroke
 			(width 0)
@@ -8123,7 +8413,7 @@
 	)
 	(wire
 		(pts
-			(xy 29.21 90.17) (xy 31.75 90.17)
+			(xy 33.02 85.09) (xy 35.56 85.09)
 		)
 		(stroke
 			(width 0)
@@ -8133,13 +8423,23 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 76.2) (xy 134.62 76.2)
+			(xy 92.71 33.02) (xy 93.98 33.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "bf1404e4-16c8-46e6-a9ca-ca95d34de54a")
+		(uuid "bbf73222-b2b8-48c4-929b-6eabe00fae32")
+	)
+	(wire
+		(pts
+			(xy 59.69 132.08) (xy 64.77 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf46df7c-7c6e-4529-835b-404240cd2d93")
 	)
 	(wire
 		(pts
@@ -8153,16 +8453,6 @@
 	)
 	(wire
 		(pts
-			(xy 41.91 90.17) (xy 77.47 90.17)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c2dc26d6-47f5-4cd7-84b8-34bce1a82a66")
-	)
-	(wire
-		(pts
 			(xy 152.4 81.28) (xy 152.4 66.04)
 		)
 		(stroke
@@ -8173,13 +8463,13 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 66.04) (xy 39.37 81.28)
+			(xy 163.83 34.29) (xy 163.83 33.02)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "c99014d7-8af5-4ae9-a571-f044eb52eac1")
+		(uuid "c56c32a8-4847-4bf6-a7f6-1a15f895e4e9")
 	)
 	(wire
 		(pts
@@ -8200,6 +8490,16 @@
 			(type default)
 		)
 		(uuid "ca9e4c28-1ab3-4553-92c0-74346091c5bd")
+	)
+	(wire
+		(pts
+			(xy 93.98 132.08) (xy 93.98 134.62)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ce2be710-dcf4-4d48-bd4b-7a810f5e0045")
 	)
 	(wire
 		(pts
@@ -8243,7 +8543,7 @@
 	)
 	(wire
 		(pts
-			(xy 90.65 27.94) (xy 90.65 25.4)
+			(xy 90.17 27.94) (xy 90.17 25.4)
 		)
 		(stroke
 			(width 0)
@@ -8253,7 +8553,7 @@
 	)
 	(wire
 		(pts
-			(xy 184.15 40.64) (xy 184.15 43.18)
+			(xy 184.15 41.91) (xy 184.15 43.18)
 		)
 		(stroke
 			(width 0)
@@ -8273,13 +8573,13 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 129.54) (xy 54.61 129.54)
+			(xy 83.82 139.7) (xy 77.47 139.7)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e16bd3de-2ea7-4c2f-b0be-47f9fc01ec5a")
+		(uuid "df2c796c-d746-4d48-b263-ae1a9024d741")
 	)
 	(wire
 		(pts
@@ -8293,16 +8593,6 @@
 	)
 	(wire
 		(pts
-			(xy 71.12 132.08) (xy 71.12 139.7)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e50fd360-5b53-4f3b-938b-19368fef7177")
-	)
-	(wire
-		(pts
 			(xy 139.7 66.04) (xy 139.7 78.74)
 		)
 		(stroke
@@ -8313,7 +8603,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 76.2) (xy 113.03 76.2)
+			(xy 113.03 76.2) (xy 115.57 76.2)
 		)
 		(stroke
 			(width 0)
@@ -8333,37 +8623,27 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 132.08) (xy 71.12 132.08)
+			(xy 50.8 82.55) (xy 50.8 85.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ebc1142e-6d10-4ffe-bbb3-c08bcb6e6784")
+		(uuid "edbf8dd0-619e-4d95-b013-208d38ac9cb0")
 	)
 	(wire
 		(pts
-			(xy 50.8 76.2) (xy 44.45 76.2)
+			(xy 93.98 134.62) (xy 93.98 140.97)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "ebfb5d17-c4a6-4996-b964-3c047ebc70d5")
+		(uuid "f47e5dc3-86af-4d10-829c-e343a1e7d1e4")
 	)
 	(wire
 		(pts
-			(xy 164.31 33.02) (xy 174.47 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fae665a4-11a7-4158-af2f-0a19c5338d55")
-	)
-	(wire
-		(pts
-			(xy 64.77 27.94) (xy 90.65 27.94)
+			(xy 64.77 27.94) (xy 102.87 27.94)
 		)
 		(stroke
 			(width 0)
@@ -8372,17 +8652,17 @@
 		(uuid "ffd8a380-5f1c-40a0-b5a2-159ad51cd0fa")
 	)
 	(label "VBAT_IN"
-		(at 63.5 124.46 0)
+		(at 59.69 132.08 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "71e5d349-dc5a-4ee7-aad2-e8afdc392ef9")
 	)
 	(label "BUCK_FB"
-		(at 148.59 48.26 180)
+		(at 148.59 49.53 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8413,7 +8693,7 @@
 	)
 	(global_label "CANH"
 		(shape input)
-		(at 54.61 134.62 0)
+		(at 83.82 137.16 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8423,7 +8703,7 @@
 		)
 		(uuid "308c23d4-1d5a-4b05-b17a-6e06ac4fd579")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 54.61 134.62 0)
+			(at 83.82 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8436,7 +8716,7 @@
 	)
 	(global_label "CANL"
 		(shape input)
-		(at 54.61 137.16 0)
+		(at 83.82 139.7 0)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8446,7 +8726,7 @@
 		)
 		(uuid "5b56b65e-4278-45b7-8419-97d04f8f3818")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 54.61 137.16 0)
+			(at 83.82 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8459,7 +8739,7 @@
 	)
 	(global_label "PWR_EN"
 		(shape input)
-		(at 29.21 90.17 180)
+		(at 33.02 85.09 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -8469,7 +8749,7 @@
 		)
 		(uuid "5f10720c-a2aa-4011-9cd6-d83638b2e4a5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 18.7863 90.17 0)
+			(at 22.5963 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8483,17 +8763,17 @@
 	)
 	(global_label "J1850_BUS"
 		(shape input)
-		(at 54.61 129.54 0)
+		(at 59.69 134.62 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "cb8b76af-b2a5-4f97-94af-f1e365cad534")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 54.61 129.54 0)
+			(at 59.69 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8501,6 +8781,7 @@
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 	)
@@ -8658,7 +8939,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
 			(at 226.06 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -8736,7 +9017,7 @@
 				)
 			)
 		)
-		(property "Description" "1% (Vout=0.765*(1+33.2/10)=3.30V)"
+		(property "Description" "Resistor"
 			(at 153.67 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -8790,132 +9071,6 @@
 			(project "J1850_CAN_Bridge"
 				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/c3a1e7d0-2b4f-4a91-9c5e-11b0d4a8e201"
 					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "J2C:DNMOS")
-		(at 59.69 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "06b659e7-fcab-45c8-b7d4-ecec885de039")
-		(property "Reference" "Q6"
-			(at 53.34 70.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "2N7002DW"
-			(at 53.34 87.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
-			(at 59.69 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C83571"
-			(at 59.69 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diodes 2N7002DW-7-F dual N-channel, SOT-363, 60V. Vgs(th) 1.0-2.0V at 250uA. Gates share SW_GATE. D1 (pin 6) pulls 8V0_DIV down, D2 (pin 3) pulls CAN_GATE down"
-			(at 59.69 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "2N7002DW"
-			(at 59.69 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C83571"
-			(at 59.69 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" "https://jlcpcb.com/partdetail/C83571"
-			(at 59.69 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5140427c-cde7-417b-884f-9012e8ea0285")
-		)
-		(pin "2"
-			(uuid "2bc8a653-0ce0-4a48-a779-a628a182aa12")
-		)
-		(pin "3"
-			(uuid "b77b915f-3430-42e2-896a-d1a6a1e56858")
-		)
-		(pin "6"
-			(uuid "6f38852b-e237-4380-940c-96a6f7027f59")
-		)
-		(pin "5"
-			(uuid "5a0bd694-4553-41bb-bd83-567cd7e2ce0c")
-		)
-		(pin "4"
-			(uuid "7adbbc33-99eb-4ec6-a9d8-084beeef22e9")
-		)
-		(instances
-			(project "J1850_CAN_Bridge"
-				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/c3a1e7d0-2b4f-4a91-9c5e-11b0d4a8e201"
-					(reference "Q6")
 					(unit 1)
 				)
 			)
@@ -9207,7 +9362,7 @@
 				)
 			)
 		)
-		(property "Description" "1%"
+		(property "Description" "Resistor"
 			(at 74.93 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -9267,266 +9422,8 @@
 		)
 	)
 	(symbol
-		(lib_id "J2C:DPMOS")
-		(at 123.19 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0be123aa-5ea8-4b4f-9bbf-647368b5ffba")
-		(property "Reference" "Q5"
-			(at 116.84 70.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "DMP2200UDW"
-			(at 116.84 87.94 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
-			(at 123.19 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C2760654"
-			(at 123.19 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diodes DMP2200UDW-13 dual P-channel, SOT-363, -20V. Vgs +/-8V. Rdson 260mohm at -4.5V, 500mohm at -2.5V. FET1 (S1/G1/D1, pins 1/2/6) switches VBAT to VBAT_SW. FET2 (S2/G2/D2, pins 4/5/3) switches +3V3 to 3V3_SW"
-			(at 123.19 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "DMP2200UDW"
-			(at 123.19 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2760654"
-			(at 123.19 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" "https://jlcpcb.com/partdetail/C2760654"
-			(at 123.19 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "633acc42-19fc-4c1d-bea3-99c5ebc9495a")
-		)
-		(pin "2"
-			(uuid "d08883df-845b-4bd9-9fbf-52f3117e29c5")
-		)
-		(pin "3"
-			(uuid "99979431-e2c7-4c4d-8aab-a20b005ae0e4")
-		)
-		(pin "6"
-			(uuid "f57a31a6-4dc4-4273-920b-5e210e84fc60")
-		)
-		(pin "5"
-			(uuid "1e072eb3-2077-41b7-98b2-07ccf25327a5")
-		)
-		(pin "4"
-			(uuid "f967eaa0-b510-4610-84c9-5ab7622fd308")
-		)
-		(instances
-			(project "J1850_CAN_Bridge"
-				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/c3a1e7d0-2b4f-4a91-9c5e-11b0d4a8e201"
-					(reference "Q5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "J2C:DT13_08PB")
-		(at 41.91 133.35 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "10f0f9ce-0e46-4810-acde-0b15bd936888")
-		(property "Reference" "J1"
-			(at 32.512 122.428 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "DT13-08PB"
-			(at 29.21 146.05 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "J1850_CAN_Bridge:DT13-08PB"
-			(at 41.91 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C17285006"
-			(at 41.91 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "TE DEUTSCH DT13-08PB vehicle I/O, key B. Mates DT06-08SB. 1 VBAT, 2 GND, 3 J1850, 4 GND, 5 CANH, 6 CANL, 7 GND, 8 NC"
-			(at 41.91 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "DT13-08PB"
-			(at 41.91 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C17285006"
-			(at 41.91 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" "https://jlcpcb.com/partdetail/C17285006"
-			(at 41.91 133.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8d2e318a-e8d0-401b-b9a7-2630306cb21a")
-		)
-		(pin "2"
-			(uuid "fed9396c-9d73-4279-8999-17057996cad5")
-		)
-		(pin "3"
-			(uuid "3ee1c889-e8a6-46ea-961d-970a49e0da60")
-		)
-		(pin "4"
-			(uuid "6363b10f-2481-4c39-8cd8-7dc9e462f2b6")
-		)
-		(pin "5"
-			(uuid "4159b66f-2292-4e21-8889-d56952ee1289")
-		)
-		(pin "6"
-			(uuid "172e2d32-e6c1-4ff4-beab-4bdfec908a5f")
-		)
-		(pin "7"
-			(uuid "19b802ad-df1f-4863-8d97-377a4a700956")
-		)
-		(pin "8"
-			(uuid "41a7b401-b879-4349-9297-0d1c101ce7b9")
-		)
-		(instances
-			(project "J1850_CAN_Bridge"
-				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/c3a1e7d0-2b4f-4a91-9c5e-11b0d4a8e201"
-					(reference "J1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
-		(at 164.31 43.18 0)
+		(at 163.83 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9536,7 +9433,7 @@
 		(dnp no)
 		(uuid "15b9e713-ba5c-4a08-89d1-b785386bb148")
 		(property "Reference" "#PWR010"
-			(at 164.31 43.18 0)
+			(at 163.83 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9547,7 +9444,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 164.31 46.99 0)
+			(at 163.83 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9557,7 +9454,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 164.31 43.18 0)
+			(at 163.83 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9568,7 +9465,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 164.31 43.18 0)
+			(at 163.83 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9579,7 +9476,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 164.31 43.18 0)
+			(at 163.83 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9596,83 +9493,6 @@
 			(project "J1850_CAN_Bridge"
 				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/c3a1e7d0-2b4f-4a91-9c5e-11b0d4a8e201"
 					(reference "#PWR010")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 73.66 83.82 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1ddb8253-7020-4f81-b8fa-f7d75427068e")
-		(property "Reference" "#PWR092"
-			(at 73.66 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 73.66 87.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 73.66 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 73.66 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 73.66 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7c310ebe-2d55-4e0b-94c9-afce23e6cc00")
-		)
-		(instances
-			(project "J1850_CAN_Bridge"
-				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/c3a1e7d0-2b4f-4a91-9c5e-11b0d4a8e201"
-					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -9733,7 +9553,7 @@
 				)
 			)
 		)
-		(property "Description" "SMBJ24A 600W TVS"
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
 			(at 40.64 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -9913,7 +9733,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C87080"
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lmr16006y-q1.pdf"
 			(at 115.57 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -9924,7 +9744,7 @@
 				)
 			)
 		)
-		(property "Description" "TI LMR16006XDDCR 60V 0.6A buck -> 3.3V"
+		(property "Description" "Simple Switcher Buck Regulator, Vin=4-40V, Iout=600mA, Adjustable output voltage, SOT-23-6 package"
 			(at 115.57 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -10048,7 +9868,7 @@
 				)
 			)
 		)
-		(property "Description" "Bourns SRN6045TA-220M"
+		(property "Description" "Inductor"
 			(at 146.05 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -10160,7 +9980,7 @@
 				)
 			)
 		)
-		(property "Description" "SS26 60V 2A Schottky - reverse polarity"
+		(property "Description" "Schottky diode"
 			(at 34.29 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -10298,7 +10118,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 174.47 43.18 0)
+		(at 172.72 43.18 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10308,7 +10128,7 @@
 		(dnp no)
 		(uuid "44380576-b383-4128-806e-7efba07da87b")
 		(property "Reference" "#PWR011"
-			(at 174.47 43.18 0)
+			(at 172.72 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10319,7 +10139,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 174.47 46.99 0)
+			(at 172.72 46.99 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10329,7 +10149,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 174.47 43.18 0)
+			(at 172.72 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10340,7 +10160,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 174.47 43.18 0)
+			(at 172.72 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10351,7 +10171,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 174.47 43.18 0)
+			(at 172.72 43.18 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10375,7 +10195,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 31.75 101.6 0)
+		(at 35.56 96.52 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10385,7 +10205,7 @@
 		(dnp no)
 		(uuid "47d657b6-9c5d-47e9-a307-77a63e56c104")
 		(property "Reference" "#PWR090"
-			(at 31.75 101.6 0)
+			(at 35.56 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10396,7 +10216,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 31.75 105.41 0)
+			(at 35.56 100.33 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10406,7 +10226,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 31.75 101.6 0)
+			(at 35.56 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10417,7 +10237,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 31.75 101.6 0)
+			(at 35.56 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10428,7 +10248,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 31.75 101.6 0)
+			(at 35.56 96.52 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10505,7 +10325,7 @@
 				)
 			)
 		)
-		(property "Description" "1% - battery sense"
+		(property "Description" "Resistor"
 			(at 74.93 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -10619,7 +10439,7 @@
 				)
 			)
 		)
-		(property "Description" "X7R 0805 25V"
+		(property "Description" "Unpolarized capacitor"
 			(at 226.06 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -10731,7 +10551,7 @@
 				)
 			)
 		)
-		(property "Description" "0805 - surge limit into 78L08"
+		(property "Description" "Resistor"
 			(at 181.61 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -10843,7 +10663,7 @@
 				)
 			)
 		)
-		(property "Description" "8V0-switch gate pull-up, FET off until RUN. Divider with R59"
+		(property "Description" "Resistor"
 			(at 105.41 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -10903,8 +10723,133 @@
 		)
 	)
 	(symbol
+		(lib_id "J1850_CAN_Bridge:2N7002DW-7-F")
+		(at 63.5 77.47 270)
+		(mirror x)
+		(unit 2)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "68b2e297-1d51-4124-9b4f-6003441b2713")
+		(property "Reference" "Q6"
+			(at 65.786 79.248 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2N7002DW"
+			(at 63.5 70.358 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(at 63.5 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C83571"
+			(at 63.5 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diodes 2N7002DW-7-F dual N-channel, SOT-363, 60V. Vgs(th) 1.0-2.0V at 250uA. Gates share SW_GATE. D1 (pin 6) pulls 8V0_DIV down, D2 (pin 3) pulls CAN_GATE down"
+			(at 63.5 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "2N7002DW"
+			(at 63.5 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C83571"
+			(at 63.5 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "https://jlcpcb.com/partdetail/C83571"
+			(at 63.5 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c4f5a87f-da9e-44f0-af03-af10aa139c7c")
+		)
+		(pin "2"
+			(uuid "05e357cd-c6d3-49ef-8deb-9cc0d88b0c2b")
+		)
+		(pin "6"
+			(uuid "4c7c1d9b-34c8-4486-81f1-9ed2ec30191c")
+		)
+		(pin "5"
+			(uuid "0af2dd9c-44e5-49bf-a9f4-3baad3d60fdd")
+		)
+		(pin "4"
+			(uuid "87977bf3-28e5-4fac-a0d0-5ffbc715da1a")
+		)
+		(pin "3"
+			(uuid "91bb10f2-06ba-45bf-aebc-180cb1e14056")
+		)
+		(instances
+			(project "J1850_CAN_Bridge"
+				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/c3a1e7d0-2b4f-4a91-9c5e-11b0d4a8e201"
+					(reference "Q6")
+					(unit 2)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
-		(at 31.75 96.52 0)
+		(at 35.56 91.44 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10914,7 +10859,7 @@
 		(dnp no)
 		(uuid "6cc49363-4c32-4bba-b138-c0b04671931b")
 		(property "Reference" "R61"
-			(at 33.782 95.885 0)
+			(at 37.592 90.805 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10925,7 +10870,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 33.782 98.425 0)
+			(at 37.592 93.345 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10936,7 +10881,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 31.75 96.52 0)
+			(at 35.56 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10947,7 +10892,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C25803"
-			(at 31.75 96.52 0)
+			(at 35.56 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10957,8 +10902,8 @@
 				)
 			)
 		)
-		(property "Description" "holds RUN low while PB5 is high-Z (reset and stop)"
-			(at 31.75 96.52 0)
+		(property "Description" "Resistor"
+			(at 35.56 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10969,7 +10914,7 @@
 			)
 		)
 		(property "MPN" "100k"
-			(at 31.75 96.52 0)
+			(at 35.56 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10980,7 +10925,7 @@
 			)
 		)
 		(property "LCSC" "C25803"
-			(at 31.75 96.52 0)
+			(at 35.56 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10991,7 +10936,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25803"
-			(at 31.75 96.52 0)
+			(at 35.56 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11094,8 +11039,133 @@
 		)
 	)
 	(symbol
+		(lib_name "2N7002DW-7-F_1")
+		(lib_id "J1850_CAN_Bridge:2N7002DW-7-F")
+		(at 50.8 77.47 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7673e5f2-bce1-4214-9e8d-732978b5e0b4")
+		(property "Reference" "Q6"
+			(at 47.752 79.248 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2N7002DW"
+			(at 50.8 70.358 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(at 50.8 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C83571"
+			(at 50.8 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diodes 2N7002DW-7-F dual N-channel, SOT-363, 60V. Vgs(th) 1.0-2.0V at 250uA. Gates share SW_GATE. D1 (pin 6) pulls 8V0_DIV down, D2 (pin 3) pulls CAN_GATE down"
+			(at 50.8 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "2N7002DW"
+			(at 50.8 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C83571"
+			(at 50.8 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "https://jlcpcb.com/partdetail/C83571"
+			(at 50.8 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "3"
+			(uuid "495e6915-86d5-4501-af13-e6abc8aa913c")
+		)
+		(pin "4"
+			(uuid "9075ed77-e269-4767-aa92-331acb074c98")
+		)
+		(pin "5"
+			(uuid "a8033128-c0fc-43a2-8e52-0e5d9a57c07c")
+		)
+		(pin "1"
+			(uuid "d652d64f-010d-4fc8-ab4f-b72f79b16c64")
+		)
+		(pin "2"
+			(uuid "7b8aef7f-ad0d-4135-bf5b-c35784d8b361")
+		)
+		(pin "6"
+			(uuid "573bb820-f478-4183-97ff-4a55314bf881")
+		)
+		(instances
+			(project "J1850_CAN_Bridge"
+				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/c3a1e7d0-2b4f-4a91-9c5e-11b0d4a8e201"
+					(reference "Q6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
-		(at 164.31 36.83 0)
+		(at 163.83 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11105,7 +11175,7 @@
 		(dnp no)
 		(uuid "7c4cd48e-a65a-440d-8ec2-819b971343c0")
 		(property "Reference" "C4"
-			(at 166.878 36.83 0)
+			(at 166.398 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11116,7 +11186,7 @@
 			)
 		)
 		(property "Value" "22uF 10V"
-			(at 159.258 34.544 0)
+			(at 158.778 35.814 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11127,7 +11197,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 164.31 36.83 0)
+			(at 163.83 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11138,7 +11208,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C5672"
-			(at 164.31 36.83 0)
+			(at 163.83 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11148,8 +11218,8 @@
 				)
 			)
 		)
-		(property "Description" "X5R 1206"
-			(at 164.31 36.83 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 163.83 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11160,7 +11230,7 @@
 			)
 		)
 		(property "MPN" "22uF 10V"
-			(at 164.31 36.83 0)
+			(at 163.83 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11171,7 +11241,7 @@
 			)
 		)
 		(property "LCSC" "C5672"
-			(at 164.31 36.83 0)
+			(at 163.83 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11182,7 +11252,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C5672"
-			(at 164.31 36.83 0)
+			(at 163.83 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11286,7 +11356,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 44.45 76.2 0)
+		(at 57.15 78.74 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11296,7 +11366,7 @@
 		(dnp no)
 		(uuid "7c5d79e3-b0ce-4798-b1d8-d75d83001ee5")
 		(property "Reference" "#PWR091"
-			(at 44.45 76.2 0)
+			(at 57.15 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11307,7 +11377,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 44.45 80.01 0)
+			(at 57.15 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11317,7 +11387,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 44.45 76.2 0)
+			(at 57.15 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11328,7 +11398,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 44.45 76.2 0)
+			(at 57.15 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11339,7 +11409,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 44.45 76.2 0)
+			(at 57.15 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11362,8 +11432,138 @@
 		)
 	)
 	(symbol
+		(lib_id "J1850_CAN_Bridge:DT13-08PB")
+		(at 71.12 135.89 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7d844521-058d-461a-a89d-6b72e8895e67")
+		(property "Reference" "J1"
+			(at 68.072 128.524 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DT13-08PB"
+			(at 71.12 144.018 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "J1850_CAN_Bridge:DT13-08PB"
+			(at 71.12 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C17285006"
+			(at 71.12 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TE DEUTSCH DT13-08PB vehicle I/O, key B. Mates DT06-08SB. 1 VBAT, 2 GND, 3 J1850, 4 GND, 5 CANH, 6 CANL, 7 GND, 8 NC"
+			(at 71.12 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DT13-08PB"
+			(at 71.12 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C17285006"
+			(at 71.12 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "https://jlcpcb.com/partdetail/C17285006"
+			(at 71.12 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8922276b-81ea-445c-a9ae-7bacd22b6497")
+		)
+		(pin "2"
+			(uuid "5d864c7a-8501-4d0f-85cb-e6f41c4cb0b2")
+		)
+		(pin "3"
+			(uuid "dcbead54-1765-4c9b-87f9-d050af5474e2")
+		)
+		(pin "4"
+			(uuid "7c03466a-db39-433d-af5b-92c90c8536a0")
+		)
+		(pin "5"
+			(uuid "8cce72cc-e013-4ab7-af3d-f28a3b20bfee")
+		)
+		(pin "6"
+			(uuid "9568a3ea-d77b-4711-af48-2057a489c526")
+		)
+		(pin "7"
+			(uuid "7dd39abd-6d61-4b04-841c-07dad791ae76")
+		)
+		(pin "8"
+			(uuid "336450ea-d19a-4de9-8d34-e97bedbbca04")
+		)
+		(instances
+			(project "J1850_CAN_Bridge"
+				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/c3a1e7d0-2b4f-4a91-9c5e-11b0d4a8e201"
+					(reference "J1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
-		(at 174.47 36.83 0)
+		(at 172.72 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11373,7 +11573,7 @@
 		(dnp no)
 		(uuid "7f572d68-6ad2-4882-8d5c-6448e301ae6f")
 		(property "Reference" "C5"
-			(at 177.038 36.83 0)
+			(at 175.288 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11384,7 +11584,7 @@
 			)
 		)
 		(property "Value" "22uF 10V"
-			(at 169.164 38.862 0)
+			(at 167.414 40.132 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11395,7 +11595,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 174.47 36.83 0)
+			(at 172.72 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11406,7 +11606,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C5672"
-			(at 174.47 36.83 0)
+			(at 172.72 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11416,8 +11616,8 @@
 				)
 			)
 		)
-		(property "Description" "X5R 1206"
-			(at 174.47 36.83 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 172.72 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11428,7 +11628,7 @@
 			)
 		)
 		(property "MPN" "22uF 10V"
-			(at 174.47 36.83 0)
+			(at 172.72 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11439,7 +11639,7 @@
 			)
 		)
 		(property "LCSC" "C5672"
-			(at 174.47 36.83 0)
+			(at 172.72 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11450,7 +11650,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C5672"
-			(at 174.47 36.83 0)
+			(at 172.72 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11530,7 +11730,7 @@
 				)
 			)
 		)
-		(property "Description" "X7R 1206"
+		(property "Description" "Unpolarized capacitor"
 			(at 52.07 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -11874,7 +12074,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
 			(at 107.95 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -11952,7 +12152,7 @@
 				)
 			)
 		)
-		(property "Description" "X7R 0603"
+		(property "Description" "Unpolarized capacitor"
 			(at 132.08 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -12143,7 +12343,7 @@
 				)
 			)
 		)
-		(property "Description" "X7R 0603"
+		(property "Description" "Unpolarized capacitor"
 			(at 64.77 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -12257,7 +12457,7 @@
 				)
 			)
 		)
-		(property "Description" "X7R 0805"
+		(property "Description" "Unpolarized capacitor"
 			(at 191.77 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -12369,7 +12569,7 @@
 				)
 			)
 		)
-		(property "Description" "gate divider with R58: |Vgs| 4.62V at 12V and 7.70V at 20V, so at least 4.5V for 260mohm and under the DMP2200 +/-8V gate limit"
+		(property "Description" "Resistor"
 			(at 97.79 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -12423,6 +12623,130 @@
 			(project "J1850_CAN_Bridge"
 				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/c3a1e7d0-2b4f-4a91-9c5e-11b0d4a8e201"
 					(reference "R59")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "J1850_CAN_Bridge:DMP2200UDW-13")
+		(at 123.19 78.74 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b6612de7-83aa-480f-a1c9-46aaf8159c28")
+		(property "Reference" "Q5"
+			(at 118.872 72.39 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DMP2200UDW"
+			(at 123.19 85.344 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(at 123.19 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C2760654"
+			(at 123.19 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diodes DMP2200UDW-13 dual P-channel, SOT-363, -20V. Vgs +/-8V. Rdson 260mohm at -4.5V, 500mohm at -2.5V. FET1 (S1/G1/D1, pins 1/2/6) switches VBAT to VBAT_SW. FET2 (S2/G2/D2, pins 4/5/3) switches +3V3 to 3V3_SW"
+			(at 123.19 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DMP2200UDW"
+			(at 123.19 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2760654"
+			(at 123.19 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "https://jlcpcb.com/partdetail/C2760654"
+			(at 123.19 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "68be1ca1-18c4-44b0-8151-adbb04fabe2a")
+		)
+		(pin "2"
+			(uuid "8f9ac9c4-2264-4fd2-a768-a7a7597e1821")
+		)
+		(pin "3"
+			(uuid "a2280a1f-aa73-4cd9-a36a-562b02e15fa7")
+		)
+		(pin "4"
+			(uuid "3fb3c871-7b1e-433a-a33f-67aca3079b6e")
+		)
+		(pin "5"
+			(uuid "1074666c-02d2-467e-a674-95e0c20a4cd2")
+		)
+		(pin "6"
+			(uuid "56c7dfad-2d0a-4135-85c5-6e8d46f1ff84")
+		)
+		(instances
+			(project "J1850_CAN_Bridge"
+				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/c3a1e7d0-2b4f-4a91-9c5e-11b0d4a8e201"
+					(reference "Q5")
 					(unit 1)
 				)
 			)
@@ -12560,7 +12884,7 @@
 				)
 			)
 		)
-		(property "Description" "1% 0603"
+		(property "Description" "Resistor"
 			(at 153.67 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -12621,7 +12945,7 @@
 	)
 	(symbol
 		(lib_id "power:+BATT")
-		(at 90.65 25.4 0)
+		(at 90.17 25.4 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12631,7 +12955,7 @@
 		(dnp no)
 		(uuid "c9cd215f-07d8-4539-9d13-8225b58110d5")
 		(property "Reference" "#PWR007"
-			(at 90.65 25.4 0)
+			(at 90.17 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12642,7 +12966,7 @@
 			)
 		)
 		(property "Value" "VBAT"
-			(at 90.65 21.844 0)
+			(at 90.17 21.844 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12652,7 +12976,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 90.65 25.4 0)
+			(at 90.17 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12663,7 +12987,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 90.65 25.4 0)
+			(at 90.17 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12674,7 +12998,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+BATT\""
-			(at 90.65 25.4 0)
+			(at 90.17 25.4 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12828,7 +13152,7 @@
 				)
 			)
 		)
-		(property "Description" "SS26 catch diode"
+		(property "Description" "Schottky diode"
 			(at 134.62 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -12889,7 +13213,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 38.1 90.17 90)
+		(at 41.91 85.09 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12899,7 +13223,7 @@
 		(dnp no)
 		(uuid "e096bba0-e96c-44e6-9f5e-c51e6837ba44")
 		(property "Reference" "R60"
-			(at 38.1 88.138 90)
+			(at 41.91 83.058 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12909,7 +13233,7 @@
 			)
 		)
 		(property "Value" "100"
-			(at 38.1 92.456 90)
+			(at 41.91 87.376 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12919,7 +13243,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 38.1 90.17 0)
+			(at 41.91 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12930,7 +13254,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C25804"
-			(at 38.1 90.17 0)
+			(at 41.91 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12940,8 +13264,8 @@
 				)
 			)
 		)
-		(property "Description" "RUN to both Q6 gates"
-			(at 38.1 90.17 0)
+		(property "Description" "Resistor"
+			(at 41.91 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12952,7 +13276,7 @@
 			)
 		)
 		(property "MPN" "10k"
-			(at 38.1 90.17 0)
+			(at 41.91 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12963,7 +13287,7 @@
 			)
 		)
 		(property "LCSC" "C25804"
-			(at 38.1 90.17 0)
+			(at 41.91 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12974,7 +13298,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25804"
-			(at 38.1 90.17 0)
+			(at 41.91 85.09 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13001,7 +13325,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 71.12 143.51 0)
+		(at 93.98 140.97 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13011,7 +13335,7 @@
 		(dnp no)
 		(uuid "e379548f-198c-433c-bb5e-dd7037ebe666")
 		(property "Reference" "#PWR103"
-			(at 71.12 143.51 0)
+			(at 93.98 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13022,7 +13346,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 71.12 147.32 0)
+			(at 93.98 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13032,7 +13356,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 71.12 143.51 0)
+			(at 93.98 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13043,7 +13367,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 143.51 0)
+			(at 93.98 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13054,7 +13378,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 71.12 143.51 0)
+			(at 93.98 140.97 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13078,7 +13402,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 99.54 33.02 90)
+		(at 97.79 33.02 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13088,7 +13412,7 @@
 		(dnp no)
 		(uuid "ebaeaa98-4cbc-4d11-8558-ce49c45bd64c")
 		(property "Reference" "R1"
-			(at 99.568 30.988 90)
+			(at 97.818 30.988 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13098,7 +13422,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 99.568 35.306 90)
+			(at 97.818 35.306 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13108,7 +13432,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 99.54 33.02 0)
+			(at 97.79 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13119,7 +13443,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C25803"
-			(at 99.54 33.02 0)
+			(at 97.79 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13129,8 +13453,8 @@
 				)
 			)
 		)
-		(property "Description" "1% 0603"
-			(at 99.54 33.02 0)
+		(property "Description" "Resistor"
+			(at 97.79 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13141,7 +13465,7 @@
 			)
 		)
 		(property "MPN" "100k"
-			(at 99.54 33.02 0)
+			(at 97.79 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13152,7 +13476,7 @@
 			)
 		)
 		(property "LCSC" "C25803"
-			(at 99.54 33.02 0)
+			(at 97.79 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13163,7 +13487,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25803"
-			(at 99.54 33.02 0)
+			(at 97.79 33.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13318,7 +13642,7 @@
 				)
 			)
 		)
-		(property "Description" "3V3-switch gate pull-up, FET off until RUN"
+		(property "Description" "Resistor"
 			(at 143.51 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -13498,7 +13822,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C39490"
+		(property "Datasheet" "http://www.st.com/content/ccc/resource/technical/document/datasheet/15/55/e5/aa/23/5b/43/fd/CD00000446.pdf/files/CD00000446.pdf/jcr:content/translations/en.CD00000446.pdf"
 			(at 212.09 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -13509,7 +13833,7 @@
 				)
 			)
 		)
-		(property "Description" "L78L08ACUTR / MC78L08ACHT1G, 8V 100mA, SOT-89"
+		(property "Description" "Positive 100mA 30V Linear Regulator, Fixed Output 8V, SOT-89"
 			(at 212.09 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -13650,7 +13974,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 184.15 36.83 0)
+		(at 184.15 38.1 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13660,7 +13984,7 @@
 		(dnp no)
 		(uuid "fde45fc1-e564-4020-8fc1-1992b34553f9")
 		(property "Reference" "C7"
-			(at 186.69 36.83 0)
+			(at 186.69 38.1 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13671,7 +13995,7 @@
 			)
 		)
 		(property "Value" "22uF 10V"
-			(at 179.098 34.544 0)
+			(at 179.098 35.814 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13682,7 +14006,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-			(at 184.15 36.83 0)
+			(at 184.15 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13693,7 +14017,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C5672"
-			(at 184.15 36.83 0)
+			(at 184.15 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13703,8 +14027,8 @@
 				)
 			)
 		)
-		(property "Description" "X5R 1206 - bulk at ESP32"
-			(at 184.15 36.83 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 184.15 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13715,7 +14039,7 @@
 			)
 		)
 		(property "MPN" "22uF 10V"
-			(at 184.15 36.83 0)
+			(at 184.15 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13726,7 +14050,7 @@
 			)
 		)
 		(property "LCSC" "C5672"
-			(at 184.15 36.83 0)
+			(at 184.15 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13737,7 +14061,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C5672"
-			(at 184.15 36.83 0)
+			(at 184.15 38.1 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13817,7 +14141,7 @@
 				)
 			)
 		)
-		(property "Description" "X7R"
+		(property "Description" "Unpolarized capacitor"
 			(at 83.82 41.91 0)
 			(hide yes)
 			(show_name no)

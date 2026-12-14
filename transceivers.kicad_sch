@@ -12,6 +12,9 @@
 	)
 	(lib_symbols
 		(symbol "Comparator:LM393"
+			(pin_names
+				(offset 0.127)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -64,6 +67,16 @@
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_locked" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1356,6 +1369,747 @@
 						)
 					)
 					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "J1850_CAN_Bridge:DMP2200UDW-13"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "DMP2200UDW-13"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "J1850_CAN_Bridge:SOT-363-6_L2.0-W1.3-P0.65-LS2.1-BL"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C2760654.pdf"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "DIODES(美台)"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "DMP2200UDW-13"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C2760654"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "MOSFETs"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "DMP2200UDW-13_0_1"
+				(rectangle
+					(start -5.08 5.08)
+					(end 5.08 -5.08)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center -3.81 3.81)
+					(radius 0.38)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "S1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "G1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -7.62 -2.54 0)
+					(length 2.54)
+					(name "D2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 7.62 -2.54 180)
+					(length 2.54)
+					(name "S2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 7.62 0 180)
+					(length 2.54)
+					(name "G2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "D1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "J1850_CAN_Bridge:PESD2CANFD60LT-QR"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "D"
+				(at 0 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PESD2CANFD60LT-QR"
+				(at 0 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "J1850_CAN_Bridge:SOT-23-3_L2.9-W1.3-P1.90-LS2.4-BR"
+				(at 0 -13.97 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C46460371.pdf"
+				(at 0 -16.51 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "Nexperia(安世)"
+				(at 0 -19.05 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "PESD2CANFD60LT-QR"
+				(at 0 -21.59 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C46460371"
+				(at 0 -24.13 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PESD2CANFD60LT-QR_0_1"
+				(polyline
+					(pts
+						(xy -4.57 -3.3) (xy -4.57 -3.3) (xy -4.06 -3.81) (xy -1.02 -3.81) (xy -0.51 -4.32) (xy -0.51 -4.32)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -3.81 -1.27) (xy -2.54 -3.81) (xy -1.27 -1.27) (xy -3.81 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 1.27) (xy -2.54 3.81) (xy 2.54 3.81) (xy 2.54 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.54 0) (xy -2.54 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 0) (xy -2.54 2.54) (xy -3.81 0) (xy -1.27 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy -0.51 2.03) (xy -0.51 2.03) (xy -1.02 2.54) (xy -4.06 2.54) (xy -4.57 3.05) (xy -4.57 3.05)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.51 -3.3) (xy 0.51 -3.3) (xy 1.02 -3.81) (xy 4.06 -3.81) (xy 4.57 -4.32) (xy 4.57 -4.32)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 1.27 -1.27) (xy 2.54 -3.81) (xy 3.81 -1.27) (xy 1.27 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.54 0) (xy 2.54 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.81 0) (xy 2.54 2.54) (xy 1.27 0) (xy 3.81 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(polyline
+					(pts
+						(xy 4.57 2.03) (xy 4.57 2.03) (xy 4.06 2.54) (xy 1.02 2.54) (xy 0.51 3.05) (xy 0.51 3.05)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -2.54 -6.35 90)
+					(length 2.54)
+					(name "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 2.54 -6.35 90)
+					(length 2.54)
+					(name "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 0 6.35 270)
+					(length 2.54)
+					(name "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "J1850_CAN_Bridge:TLV3691IDCKR"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at 0 7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "TLV3691IDCKR"
+				(at 0 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "J1850_CAN_Bridge:SC-70-5_L2.1-W1.3-P0.65-LS2.1-BR"
+				(at 0 -10.16 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.lcsc.com/datasheet/C180352.pdf"
+				(at 0 -12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" "TI(德州仪器)"
+				(at 0 -15.24 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" "TLV3691IDCKR"
+				(at 0 -17.78 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC Part" "C180352"
+				(at 0 -20.32 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Comparators"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "TLV3691IDCKR_0_1"
+				(rectangle
+					(start -6.35 5.08)
+					(end 6.35 -5.08)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center -5.08 3.81)
+					(radius 0.38)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(pin unspecified line
+					(at -8.89 2.54 0)
+					(length 2.54)
+					(name "IN+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -8.89 0 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at -8.89 -2.54 0)
+					(length 2.54)
+					(name "IN-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 8.89 -1.27 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin unspecified line
+					(at 8.89 1.27 180)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2830,481 +3584,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "J2C:DPMOS"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "DPMOS"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "DPMOS_0_1"
-				(rectangle
-					(start -5.7 6.6)
-					(end 5.7 -6.6)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -3.2576 4.3688) (xy -5 4.3688) (xy -5 0) (xy -6.35 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.2459 5.7404) (xy -1.2459 2.9972)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -1.2459 4.3688) (xy -3.2576 4.3688)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.8802 6.0147) (xy -0.8802 5.2832)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.8802 5.649) (xy 0.7672 5.649) (xy 0.7672 3.0886) (xy -0.8802 3.0886)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.8802 4.7346) (xy -0.8802 4.003)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.8802 3.4544) (xy -0.8802 2.7229)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.4 -2.54) (xy 6.35 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.4 -2.54) (xy -0.4 -4.3688) (xy 0.8802 -4.3688)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.4 -5.649) (xy -0.4 -6.1976)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.4 -6.1976) (xy -4.3 -6.1976) (xy -4.3 -2.54) (xy -6.35 -2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy -0.1192 -4.3688) (xy 0.5648 -4.6568) (xy 0.5648 -4.0808) (xy -0.1192 -4.3688)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.1192 4.3688) (xy -0.5648 4.6568) (xy -0.5648 4.0808) (xy 0.1192 4.3688)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.4 6.1976) (xy 4.3 6.1976) (xy 4.3 2.54) (xy 6.35 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.4 5.649) (xy 0.4 6.1976)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.4 2.54) (xy -6.35 2.54)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.4 2.54) (xy 0.4 4.3688) (xy -0.8802 4.3688)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.8802 -3.4544) (xy 0.8802 -2.7229)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.8802 -4.7346) (xy 0.8802 -4.003)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.8802 -5.649) (xy -0.7672 -5.649) (xy -0.7672 -3.0886) (xy 0.8802 -3.0886)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.8802 -6.0147) (xy 0.8802 -5.2832)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.2459 -4.3688) (xy 3.2576 -4.3688)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 1.2459 -5.7404) (xy 1.2459 -2.9972)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 3.2576 -4.3688) (xy 5 -4.3688) (xy 5 0) (xy 6.35 0)
-					)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "DPMOS_1_1"
-				(pin passive line
-					(at -8.89 2.54 0)
-					(length 2.54)
-					(name "S1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -8.89 0 0)
-					(length 2.54)
-					(name "G1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -8.89 -2.54 0)
-					(length 2.54)
-					(name "D2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 8.89 -2.54 180)
-					(length 2.54)
-					(name "S2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 8.89 0 180)
-					(length 2.54)
-					(name "G2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 8.89 2.54 180)
-					(length 2.54)
-					(name "D1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "J2C:ESP32_WROOM_32E"
 			(pin_names
 				(offset 1.016)
@@ -4263,174 +4542,6 @@
 						)
 					)
 					(number "6"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "J2C:PESD2CAN"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "D7"
-				(at -5.08 6.35 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "PESD2CANFD60"
-				(at -5.08 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" "https://jlcpcb.com/partdetail/C46460371"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Nexperia PESD2CAN,215"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "MPN" "PESD2CANFD60LT-QR"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "LCSC" "C46460371"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "JLCPCB" "https://jlcpcb.com/partdetail/C46460371"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "PESD2CAN_0_1"
-				(rectangle
-					(start -6.35 5.08)
-					(end 6.35 -2.54)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "PESD2CAN_1_1"
-				(pin passive line
-					(at -8.89 0 0)
-					(length 2.54)
-					(name "CANL"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -8.89 2.54 0)
-					(length 2.54)
-					(name "CANH"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 8.89 2.54 180)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5419,175 +5530,6 @@
 						)
 					)
 					(number "33"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "J2C:TLV3691"
-			(pin_names
-				(offset 1.016)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "U"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "TLV3691"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "TLV3691_0_1"
-				(rectangle
-					(start -6.35 5.08)
-					(end 6.35 -5.08)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type background)
-					)
-				)
-			)
-			(symbol "TLV3691_1_1"
-				(pin passive line
-					(at -8.89 2.54 0)
-					(length 2.54)
-					(name "IN+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 8.89 -2.54 180)
-					(length 2.54)
-					(name "GND"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at -8.89 0 0)
-					(length 2.54)
-					(name "IN-"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 8.89 2.54 180)
-					(length 2.54)
-					(name "OUT"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 8.89 0 180)
-					(length 2.54)
-					(name "V+"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "5"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -6599,6 +6541,10 @@
 			(embedded_fonts no)
 		)
 		(symbol "Transistor_BJT:BCP53"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -6846,6 +6792,10 @@
 			(embedded_fonts no)
 		)
 		(symbol "Transistor_BJT:MMBT3904"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -6899,6 +6849,28 @@
 				)
 			)
 			(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Device" "NPN"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Sim.Pins" "1=B 2=E 3=C"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7611,16 +7583,16 @@
 		(uuid "eeff0313-272b-4598-b7ec-e45d0b832dfe")
 	)
 	(junction
-		(at 290.83 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "01786df3-5ac6-4f3f-a9ff-68379c6c4f34")
-	)
-	(junction
 		(at 102.87 91.44)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "04d63231-166e-4cb3-86fb-cd441b5b5bd0")
+	)
+	(junction
+		(at 280.67 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "06da8b10-1b54-4c5f-981c-d19836974b1c")
 	)
 	(junction
 		(at 149.86 58.42)
@@ -7645,6 +7617,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0f2d6566-65a0-45e0-bb5b-4b67c4ae3b2c")
+	)
+	(junction
+		(at 273.05 151.13)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "100c710e-f059-4900-8302-92519d2a5c87")
 	)
 	(junction
 		(at 231.14 68.58)
@@ -7681,12 +7659,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "38498e18-12ff-40aa-9015-8800756f8c68")
-	)
-	(junction
-		(at 127 166.37)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3e2f2503-c59c-41b5-8e06-a8f9671efbca")
 	)
 	(junction
 		(at 101.6 58.42)
@@ -7731,22 +7703,16 @@
 		(uuid "6d1b8f3e-4a72-4c5d-9e0a-3b7c2f5d8e16")
 	)
 	(junction
-		(at 293.37 60.96)
+		(at 285.75 66.04)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "7b57764f-76f3-409a-b6e4-004520defaa9")
+		(uuid "6d80f342-64a1-4ef6-9462-0906172df794")
 	)
 	(junction
 		(at 149.86 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9739e63f-9137-485c-888c-7961c18111ec")
-	)
-	(junction
-		(at 273.05 151.13)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "9a4e7b2c-5d18-4f06-b3c9-1e8a0d6f2b47")
 	)
 	(junction
 		(at 83.82 77.47)
@@ -7761,6 +7727,12 @@
 		(uuid "9e98bb24-bf8a-4ae3-97ad-a42df873c4a9")
 	)
 	(junction
+		(at 96.52 166.37)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a26a88f5-925f-4ed4-ae66-7dabc6cb28f1")
+	)
+	(junction
 		(at 246.38 157.48)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7771,12 +7743,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ac46f763-6bf3-4223-9f07-8a7bf47d7855")
-	)
-	(junction
-		(at 54.61 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b5f62549-64c0-4127-aba3-de6fb1eed4ef")
 	)
 	(junction
 		(at 78.74 44.45)
@@ -7809,7 +7775,7 @@
 		(uuid "d29deb27-f809-4391-acc5-235fcfad4e26")
 	)
 	(junction
-		(at 132.08 157.48)
+		(at 132.08 156.21)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "dc095773-2ab8-47d2-95c1-0300210913b9")
@@ -7844,23 +7810,29 @@
 		(color 0 0 0 0)
 		(uuid "f828f2b5-41ee-48cc-a331-f9364d7964aa")
 	)
+	(junction
+		(at 54.61 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ffd5552d-5bf4-4a64-a9a2-c097ea05d4d3")
+	)
 	(no_connect
 		(at 64.77 100.33)
 		(uuid "614bc48d-7579-48bd-88e3-0c4fbe4a2623")
 	)
 	(no_connect
-		(at 255.27 151.13)
+		(at 256.54 151.13)
 		(uuid "d4e8a2b1-6c3f-4a79-90e5-2b1c7d4f8a06")
 	)
 	(wire
 		(pts
-			(xy 314.96 74.93) (xy 314.96 73.66)
+			(xy 283.21 82.55) (xy 283.21 81.28)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "00df9fbc-c4cb-41ca-b450-b31eca1b93ef")
+		(uuid "04cd9ebf-99d5-44fc-9952-b8d2f2b297a1")
 	)
 	(wire
 		(pts
@@ -7924,7 +7896,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 157.48) (xy 104.14 173.99)
+			(xy 104.14 160.02) (xy 104.14 173.99)
 		)
 		(stroke
 			(width 0)
@@ -7944,27 +7916,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 166.37) (xy 127 170.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "10d51929-8e33-4626-a62f-c1441f9d514c")
-	)
-	(wire
-		(pts
-			(xy 314.96 73.66) (xy 311.15 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "11dac9e7-a5af-4670-a9d2-178fb3609c28")
-	)
-	(wire
-		(pts
-			(xy 104.14 157.48) (xy 106.68 157.48)
+			(xy 104.14 160.02) (xy 106.68 160.02)
 		)
 		(stroke
 			(width 0)
@@ -7984,7 +7936,7 @@
 	)
 	(wire
 		(pts
-			(xy 119.62 58.42) (xy 120.65 58.42)
+			(xy 119.38 58.42) (xy 120.65 58.42)
 		)
 		(stroke
 			(width 0)
@@ -8024,6 +7976,16 @@
 	)
 	(wire
 		(pts
+			(xy 271.78 146.05) (xy 283.21 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1e366e7e-7495-43cf-804e-62f345a3d750")
+	)
+	(wire
+		(pts
 			(xy 99.06 58.42) (xy 101.6 58.42)
 		)
 		(stroke
@@ -8031,16 +7993,6 @@
 			(type default)
 		)
 		(uuid "1f104f00-18a8-4a49-a117-dc9e4980ac95")
-	)
-	(wire
-		(pts
-			(xy 273.05 146.05) (xy 283.21 146.05)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "22bb33cc-44dd-55ee-96ff-778899001122")
 	)
 	(wire
 		(pts
@@ -8064,13 +8016,13 @@
 	)
 	(wire
 		(pts
-			(xy 125.73 149.86) (xy 189.23 149.86)
+			(xy 106.68 157.48) (xy 99.06 157.48)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "25721d05-9f0e-4314-bc8d-4ad88b32dbcb")
+		(uuid "253f9253-df73-4379-8534-d1db8aa56a2b")
 	)
 	(wire
 		(pts
@@ -8134,16 +8086,6 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 160.02) (xy 127 160.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2f7a8dce-6431-4831-85d3-9e0520e8f39f")
-	)
-	(wire
-		(pts
 			(xy 275.59 163.83) (xy 275.59 162.56)
 		)
 		(stroke
@@ -8194,7 +8136,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 165.1) (xy 96.52 167.64)
+			(xy 96.52 165.1) (xy 96.52 166.37)
 		)
 		(stroke
 			(width 0)
@@ -8214,16 +8156,6 @@
 	)
 	(wire
 		(pts
-			(xy 189.23 149.86) (xy 189.23 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "386f77ec-1919-47ce-ab0e-bfd576dd9bf8")
-	)
-	(wire
-		(pts
 			(xy 158.75 58.42) (xy 158.75 59.69)
 		)
 		(stroke
@@ -8234,7 +8166,17 @@
 	)
 	(wire
 		(pts
-			(xy 40.64 77.47) (xy 46.99 77.47)
+			(xy 285.75 66.04) (xy 288.29 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3eeba4e2-f0bc-403d-8dc2-1bb9b1f99dc2")
+	)
+	(wire
+		(pts
+			(xy 39.37 77.47) (xy 46.99 77.47)
 		)
 		(stroke
 			(width 0)
@@ -8261,16 +8203,6 @@
 			(type default)
 		)
 		(uuid "40c0f205-0778-4cf6-9add-88e0c2473cf6")
-	)
-	(wire
-		(pts
-			(xy 189.23 162.56) (xy 236.22 162.56)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "41af5971-cd14-4b48-ad93-6cf5b88136ec")
 	)
 	(wire
 		(pts
@@ -8314,6 +8246,26 @@
 	)
 	(wire
 		(pts
+			(xy 54.61 50.8) (xy 60.96 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47fd9066-693d-4b24-bef2-501f86c86a47")
+	)
+	(wire
+		(pts
+			(xy 143.51 172.72) (xy 143.51 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "494356bd-c824-419d-ba1f-2967a7648815")
+	)
+	(wire
+		(pts
 			(xy 69.85 44.45) (xy 68.58 44.45)
 		)
 		(stroke
@@ -8324,7 +8276,17 @@
 	)
 	(wire
 		(pts
-			(xy 43.42 50.8) (xy 40.88 50.8)
+			(xy 99.06 166.37) (xy 96.52 166.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c774f2e-4ea0-4ec2-8db1-5949f3e97b99")
+	)
+	(wire
+		(pts
+			(xy 43.18 50.8) (xy 39.37 50.8)
 		)
 		(stroke
 			(width 0)
@@ -8334,23 +8296,13 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 157.48) (xy 124.46 157.48)
+			(xy 132.08 156.21) (xy 124.46 156.21)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "4e36e907-a9b5-4f43-a1cd-bc704942511f")
-	)
-	(wire
-		(pts
-			(xy 125.73 154.94) (xy 125.73 149.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4ea504af-4067-4c7d-b295-31faf727b9ef")
 	)
 	(wire
 		(pts
@@ -8381,6 +8333,16 @@
 			(type default)
 		)
 		(uuid "55ee66ff-7700-8811-c922-001122334455")
+	)
+	(wire
+		(pts
+			(xy 285.75 66.04) (xy 285.75 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57ab13ec-f939-4943-bce1-d09f6c4376e5")
 	)
 	(wire
 		(pts
@@ -8424,6 +8386,16 @@
 	)
 	(wire
 		(pts
+			(xy 124.46 158.75) (xy 124.46 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e87b807-d0ef-4714-8c52-2213fad49592")
+	)
+	(wire
+		(pts
 			(xy 83.82 91.44) (xy 96.52 91.44)
 		)
 		(stroke
@@ -8431,6 +8403,16 @@
 			(type default)
 		)
 		(uuid "5fe172a2-dea5-40c1-917f-6a90aa47c344")
+	)
+	(wire
+		(pts
+			(xy 271.78 151.13) (xy 273.05 151.13)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "60c43978-5256-48cb-8f31-6009d5519a67")
 	)
 	(wire
 		(pts
@@ -8451,6 +8433,16 @@
 			(type default)
 		)
 		(uuid "62d6edcb-e74f-42fe-9064-3ba59f132537")
+	)
+	(wire
+		(pts
+			(xy 271.78 148.59) (xy 273.05 148.59)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "69026385-ed00-4c5e-866b-b19b12cc25bb")
 	)
 	(wire
 		(pts
@@ -8511,16 +8503,6 @@
 			(type default)
 		)
 		(uuid "7397ea5f-563f-4992-b315-945d4b96adc7")
-	)
-	(wire
-		(pts
-			(xy 293.37 60.96) (xy 293.37 73.66)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "745a9239-ec1b-4ebc-a8cb-3770c0882955")
 	)
 	(wire
 		(pts
@@ -8624,17 +8606,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 166.37) (xy 132.08 166.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8496e984-e30b-4a2a-9f20-b0c0aea8c008")
-	)
-	(wire
-		(pts
-			(xy 254 148.59) (xy 255.27 148.59)
+			(xy 254 148.59) (xy 256.54 148.59)
 		)
 		(stroke
 			(width 0)
@@ -8654,6 +8626,16 @@
 	)
 	(wire
 		(pts
+			(xy 280.67 60.96) (xy 280.67 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8708564f-ec7f-4ec3-95f0-7225ddf18c6c")
+	)
+	(wire
+		(pts
 			(xy 246.38 146.05) (xy 246.38 147.32)
 		)
 		(stroke
@@ -8661,6 +8643,16 @@
 			(type default)
 		)
 		(uuid "883b37e1-1cba-4152-af3c-cde3cb4fd967")
+	)
+	(wire
+		(pts
+			(xy 143.51 162.56) (xy 236.22 162.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "883bb3a7-bb2b-4aec-824d-1dc795d0eb8e")
 	)
 	(wire
 		(pts
@@ -8684,7 +8676,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 165.1) (xy 132.08 166.37)
+			(xy 132.08 163.83) (xy 132.08 166.37)
 		)
 		(stroke
 			(width 0)
@@ -8704,7 +8696,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 156.21) (xy 132.08 157.48)
+			(xy 132.08 154.94) (xy 132.08 156.21)
 		)
 		(stroke
 			(width 0)
@@ -8774,16 +8766,6 @@
 	)
 	(wire
 		(pts
-			(xy 127 160.02) (xy 127 166.37)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9eaf6667-8aae-4d28-812a-0cd23583b51f")
-	)
-	(wire
-		(pts
 			(xy 27.94 102.87) (xy 27.94 99.06)
 		)
 		(stroke
@@ -8794,17 +8776,17 @@
 	)
 	(wire
 		(pts
-			(xy 293.37 76.2) (xy 290.83 76.2)
+			(xy 99.06 157.48) (xy 99.06 166.37)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "a153f9f4-dae0-4b58-8d97-92b3031477f0")
+		(uuid "a1676e2d-a8c4-4028-94e4-09ab61712e60")
 	)
 	(wire
 		(pts
-			(xy 288.29 66.04) (xy 290.83 66.04)
+			(xy 288.29 66.04) (xy 295.91 66.04)
 		)
 		(stroke
 			(width 0)
@@ -8844,7 +8826,7 @@
 	)
 	(wire
 		(pts
-			(xy 275.59 60.96) (xy 293.37 60.96)
+			(xy 275.59 60.96) (xy 280.67 60.96)
 		)
 		(stroke
 			(width 0)
@@ -8864,7 +8846,7 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 66.04) (xy 288.29 66.04)
+			(xy 273.05 66.04) (xy 285.75 66.04)
 		)
 		(stroke
 			(width 0)
@@ -8964,13 +8946,23 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 58.42) (xy 112 58.42)
+			(xy 101.6 58.42) (xy 111.76 58.42)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "bfe3d82f-f362-4d0b-994e-5426ab06c5e2")
+	)
+	(wire
+		(pts
+			(xy 280.67 60.96) (xy 295.91 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c25059aa-7976-4ced-a8a2-1c1d45edec37")
 	)
 	(wire
 		(pts
@@ -8981,16 +8973,6 @@
 			(type default)
 		)
 		(uuid "c5ee70d4-d359-41ce-8131-e6c0c6d783d9")
-	)
-	(wire
-		(pts
-			(xy 293.37 60.96) (xy 295.91 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c627eff0-307e-4884-961b-58063a9340bd")
 	)
 	(wire
 		(pts
@@ -9044,16 +9026,6 @@
 	)
 	(wire
 		(pts
-			(xy 124.46 154.94) (xy 125.73 154.94)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d1a70840-dc55-4b32-bb91-dd4428e51f23")
-	)
-	(wire
-		(pts
 			(xy 288.29 45.72) (xy 287.02 45.72)
 		)
 		(stroke
@@ -9064,7 +9036,7 @@
 	)
 	(wire
 		(pts
-			(xy 246.38 146.05) (xy 255.27 146.05)
+			(xy 246.38 146.05) (xy 256.54 146.05)
 		)
 		(stroke
 			(width 0)
@@ -9084,16 +9056,6 @@
 	)
 	(wire
 		(pts
-			(xy 290.83 76.2) (xy 290.83 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d5cace82-696c-4deb-bde8-8992e88a584d")
-	)
-	(wire
-		(pts
 			(xy 231.14 68.58) (xy 229.87 68.58)
 		)
 		(stroke
@@ -9101,6 +9063,16 @@
 			(type default)
 		)
 		(uuid "d879bd7a-d22f-4c3e-b766-74962aeac772")
+	)
+	(wire
+		(pts
+			(xy 124.46 172.72) (xy 143.51 172.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da3f81cc-0432-4cc4-8cfa-079c87063641")
 	)
 	(wire
 		(pts
@@ -9174,17 +9146,7 @@
 	)
 	(wire
 		(pts
-			(xy 290.83 66.04) (xy 295.91 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f0b957b9-35eb-4a86-a4c7-90e027a567f8")
-	)
-	(wire
-		(pts
-			(xy 51.04 50.8) (xy 60.96 50.8)
+			(xy 50.8 50.8) (xy 54.61 50.8)
 		)
 		(stroke
 			(width 0)
@@ -9211,6 +9173,16 @@
 			(type default)
 		)
 		(uuid "f92b585f-d3f9-44db-96fe-5a40263ae3f5")
+	)
+	(wire
+		(pts
+			(xy 96.52 166.37) (xy 96.52 167.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fae19e03-94dd-4da8-8da3-4ce6ea685dd3")
 	)
 	(wire
 		(pts
@@ -9304,7 +9276,7 @@
 	)
 	(global_label "VPW_RX"
 		(shape input)
-		(at 40.64 77.47 180)
+		(at 39.37 77.47 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9314,7 +9286,7 @@
 		)
 		(uuid "046043a9-b110-4b90-9383-a3d7378f556b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 40.64 77.47 0)
+			(at 39.37 77.47 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9530,7 +9502,7 @@
 	)
 	(global_label "VPW_TX"
 		(shape input)
-		(at 40.88 50.8 180)
+		(at 39.37 50.8 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -9540,7 +9512,7 @@
 		)
 		(uuid "f7d97670-7d67-4ea9-8b55-49857b67d725")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 40.88 50.8 0)
+			(at 39.37 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9553,7 +9525,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 47.23 50.8 90)
+		(at 46.99 50.8 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9563,7 +9535,7 @@
 		(dnp no)
 		(uuid "004ffb66-67c6-4637-9dee-15ec6f9124f8")
 		(property "Reference" "R24"
-			(at 47.244 48.514 90)
+			(at 47.004 48.514 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9573,7 +9545,7 @@
 			)
 		)
 		(property "Value" "4.7k"
-			(at 47.244 53.086 90)
+			(at 47.004 53.086 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9583,7 +9555,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 47.23 50.8 0)
+			(at 46.99 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9594,7 +9566,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C23162"
-			(at 47.23 50.8 0)
+			(at 46.99 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9604,8 +9576,8 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 47.23 50.8 0)
+		(property "Description" "Resistor"
+			(at 46.99 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9616,7 +9588,7 @@
 			)
 		)
 		(property "MPN" "4.7k"
-			(at 47.23 50.8 0)
+			(at 46.99 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9627,7 +9599,7 @@
 			)
 		)
 		(property "LCSC" "C23162"
-			(at 47.23 50.8 0)
+			(at 46.99 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9638,7 +9610,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C23162"
-			(at 47.23 50.8 0)
+			(at 46.99 50.8 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9717,7 +9689,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
 			(at 27.94 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9795,7 +9767,7 @@
 				)
 			)
 		)
-		(property "Description" "1% - threshold ref 1.185V, from 3V3_SW"
+		(property "Description" "Resistor"
 			(at 102.87 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9984,7 +9956,7 @@
 				)
 			)
 		)
-		(property "Description" "termination"
+		(property "Description" "Resistor"
 			(at 275.59 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -10098,7 +10070,7 @@
 				)
 			)
 		)
-		(property "Description" "X7R - LM393 VCC"
+		(property "Description" "Unpolarized capacitor"
 			(at 27.94 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -10212,7 +10184,7 @@
 				)
 			)
 		)
-		(property "Description" "1%"
+		(property "Description" "Resistor"
 			(at 102.87 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -10557,7 +10529,7 @@
 				)
 			)
 		)
-		(property "Description" "STB pull-up overcomes the internal pull-down: standby until IO23 drives it low"
+		(property "Description" "Resistor"
 			(at 231.14 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -10671,7 +10643,7 @@
 				)
 			)
 		)
-		(property "Description" "X7R - CAN VCC, always on for wake"
+		(property "Description" "Unpolarized capacitor"
 			(at 255.27 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -10783,7 +10755,7 @@
 				)
 			)
 		)
-		(property "Description" "wake divider, series with R54"
+		(property "Description" "Resistor"
 			(at 78.74 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -10897,7 +10869,7 @@
 				)
 			)
 		)
-		(property "Description" "driver off while MCU in reset"
+		(property "Description" "Resistor"
 			(at 54.61 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -11088,7 +11060,7 @@
 				)
 			)
 		)
-		(property "Description" "C0G - noise filter"
+		(property "Description" "Unpolarized capacitor"
 			(at 137.16 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -11268,7 +11240,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C85085"
+		(property "Datasheet" "http://www.onsemi.com/pub_link/Collateral/BCP53T1-D.PDF"
 			(at 96.52 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -11279,7 +11251,7 @@
 				)
 			)
 		)
-		(property "Description" "BCP53-16 PNP 1A, SOT-223 (tab = C)"
+		(property "Description" "1A Ic, 80V Vce, PNP Medium Power Transistor, SOT-223"
 			(at 96.52 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -11423,7 +11395,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 132.08 156.21 0)
+		(at 132.08 154.94 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11433,7 +11405,7 @@
 		(dnp no)
 		(uuid "3145c489-9657-4454-a5c8-11fbe21798fd")
 		(property "Reference" "#PWR021"
-			(at 132.08 156.21 0)
+			(at 132.08 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11444,7 +11416,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 132.08 152.654 0)
+			(at 132.08 151.384 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11454,7 +11426,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 132.08 156.21 0)
+			(at 132.08 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11465,7 +11437,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 132.08 156.21 0)
+			(at 132.08 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11476,7 +11448,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 132.08 156.21 0)
+			(at 132.08 154.94 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11553,7 +11525,7 @@
 				)
 			)
 		)
-		(property "Description" "node load resistor"
+		(property "Description" "Resistor"
 			(at 149.86 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -11614,7 +11586,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 314.96 74.93 0)
+		(at 283.21 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -11624,7 +11596,7 @@
 		(dnp no)
 		(uuid "425274fb-4bf8-453f-a67a-7715d44fca58")
 		(property "Reference" "#PWR075"
-			(at 314.96 74.93 0)
+			(at 283.21 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11635,7 +11607,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 314.96 78.74 0)
+			(at 283.21 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11645,7 +11617,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 314.96 74.93 0)
+			(at 283.21 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11656,7 +11628,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 314.96 74.93 0)
+			(at 283.21 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11667,7 +11639,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 314.96 74.93 0)
+			(at 283.21 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11742,7 +11714,7 @@
 				)
 			)
 		)
-		(property "Description" "option: remove to leave BUS_WAKE as VPW-only"
+		(property "Description" "Resistor"
 			(at 226.06 157.48 0)
 			(hide yes)
 			(show_name no)
@@ -11813,7 +11785,7 @@
 		(dnp no)
 		(uuid "44198702-276e-4d54-8a21-728ed149ab6c")
 		(property "Reference" "R55"
-			(at 98.552 160.655 0)
+			(at 90.932 160.274 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11824,7 +11796,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 98.552 163.195 0)
+			(at 90.17 162.814 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -11856,7 +11828,7 @@
 				)
 			)
 		)
-		(property "Description" "wake divider bottom. Trip = 0.579*670/100 = 3.88V on the bus"
+		(property "Description" "Resistor"
 			(at 96.52 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -11970,7 +11942,7 @@
 				)
 			)
 		)
-		(property "Description" "holds Q7 FET1 off while RXD is high, and if R64 is removed"
+		(property "Description" "Resistor"
 			(at 246.38 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -12107,6 +12079,130 @@
 		)
 	)
 	(symbol
+		(lib_id "J1850_CAN_Bridge:DMP2200UDW-13")
+		(at 264.16 148.59 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "522a6c6f-74f2-450a-b4cf-5397bfd84713")
+		(property "Reference" "Q7"
+			(at 260.35 142.24 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "DMP2200UDW"
+			(at 264.16 155.194 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+			(at 264.16 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C2760654"
+			(at 264.16 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Diodes DMP2200UDW-13 dual P-channel, SOT-363. Same as Q5. FET1 (S1/G1/D1) source +3V3, gate CAN_WAKE_B, drain BUS_WAKE. FET2 unused: G2=S2=+3V3, D2 NC"
+			(at 264.16 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "DMP2200UDW"
+			(at 264.16 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2760654"
+			(at 264.16 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "https://jlcpcb.com/partdetail/C2760654"
+			(at 264.16 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b766b182-538b-448f-96a8-20eb5f227d97")
+		)
+		(pin "2"
+			(uuid "051fd5fe-f307-4e33-a401-fe59048c0186")
+		)
+		(pin "3"
+			(uuid "fffb78be-3126-4696-aa13-4894857184d8")
+		)
+		(pin "4"
+			(uuid "b946149d-66b7-48ec-93ee-d22176dfa47d")
+		)
+		(pin "5"
+			(uuid "a1543f84-8224-4c4d-bc29-b19ef9634d8f")
+		)
+		(pin "6"
+			(uuid "0ef5d648-c479-4075-9bbc-e3979889eefc")
+		)
+		(instances
+			(project "J1850_CAN_Bridge"
+				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/a9d62f18-7c33-4e80-b1d4-6f8e0c2a4b02"
+					(reference "Q7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 90.17 154.94 90)
 		(unit 1)
@@ -12159,7 +12255,7 @@
 				)
 			)
 		)
-		(property "Description" "wake divider"
+		(property "Description" "Resistor"
 			(at 90.17 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -12272,7 +12368,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
 			(at 99.06 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -12350,7 +12446,7 @@
 				)
 			)
 		)
-		(property "Description" "X7R - CAN VCC, always on for wake"
+		(property "Description" "Unpolarized capacitor"
 			(at 245.11 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -12452,7 +12548,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C67470"
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm393.pdf"
 			(at 72.39 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -12463,7 +12559,7 @@
 				)
 			)
 		)
-		(property "Description" "LM393DR dual comparator (half 2 unused, tied off)"
+		(property "Description" "Low-Power, Low-Offset Voltage, Dual Comparators, DIP-8/SOIC-8/TO-99-8"
 			(at 72.39 87.63 0)
 			(hide yes)
 			(show_name no)
@@ -12619,7 +12715,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 132.08 161.29 0)
+		(at 132.08 160.02 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -12629,7 +12725,7 @@
 		(dnp no)
 		(uuid "65b7e021-8c4a-4601-ac4b-fd24068105d9")
 		(property "Reference" "C32"
-			(at 134.112 160.655 0)
+			(at 134.112 159.385 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12640,7 +12736,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 134.112 163.195 0)
+			(at 134.112 161.925 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12651,7 +12747,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 132.08 161.29 0)
+			(at 132.08 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12662,7 +12758,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C14663"
-			(at 132.08 161.29 0)
+			(at 132.08 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12672,8 +12768,8 @@
 				)
 			)
 		)
-		(property "Description" "X7R - wake comparator supply"
-			(at 132.08 161.29 0)
+		(property "Description" "Unpolarized capacitor"
+			(at 132.08 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12684,7 +12780,7 @@
 			)
 		)
 		(property "MPN" "100nF"
-			(at 132.08 161.29 0)
+			(at 132.08 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12695,7 +12791,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 132.08 161.29 0)
+			(at 132.08 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12706,7 +12802,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C14663"
-			(at 132.08 161.29 0)
+			(at 132.08 160.02 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12940,7 +13036,7 @@
 				)
 			)
 		)
-		(property "Description" "1%"
+		(property "Description" "Resistor"
 			(at 149.86 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -13052,7 +13148,7 @@
 				)
 			)
 		)
-		(property "Description" "1N4148W - blocks bus->8V0 back-feed"
+		(property "Description" "Diode"
 			(at 124.46 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -13086,6 +13182,28 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C81598"
+			(at 124.46 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 124.46 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
 			(at 124.46 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -13166,7 +13284,7 @@
 				)
 			)
 		)
-		(property "Description" "SMAJ24A TVS - ESD / transients"
+		(property "Description" "Bidirectional transient-voltage-suppression diode"
 			(at 158.75 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -13355,7 +13473,7 @@
 				)
 			)
 		)
-		(property "Description" "hysteresis (~0.2V at bus)"
+		(property "Description" "Resistor"
 			(at 74.93 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -13456,7 +13574,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C67470"
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm393.pdf"
 			(at 72.39 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -13467,7 +13585,7 @@
 				)
 			)
 		)
-		(property "Description" "LM393DR dual comparator (half 2 unused, tied off)"
+		(property "Description" "Low-Power, Low-Offset Voltage, Dual Comparators, DIP-8/SOIC-8/TO-99-8"
 			(at 72.39 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -13546,7 +13664,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 115.81 58.42 90)
+		(at 115.57 58.42 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13556,7 +13674,7 @@
 		(dnp no)
 		(uuid "82f8bc94-53e6-40cb-ba7d-e935043679e2")
 		(property "Reference" "R28"
-			(at 115.824 56.134 90)
+			(at 115.584 56.134 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13566,7 +13684,7 @@
 			)
 		)
 		(property "Value" "22R"
-			(at 116.078 60.706 90)
+			(at 115.838 60.706 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13576,7 +13694,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_1206_3216Metric"
-			(at 115.81 58.42 0)
+			(at 115.57 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13587,7 +13705,7 @@
 			)
 		)
 		(property "Datasheet" "https://jlcpcb.com/partdetail/C17958"
-			(at 115.81 58.42 0)
+			(at 115.57 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13597,8 +13715,8 @@
 				)
 			)
 		)
-		(property "Description" "1206 - output current limit"
-			(at 115.81 58.42 0)
+		(property "Description" "Resistor"
+			(at 115.57 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13609,7 +13727,7 @@
 			)
 		)
 		(property "MPN" "22R"
-			(at 115.81 58.42 0)
+			(at 115.57 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13620,7 +13738,7 @@
 			)
 		)
 		(property "LCSC" "C17958"
-			(at 115.81 58.42 0)
+			(at 115.57 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13631,7 +13749,7 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C17958"
-			(at 115.81 58.42 0)
+			(at 115.57 58.42 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13942,7 +14060,7 @@
 				)
 			)
 		)
-		(property "Description" "PNP base drive: sets rise slew with C23"
+		(property "Description" "Resistor"
 			(at 73.66 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -14043,7 +14161,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C189939"
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/tcan337.pdf"
 			(at 260.35 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -14054,7 +14172,7 @@
 				)
 			)
 		)
-		(property "Description" "TI TCAN334GDR. VCC on always-on +3V3 so standby wake still runs. SHDN grounded (internal pull-down, high disables wake). STB high = standby, internal pull-down"
+		(property "Description" "High-Speed CAN Transceiver with CAN FD, 5Mbps, 3.3V supply, low power standby mode, shutdown mode, SOT-23-8/SOIC-8"
 			(at 260.35 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -14186,7 +14304,7 @@
 				)
 			)
 		)
-		(property "Description" "wake reference top, 0.579V"
+		(property "Description" "Resistor"
 			(at 59.69 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -14298,7 +14416,7 @@
 				)
 			)
 		)
-		(property "Description" "C0G 50V - Miller waveshaping (~5 us edges)"
+		(property "Description" "Unpolarized capacitor"
 			(at 95.25 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -14412,7 +14530,7 @@
 				)
 			)
 		)
-		(property "Description" "BUS_WAKE idle low"
+		(property "Description" "Resistor"
 			(at 275.59 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -14601,7 +14719,7 @@
 				)
 			)
 		)
-		(property "Description" "TDK MLZ2012M470WT000 (as Rev C)"
+		(property "Description" "Inductor"
 			(at 133.35 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -14661,6 +14779,121 @@
 		)
 	)
 	(symbol
+		(lib_id "J1850_CAN_Bridge:PESD2CANFD60LT-QR")
+		(at 283.21 74.93 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "a1455711-f907-4efb-8ebe-48df112cf15c")
+		(property "Reference" "D7"
+			(at 282.956 67.564 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PESD2CANFD60"
+			(at 291.084 80.518 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 283.21 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C46460371"
+			(at 283.21 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Nexperia PESD2CAN,215"
+			(at 283.21 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "PESD2CANFD60LT-QR"
+			(at 283.21 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C46460371"
+			(at 283.21 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "https://jlcpcb.com/partdetail/C46460371"
+			(at 283.21 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "42d29978-31b6-4a7d-8665-242ee65bae3e")
+		)
+		(pin "2"
+			(uuid "378b548a-1694-40d7-b5b0-e0b6bc96aaee")
+		)
+		(pin "3"
+			(uuid "0d0e97a7-264e-4024-b590-dc9c1a5820f0")
+		)
+		(instances
+			(project "J1850_CAN_Bridge"
+				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/a9d62f18-7c33-4e80-b1d4-6f8e0c2a4b02"
+					(reference "D7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Transistor_BJT:MMBT3904")
 		(at 66.04 50.8 0)
 		(unit 1)
@@ -14703,7 +14936,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C426835"
+		(property "Datasheet" "https://www.onsemi.com/pdf/datasheet/pzt3904-d.pdf"
 			(at 66.04 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -14714,7 +14947,7 @@
 				)
 			)
 		)
-		(property "Description" "MMBT3904 NPN"
+		(property "Description" "0.2A Ic, 40V Vce, Small Signal NPN Transistor, SOT-23"
 			(at 66.04 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -14748,6 +14981,28 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C426835"
+			(at 66.04 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "NPN"
+			(at 66.04 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=B 2=E 3=C"
 			(at 66.04 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -14908,7 +15163,7 @@
 				)
 			)
 		)
-		(property "Description" "X7R - reference bypass"
+		(property "Description" "Unpolarized capacitor"
 			(at 69.85 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -15020,7 +15275,7 @@
 				)
 			)
 		)
-		(property "Description" "ORs the VPW comparator onto BUS_WAKE; blocks it from clamping the node low"
+		(property "Description" "Diode"
 			(at 240.03 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -15054,6 +15309,28 @@
 			)
 		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C81598"
+			(at 240.03 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "D"
+			(at 240.03 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
 			(at 240.03 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -15157,6 +15434,127 @@
 		)
 	)
 	(symbol
+		(lib_id "J1850_CAN_Bridge:TLV3691IDCKR")
+		(at 115.57 157.48 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b06b4c49-852d-4573-9b74-d3465570d00d")
+		(property "Reference" "U13"
+			(at 110.744 151.13 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TLV3691"
+			(at 113.538 163.83 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-353_SC-70-5"
+			(at 115.57 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C180352"
+			(at 115.57 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "TI TLV3691IDCKR nanopower comparator, 75nA, push-pull, SC-70-5"
+			(at 115.57 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "TLV3691"
+			(at 115.57 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C180352"
+			(at 115.57 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "https://jlcpcb.com/partdetail/C180352"
+			(at 115.57 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "15a422ef-f0df-4040-8ec7-37eaa9b7a0a6")
+		)
+		(pin "2"
+			(uuid "5483fed1-a4ce-4b13-925a-2634a54db005")
+		)
+		(pin "3"
+			(uuid "227806c6-d3b4-445a-92b5-88a24e5d3aea")
+		)
+		(pin "4"
+			(uuid "77874811-1dd3-4de5-9b64-f9ee35039ae7")
+		)
+		(pin "5"
+			(uuid "de5df775-46e1-42a4-9487-d5631bcec0f7")
+		)
+		(instances
+			(project "J1850_CAN_Bridge"
+				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/a9d62f18-7c33-4e80-b1d4-6f8e0c2a4b02"
+					(reference "U13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 96.52 96.52 0)
 		(unit 1)
@@ -15211,7 +15609,7 @@
 				)
 			)
 		)
-		(property "Description" "X7R"
+		(property "Description" "Unpolarized capacitor"
 			(at 96.52 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -15324,7 +15722,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
 			(at 102.87 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -15402,7 +15800,7 @@
 				)
 			)
 		)
-		(property "Description" "1% - bus divider (x0.3125)"
+		(property "Description" "Resistor"
 			(at 171.45 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -15592,7 +15990,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Power symbol creates a global label with name \"VCC\""
 			(at 78.74 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -15610,132 +16008,6 @@
 			(project "J1850_CAN_Bridge"
 				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/a9d62f18-7c33-4e80-b1d4-6f8e0c2a4b02"
 					(reference "#PWR052")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "J2C:DPMOS")
-		(at 264.16 148.59 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "bd8d5e3c-f375-434c-a3aa-5bbcd6af7ba5")
-		(property "Reference" "Q7"
-			(at 257.81 140.462 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "DMP2200UDW"
-			(at 258.064 156.718 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
-			(at 264.16 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C2760654"
-			(at 264.16 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Diodes DMP2200UDW-13 dual P-channel, SOT-363. Same as Q5. FET1 (S1/G1/D1) source +3V3, gate CAN_WAKE_B, drain BUS_WAKE. FET2 unused: G2=S2=+3V3, D2 NC"
-			(at 264.16 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "DMP2200UDW"
-			(at 264.16 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C2760654"
-			(at 264.16 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" "https://jlcpcb.com/partdetail/C2760654"
-			(at 264.16 148.59 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bf57c56c-6f50-421f-93f3-d4390d2f9232")
-		)
-		(pin "2"
-			(uuid "cc727a0a-0dc9-45fa-b575-3f25f22f5ab3")
-		)
-		(pin "3"
-			(uuid "162bf20f-753e-422c-9830-51f6a4193641")
-		)
-		(pin "6"
-			(uuid "4b9d2e71-6a8c-4e3f-91d0-2f7b5c1a8e34")
-		)
-		(pin "5"
-			(uuid "1f8a6c2e-9d4b-43a0-b7e1-5c3f8a2d6e09")
-		)
-		(pin "4"
-			(uuid "7e4c1a90-2b3d-4f6e-9a1c-8d5e2f0b4a17")
-		)
-		(instances
-			(project "J1850_CAN_Bridge"
-				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/a9d62f18-7c33-4e80-b1d4-6f8e0c2a4b02"
-					(reference "Q7")
 					(unit 1)
 				)
 			)
@@ -15796,7 +16068,7 @@
 				)
 			)
 		)
-		(property "Description" "open-collector pull-up to 3.3V"
+		(property "Description" "Resistor"
 			(at 46.99 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -15964,7 +16236,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
 			(at 281.94 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -16007,123 +16279,6 @@
 			(project "J1850_CAN_Bridge"
 				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/a9d62f18-7c33-4e80-b1d4-6f8e0c2a4b02"
 					(reference "JP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "J2C:PESD2CAN")
-		(at 302.26 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c8c444fc-102c-4081-8e39-f498975b6734")
-		(property "Reference" "D7"
-			(at 297.18 69.85 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "PESD2CANFD60"
-			(at 297.18 81.28 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 302.26 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C46460371"
-			(at 302.26 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Nexperia PESD2CAN,215"
-			(at 302.26 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "PESD2CANFD60LT-QR"
-			(at 302.26 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C46460371"
-			(at 302.26 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" "https://jlcpcb.com/partdetail/C46460371"
-			(at 302.26 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "964a688a-322f-41bf-9662-7c58a17773db")
-		)
-		(pin "1"
-			(uuid "a5768a45-6a66-49b5-b783-d63efca57fba")
-		)
-		(pin "3"
-			(uuid "81ece23b-c46c-4ee0-8668-b8d8162df7bc")
-		)
-		(instances
-			(project "J1850_CAN_Bridge"
-				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/a9d62f18-7c33-4e80-b1d4-6f8e0c2a4b02"
-					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -16184,7 +16339,7 @@
 				)
 			)
 		)
-		(property "Description" "wake reference bottom"
+		(property "Description" "Resistor"
 			(at 59.69 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -16298,7 +16453,7 @@
 				)
 			)
 		)
-		(property "Description" "holds BUS_WAKE high about 10ms after a CAN wake pulse"
+		(property "Description" "Unpolarized capacitor"
 			(at 290.83 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -16566,7 +16721,7 @@
 				)
 			)
 		)
-		(property "Description" "C0G 50V - bus filter (as Rev C)"
+		(property "Description" "Unpolarized capacitor"
 			(at 139.7 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -16680,7 +16835,7 @@
 				)
 			)
 		)
-		(property "Description" "PNP turn-off: sets fall slew with C23 (10k was too slow)"
+		(property "Description" "Resistor"
 			(at 78.74 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -16817,129 +16972,6 @@
 		)
 	)
 	(symbol
-		(lib_id "J2C:TLV3691")
-		(at 115.57 157.48 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f8a2fcc1-c644-4675-b386-f8352cd90101")
-		(property "Reference" "U13"
-			(at 109.22 151.13 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "TLV3691"
-			(at 109.22 165.1 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-353_SC-70-5"
-			(at 115.57 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C180352"
-			(at 115.57 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "TI TLV3691IDCKR nanopower comparator, 75nA, push-pull, SC-70-5"
-			(at 115.57 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "TLV3691"
-			(at 115.57 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C180352"
-			(at 115.57 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "JLCPCB" "https://jlcpcb.com/partdetail/C180352"
-			(at 115.57 157.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c2501494-e4d2-4234-a7a6-55582db14170")
-		)
-		(pin "3"
-			(uuid "001b55fb-70cb-4fcd-bf9a-f696e97aabe6")
-		)
-		(pin "4"
-			(uuid "d6a002ea-80bd-4a07-8834-39193abf8c1c")
-		)
-		(pin "5"
-			(uuid "8d87c9be-3972-4454-b153-c1789e9ec3e3")
-		)
-		(pin "2"
-			(uuid "635ed1a0-3a43-4ebb-9b3e-75f8f3caf9ac")
-		)
-		(instances
-			(project "J1850_CAN_Bridge"
-				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/a9d62f18-7c33-4e80-b1d4-6f8e0c2a4b02"
-					(reference "U13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 250.19 50.8 0)
 		(unit 1)
@@ -17018,7 +17050,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 127 170.18 0)
+		(at 132.08 166.37 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -17028,7 +17060,7 @@
 		(dnp no)
 		(uuid "fd0b0508-c0e4-450c-a657-3aecdf611ab0")
 		(property "Reference" "#PWR023"
-			(at 127 170.18 0)
+			(at 132.08 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17039,7 +17071,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 127 173.99 0)
+			(at 132.08 170.18 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -17049,7 +17081,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 127 170.18 0)
+			(at 132.08 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17060,7 +17092,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 127 170.18 0)
+			(at 132.08 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17071,7 +17103,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 127 170.18 0)
+			(at 132.08 166.37 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17135,7 +17167,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C67470"
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lm393.pdf"
 			(at 38.1 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -17146,7 +17178,7 @@
 				)
 			)
 		)
-		(property "Description" "LM393DR dual comparator (half 2 unused, tied off)"
+		(property "Description" "Low-Power, Low-Offset Voltage, Dual Comparators, DIP-8/SOIC-8/TO-99-8"
 			(at 38.1 95.25 0)
 			(hide yes)
 			(show_name no)
