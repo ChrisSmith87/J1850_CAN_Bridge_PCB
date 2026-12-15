@@ -50,3 +50,29 @@
 
 (rule "JLCPCB max mechanical drill"
   (constraint hole_size (max 6.3mm)))
+
+# CANH/CANL are kept as automotive names (not CAN_P/CAN_N), so KiCad's
+# interactive differential-pair router will not pair them. Traces are still
+# routed as a 0.2 mm / 0.25 mm gap pair; this rule keeps their lengths equal.
+(rule "CANH CANL matched length"
+  (constraint skew (max 0.5mm))
+  (condition "A.NetClass == 'CAN'"))
+
+# USB_DP/USB_DN: USB 2.0 90 Ω on 2-layer 1.6 mm FR4, 1 oz, with the GND pour.
+# Edge-coupled microstrip 90 Ω on this stackup needs ~1.1 mm traces. These
+# rules use 0.25 mm width / 0.15 mm gap as a coplanar pair (GND pour at the
+# USB netclass 0.15 mm clearance). Names are USB_DP/USB_DN, not USB_D_P /
+# USB_D_N, so the interactive differential-pair router will not pair them;
+# route two USB-class tracks and keep the 0.15 mm gap. Fanout to the 0.45 mm
+# Micro-B pads may neck down to the 0.2 mm board minimum.
+(rule "USB_DP USB_DN matched length"
+  (constraint skew (max 0.5mm))
+  (condition "A.NetClass == 'USB'"))
+
+(rule "USB 90 ohm track width"
+  (constraint track_width (min 0.2mm) (opt 0.25mm))
+  (condition "A.NetClass == 'USB' && A.Type == 'Track'"))
+
+(rule "USB 90 ohm pair gap"
+  (constraint clearance (min 0.15mm) (opt 0.15mm))
+  (condition "A.NetClass == 'USB' && B.NetClass == 'USB' && A.Type == 'Track' && B.Type == 'Track'"))

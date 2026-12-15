@@ -110,7 +110,7 @@
 		)
 		(uuid "c06e2e4f-0975-4c12-9d44-9160dff214ca")
 	)
-	(text "8. USB-C: CH340C (3.3V) = ESP32 programming/serial with esptool auto-reset (Q3/Q4). USB 5V -> F1 -> D13 -> VBAT runs the logic on the bench; J1850 needs the 12V input."
+	(text "8. USB Micro-B: CH340C (3.3V) = ESP32 programming/serial with esptool auto-reset (Q3/Q4). USB 5V -> F1 -> D13 -> VBAT runs the logic on the bench; J1850 needs the 12V input."
 		(exclude_from_sim no)
 		(at 12.7 179.73 0)
 		(effects
