@@ -7,7 +7,7 @@
 	(title_block
 		(title "J1850 VPW to CAN Bridge")
 		(date "2026-12-11")
-		(rev "C")
+		(rev "A")
 		(comment 1 "ESP32 + STM32G031K8 (J1850 VPW) + TCAN334G")
 	)
 	(lib_symbols)

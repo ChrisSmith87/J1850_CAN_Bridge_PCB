@@ -14251,7 +14251,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "100R"
 			(at 41.91 87.376 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14272,7 +14272,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C25804"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C22775"
 			(at 41.91 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -14294,7 +14294,7 @@
 				)
 			)
 		)
-		(property "MPN" "10k"
+		(property "MPN" "100R"
 			(at 41.91 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -14305,7 +14305,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C22775"
 			(at 41.91 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -14316,7 +14316,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25804"
+		(property "JLCPCB" "https://jlcpcb.com/partdetail/C22775"
 			(at 41.91 85.09 0)
 			(hide yes)
 			(show_name no)
