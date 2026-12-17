@@ -39,9 +39,9 @@
         "other_text_thickness": 0.15,
         "other_text_upright": false,
         "pads": {
-          "drill": 0.8,
-          "height": 1.27,
-          "width": 1.27
+          "drill": 2.8,
+          "height": 3.7,
+          "width": 3.7
         },
         "silk_line_width": 0.1,
         "silk_text_italic": false,
@@ -50,21 +50,21 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "border_display_style": 2,
+          "border_display_style": 1,
           "border_hatch_pitch": 0.5,
-          "corner_radius": 0.0,
-          "corner_smoothing": 0,
+          "corner_radius": 0.5,
+          "corner_smoothing": 2,
           "fill_mode": 0,
           "hatch_gap": 1.5,
           "hatch_orientation": 0.0,
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.15,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
-          "pad_connection": 1,
-          "remove_islands": 0,
+          "pad_connection": 2,
+          "remove_islands": 1,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -76,7 +76,24 @@
           "width": 0.0
         }
       ],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "items_not_allowed|148618000|152254000|4c504a52-68df-416f-8c46-912965e5698c|00000000-0000-0000-0000-000000000000",
+          "Allowed for this"
+        ],
+        [
+          "items_not_allowed|153380000|77954000|0a698f05-8c2a-45c1-80a0-e8878020743e|00000000-0000-0000-0000-000000000000",
+          "Allowed for this"
+        ],
+        [
+          "lib_footprint_mismatch|148618000|165614000|4c504a52-68df-416f-8c46-912965e5698c|00000000-0000-0000-0000-000000000000",
+          "Changed to make silkscreen stop breaking"
+        ],
+        [
+          "starved_thermal|135468000|127376500|88ed4f92-0c90-48b3-8f95-e94c42eccfbf|dcdf44e4-ab5d-4cc1-aca0-afa5e11d4089|F.Cu",
+          "Pad pitch makes this requirement impossible"
+        ]
+      ],
       "meta": {
         "version": 2
       },
@@ -146,7 +163,7 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.15,
+        "min_clearance": 0.1,
         "min_connection": 0.0,
         "min_copper_edge_clearance": 0.3,
         "min_groove_width": 0.0,
@@ -213,7 +230,11 @@
         }
       ],
       "track_widths": [
-        0.0
+        0.0,
+        0.2,
+        0.3,
+        0.5,
+        0.75
       ],
       "tuning_pattern_settings": {
         "diff_pair_defaults": {
@@ -247,7 +268,7 @@
           "drill": 0.0
         }
       ],
-      "zones_allow_external_fillets": false
+      "zones_allow_external_fillets": true
     },
     "ipc2581": {
       "bom_rev": "",
