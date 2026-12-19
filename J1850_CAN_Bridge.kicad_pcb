@@ -15119,7 +15119,7 @@
 				)
 			)
 		)
-		(property "Value" "SMBJ24A"
+		(property "Value" "SMBJ24CA"
 			(at 0 3.1 90)
 			(layer "F.Fab")
 			(uuid "8f3015f9-6acd-4de0-92d3-c7a1c2e85514")
@@ -15156,7 +15156,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMBJ24A"
+		(property "MPN" "SMBJ24CA"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15182,7 +15182,7 @@
 				)
 			)
 		)
-		(property "mouser" "SMBJ24A-E"
+		(property "mouser" "SMBJ24CA-E3/5B"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15195,7 +15195,7 @@
 				)
 			)
 		)
-		(property "digikey" "SMBJ24A"
+		(property "digikey" "SMBJ24CA"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")

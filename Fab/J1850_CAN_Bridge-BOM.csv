@@ -10,7 +10,7 @@
 "C24","1","100pF","Capacitor_SMD:C_0603_1608Metric","https://jlcpcb.com/partdetail/C14858","100pF","Unpolarized capacitor","C14858","CL10C101JB8NNNC","GRM1885C1H101JA01D"
 "C28","1","4.7uF","Capacitor_SMD:C_0603_1608Metric","https://jlcpcb.com/partdetail/C19666","4.7uF","Unpolarized capacitor","C19666","CL10A475KO8NNNC","CL10A475KO8NNNC"
 "D1,D3","2","SS26","Diode_SMD:D_SMA","https://jlcpcb.com/partdetail/C727056","SS26","Schottky diode","C727056","SS26","SS26"
-"D2","1","SMBJ24A","Diode_SMD:D_SMB","https://jlcpcb.com/partdetail/C5353267","SMBJ24A","Bidirectional transient-voltage-suppression diode","C5353267","SMBJ24A-E","SMBJ24A"
+"D2","1","SMBJ24CA","Diode_SMD:D_SMB","https://jlcpcb.com/partdetail/C5353267","SMBJ24CA","Bidirectional transient-voltage-suppression diode","C5353267","SMBJ24CA-E3/5B","SMBJ24CA"
 "D4","1","Green","LED_SMD:LED_0603_1608Metric","https://jlcpcb.com/partdetail/C2909774","GREEN PWR","Light emitting diode","C2909774","SML-D12P8WT86C","LTST-C190GKT"
 "D5","1","Yellow","LED_SMD:LED_0603_1608Metric","https://jlcpcb.com/partdetail/C125095","YELLOW J1850","Light emitting diode","C125095","LTST-C190KSKT","LTST-C190KSKT"
 "D6","1","Blue","LED_SMD:LED_0603_1608Metric","https://jlcpcb.com/partdetail/C965807","BLUE CAN","Light emitting diode","C965807","LTST-C190TBKT","LTST-C193TBKT-5A"

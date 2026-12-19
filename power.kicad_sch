@@ -10432,7 +10432,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "SMBJ24A"
+		(property "Value" "SMBJ24CA"
 			(at 43.18 32.258 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10476,7 +10476,7 @@
 				)
 			)
 		)
-		(property "MPN" "SMBJ24A"
+		(property "MPN" "SMBJ24CA"
 			(at 40.64 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -10498,7 +10498,7 @@
 				)
 			)
 		)
-		(property "mouser" "SMBJ24A-E"
+		(property "mouser" "SMBJ24CA-E3/5B"
 			(at 40.64 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -10509,7 +10509,7 @@
 				)
 			)
 		)
-		(property "digikey" "SMBJ24A"
+		(property "digikey" "SMBJ24CA"
 			(at 40.64 31.75 0)
 			(hide yes)
 			(show_name no)
