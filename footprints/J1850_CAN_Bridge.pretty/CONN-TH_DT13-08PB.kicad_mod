@@ -541,6 +541,29 @@
 		(remove_unused_layers no)
 		(uuid "28911afc-2dc9-40e5-b4d0-92f5c1977758")
 	)
+	(fp_poly
+		(pts
+			(xy -33.03 -18.22)
+			(xy -33.03 18.23)
+			(xy -18.3 18.23)
+			(xy -18.3 27.56)
+			(xy -10.79 27.56)
+			(xy -10.79 17.66)
+			(xy 6.21 17.66)
+			(xy 6.21 -17.65)
+			(xy -10.79 -17.65)
+			(xy -10.79 -27.56)
+			(xy -18.3 -27.56)
+			(xy -18.3 -18.22)
+		)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill yes)
+		(layer "Eco1.User")
+		(uuid "b7e4c1a0-3d8f-4a2e-9c11-6f0d8a5b2e90")
+	)
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/libraries/J1850_CAN_Bridge.3dshapes/CONN-TH_DT13-08PB.wrl"
 		(offset
@@ -550,7 +573,7 @@
 			(xyz 1 1 1)
 		)
 		(rotate
-			(xyz 0 0 90)
+			(xyz 0 0 0)
 		)
 	)
 )

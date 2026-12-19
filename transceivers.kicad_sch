@@ -1379,6 +1379,257 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "J1850_CAN_Bridge:BCP53"
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "Q"
+				(at 5.08 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "BCP53"
+				(at 5.08 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-223"
+				(at 5.08 -1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+						(italic yes)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "http://www.onsemi.com/pub_link/Collateral/BCP53T1-D.PDF"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "1A Ic, 80V Vce, PNP Medium Power Transistor, SOT-223"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "PNP Transistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?223*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BCP53_0_1"
+				(polyline
+					(pts
+						(xy -2.54 0) (xy 0.635 0)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 1.905) (xy 0.635 -1.905)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 0.635) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0.635 -0.635) (xy 2.54 -2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 1.27 0)
+					(radius 2.8194)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.286 -1.778) (xy 1.778 -2.286) (xy 1.27 -1.27) (xy 2.286 -1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 5.08 2.54) (xy 2.54 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "BCP53_1_1"
+				(pin input line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 5.08 270)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 2.54 -5.08 90)
+					(length 2.54)
+					(name "E"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 5.08 270)
+					(length 2.54)
+					(name "C"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "J1850_CAN_Bridge:DMP2200UDW-13"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -6362,435 +6613,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Jumper:SolderJumper_2_Open"
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom no)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "JP"
-				(at 0 2.032 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "SolderJumper_2_Open"
-				(at 0 -2.54 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 -7.62 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Solder Jumper, 2-pole, open"
-				(at 0 -5.08 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "solder jumper SPST"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SolderJumper*Open*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "SolderJumper_2_Open_0_1"
-				(polyline
-					(pts
-						(xy -0.254 1.016) (xy -0.254 -1.016)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.254 -1.016)
-					(mid -1.2656 0)
-					(end -0.254 1.016)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(arc
-					(start 0.254 1.016)
-					(mid 1.2656 0)
-					(end 0.254 -1.016)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.254 1.016) (xy 0.254 -1.016)
-					)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "SolderJumper_2_Open_1_1"
-				(pin passive line
-					(at -5.08 0 0)
-					(length 3.81)
-					(name "A"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 0 180)
-					(length 3.81)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "Transistor_BJT:BCP53"
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "Q"
-				(at 5.08 1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Value" "BCP53"
-				(at 5.08 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
-				(at 5.08 -1.905 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-						(italic yes)
-					)
-					(justify left)
-				)
-			)
-			(property "Datasheet" "http://www.onsemi.com/pub_link/Collateral/BCP53T1-D.PDF"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-					(justify left)
-				)
-			)
-			(property "Description" "1A Ic, 80V Vce, PNP Medium Power Transistor, SOT-223"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "PNP Transistor"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_fp_filters" "SOT?223*"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "BCP53_0_1"
-				(polyline
-					(pts
-						(xy -2.54 0) (xy 0.635 0)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 1.905) (xy 0.635 -1.905)
-					)
-					(stroke
-						(width 0.508)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 0.635) (xy 2.54 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0.635 -0.635) (xy 2.54 -2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(circle
-					(center 1.27 0)
-					(radius 2.8194)
-					(stroke
-						(width 0.254)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 2.286 -1.778) (xy 1.778 -2.286) (xy 1.27 -1.27) (xy 2.286 -1.778)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
-				(polyline
-					(pts
-						(xy 5.08 2.54) (xy 2.54 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "BCP53_1_1"
-				(pin input line
-					(at -5.08 0 0)
-					(length 2.54)
-					(name "B"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 5.08 270)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "2"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 2.54 -5.08 90)
-					(length 2.54)
-					(name "E"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "3"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-				(pin passive line
-					(at 5.08 5.08 270)
-					(length 2.54)
-					(name "C"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "4"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "Transistor_BJT:MMBT3904"
 			(pin_names
 				(offset 0)
@@ -7589,12 +7411,6 @@
 		(uuid "04d63231-166e-4cb3-86fb-cd441b5b5bd0")
 	)
 	(junction
-		(at 280.67 60.96)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "06da8b10-1b54-4c5f-981c-d19836974b1c")
-	)
-	(junction
 		(at 149.86 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7631,6 +7447,12 @@
 		(uuid "11056a16-df69-4b95-b216-59450f7d822f")
 	)
 	(junction
+		(at 285.75 60.96)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1391a7c3-0959-4119-808c-edfd5bbbfcd5")
+	)
+	(junction
 		(at 63.5 77.47)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7661,16 +7483,16 @@
 		(uuid "38498e18-12ff-40aa-9015-8800756f8c68")
 	)
 	(junction
-		(at 101.6 58.42)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "3f061015-760c-410b-9870-df568c5adc70")
-	)
-	(junction
 		(at 275.59 162.56)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "48e323e8-8981-4f9c-8598-1f7ad036fc79")
+	)
+	(junction
+		(at 100.33 58.42)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "51ed2eef-e7b0-4e70-9758-654cbb7eab37")
 	)
 	(junction
 		(at 260.35 41.91)
@@ -7701,12 +7523,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6d1b8f3e-4a72-4c5d-9e0a-3b7c2f5d8e16")
-	)
-	(junction
-		(at 285.75 66.04)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "6d80f342-64a1-4ef6-9462-0906172df794")
 	)
 	(junction
 		(at 149.86 77.47)
@@ -7769,12 +7585,6 @@
 		(uuid "cb70bc85-fcc7-44da-a21f-fe96ab10114a")
 	)
 	(junction
-		(at 101.6 49.53)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "d29deb27-f809-4391-acc5-235fcfad4e26")
-	)
-	(junction
 		(at 132.08 156.21)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -7797,6 +7607,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "eeec6ad1-02a0-4ef2-9ea7-150d86305142")
+	)
+	(junction
+		(at 280.67 66.04)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f2f9b0f0-559e-47a2-8f21-9f0cc106fe4d")
 	)
 	(junction
 		(at 27.94 102.87)
@@ -7823,6 +7639,10 @@
 	(no_connect
 		(at 256.54 151.13)
 		(uuid "d4e8a2b1-6c3f-4a79-90e5-2b1c7d4f8a06")
+	)
+	(no_connect
+		(at 101.6 49.53)
+		(uuid "fd317bfb-cce5-4c86-a198-83deb2850a64")
 	)
 	(wire
 		(pts
@@ -7853,16 +7673,6 @@
 			(type default)
 		)
 		(uuid "05606024-3483-4a82-a7d3-3b4ef40d49ef")
-	)
-	(wire
-		(pts
-			(xy 99.06 49.53) (xy 101.6 49.53)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "05818286-9565-486a-bd9d-ec2131852a3e")
 	)
 	(wire
 		(pts
@@ -7986,16 +7796,6 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 58.42) (xy 101.6 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1f104f00-18a8-4a49-a117-dc9e4980ac95")
-	)
-	(wire
-		(pts
 			(xy 158.75 58.42) (xy 171.45 58.42)
 		)
 		(stroke
@@ -8086,6 +7886,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 55.88) (xy 100.33 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "308e5afb-802a-4eb1-b5c8-69e4d1574778")
+	)
+	(wire
+		(pts
 			(xy 275.59 163.83) (xy 275.59 162.56)
 		)
 		(stroke
@@ -8166,7 +7976,7 @@
 	)
 	(wire
 		(pts
-			(xy 285.75 66.04) (xy 288.29 66.04)
+			(xy 273.05 66.04) (xy 280.67 66.04)
 		)
 		(stroke
 			(width 0)
@@ -8306,6 +8116,26 @@
 	)
 	(wire
 		(pts
+			(xy 280.67 66.04) (xy 288.29 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51808ec7-46af-4df3-9597-fb16ff7a81cc")
+	)
+	(wire
+		(pts
+			(xy 100.33 58.42) (xy 111.76 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51954514-b148-4cff-bf26-adf48cd95543")
+	)
+	(wire
+		(pts
 			(xy 83.82 85.09) (xy 83.82 77.47)
 		)
 		(stroke
@@ -8333,16 +8163,6 @@
 			(type default)
 		)
 		(uuid "55ee66ff-7700-8811-c922-001122334455")
-	)
-	(wire
-		(pts
-			(xy 285.75 66.04) (xy 285.75 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "57ab13ec-f939-4943-bce1-d09f6c4376e5")
 	)
 	(wire
 		(pts
@@ -8586,6 +8406,16 @@
 	)
 	(wire
 		(pts
+			(xy 99.06 49.53) (xy 99.06 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e0a384c-8800-42a5-a5ea-b393dacd31cb")
+	)
+	(wire
+		(pts
 			(xy 27.94 86.36) (xy 27.94 87.63)
 		)
 		(stroke
@@ -8626,13 +8456,13 @@
 	)
 	(wire
 		(pts
-			(xy 280.67 60.96) (xy 280.67 68.58)
+			(xy 285.75 60.96) (xy 295.91 60.96)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "8708564f-ec7f-4ec3-95f0-7225ddf18c6c")
+		(uuid "85105dc8-3242-450b-bb7e-bd8f4dcb0b86")
 	)
 	(wire
 		(pts
@@ -8716,7 +8546,7 @@
 	)
 	(wire
 		(pts
-			(xy 275.59 45.72) (xy 276.86 45.72)
+			(xy 275.59 45.72) (xy 288.29 45.72)
 		)
 		(stroke
 			(width 0)
@@ -8763,6 +8593,16 @@
 			(type default)
 		)
 		(uuid "9e853513-64c1-49c0-a74e-5bd97f8afcb7")
+	)
+	(wire
+		(pts
+			(xy 285.75 60.96) (xy 285.75 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9fa4e914-d0d0-4dc1-9c01-ba53c852b5b2")
 	)
 	(wire
 		(pts
@@ -8826,16 +8666,6 @@
 	)
 	(wire
 		(pts
-			(xy 275.59 60.96) (xy 280.67 60.96)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a5eaf774-6f66-4f1e-b8b2-318b3e983fb4")
-	)
-	(wire
-		(pts
 			(xy 139.7 59.69) (xy 139.7 58.42)
 		)
 		(stroke
@@ -8843,16 +8673,6 @@
 			(type default)
 		)
 		(uuid "a9428b00-5eef-4411-a666-569ce01dfff8")
-	)
-	(wire
-		(pts
-			(xy 273.05 66.04) (xy 285.75 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9ce306e-fdda-4089-8e73-38debf17c5bb")
 	)
 	(wire
 		(pts
@@ -8946,7 +8766,7 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 58.42) (xy 111.76 58.42)
+			(xy 99.06 58.42) (xy 100.33 58.42)
 		)
 		(stroke
 			(width 0)
@@ -8956,7 +8776,7 @@
 	)
 	(wire
 		(pts
-			(xy 280.67 60.96) (xy 295.91 60.96)
+			(xy 275.59 60.96) (xy 285.75 60.96)
 		)
 		(stroke
 			(width 0)
@@ -9026,16 +8846,6 @@
 	)
 	(wire
 		(pts
-			(xy 288.29 45.72) (xy 287.02 45.72)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d26781dc-6cbb-4740-90db-4d61c5339d93")
-	)
-	(wire
-		(pts
 			(xy 246.38 146.05) (xy 256.54 146.05)
 		)
 		(stroke
@@ -9043,6 +8853,16 @@
 			(type default)
 		)
 		(uuid "d2925126-ac45-4804-b3d6-d4f2a724cff8")
+	)
+	(wire
+		(pts
+			(xy 100.33 55.88) (xy 100.33 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3715ab5-4675-42d8-9579-16ab827b29ea")
 	)
 	(wire
 		(pts
@@ -9106,16 +8926,6 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 49.53) (xy 101.6 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "de21d9c0-2899-490a-a9c6-22bc60405d3a")
-	)
-	(wire
-		(pts
 			(xy 74.93 154.94) (xy 67.31 154.94)
 		)
 		(stroke
@@ -9123,6 +8933,16 @@
 			(type default)
 		)
 		(uuid "e07f0897-1737-4b9d-9b6d-03f48cc6a672")
+	)
+	(wire
+		(pts
+			(xy 280.67 66.04) (xy 280.67 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4b0459f-7b97-469b-aa82-d5595b604880")
 	)
 	(wire
 		(pts
@@ -9609,6 +9429,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-074K7L"
+			(at 46.99 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RC0603FR-074K7L"
+			(at 46.99 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C23162"
 			(at 46.99 50.8 0)
 			(hide yes)
@@ -9790,6 +9632,28 @@
 			)
 		)
 		(property "LCSC" "C25804"
+			(at 102.87 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "RC0603FR-0710KL"
+			(at 102.87 86.36 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1002F"
 			(at 102.87 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -9989,6 +9853,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC1206FR-07120RL"
+			(at 275.59 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RMCF1206FT120R"
+			(at 275.59 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C17909"
 			(at 275.59 52.07 0)
 			(hide yes)
@@ -10103,6 +9989,28 @@
 				)
 			)
 		)
+		(property "mouser" "CC0603KRX7R9BB104"
+			(at 27.94 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "GCM188R71H104KA57J"
+			(at 27.94 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C14663"
 			(at 27.94 95.25 0)
 			(hide yes)
@@ -10207,6 +10115,28 @@
 			)
 		)
 		(property "LCSC" "C23189"
+			(at 102.87 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "RC0603FR-075K6L"
+			(at 102.87 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD5601F"
 			(at 102.87 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -10562,6 +10492,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-0710KL"
+			(at 231.14 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1002F"
+			(at 231.14 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25804"
 			(at 231.14 59.69 0)
 			(hide yes)
@@ -10666,6 +10618,28 @@
 			)
 		)
 		(property "LCSC" "C14663"
+			(at 255.27 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "CC0603KRX7R9BB104"
+			(at 255.27 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "GCM188R71H104KA57J"
 			(at 255.27 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -10788,6 +10762,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-07470KL"
+			(at 78.74 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "ERJ-3EKF4703V"
+			(at 78.74 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C23178"
 			(at 78.74 154.94 0)
 			(hide yes)
@@ -10892,6 +10888,28 @@
 			)
 		)
 		(property "LCSC" "C25803"
+			(at 54.61 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "RC0603FR-07100KL"
+			(at 54.61 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1003F"
 			(at 54.61 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -11093,6 +11111,28 @@
 				)
 			)
 		)
+		(property "mouser" "CL10C101JB8NNNC"
+			(at 137.16 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "GRM1885C1H101JA01D"
+			(at 137.16 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C14858"
 			(at 137.16 90.17 0)
 			(hide yes)
@@ -11197,7 +11237,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Transistor_BJT:BCP53")
+		(lib_id "J1850_CAN_Bridge:BCP53")
 		(at 96.52 44.45 0)
 		(mirror x)
 		(unit 1)
@@ -11229,7 +11269,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-223-3_TabPin2"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-223"
 			(at 96.52 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -11274,6 +11314,28 @@
 			)
 		)
 		(property "LCSC" "C85085"
+			(at 96.52 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "BCP53-16T1G"
+			(at 96.52 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "BCP53-16"
 			(at 96.52 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -11558,6 +11620,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-0710KL"
+			(at 149.86 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1002F"
+			(at 149.86 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25804"
 			(at 149.86 63.5 0)
 			(hide yes)
@@ -11747,6 +11831,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-0710KL"
+			(at 226.06 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1002F"
+			(at 226.06 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25804"
 			(at 226.06 157.48 0)
 			(hide yes)
@@ -11861,6 +11967,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-07100KL"
+			(at 96.52 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1003F"
+			(at 96.52 161.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25803"
 			(at 96.52 161.29 0)
 			(hide yes)
@@ -11965,6 +12093,28 @@
 			)
 		)
 		(property "LCSC" "C25803"
+			(at 246.38 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "RC0603FR-07100KL"
+			(at 246.38 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1003F"
 			(at 246.38 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -12164,6 +12314,28 @@
 				)
 			)
 		)
+		(property "mouser" "DMP2200UDW-13"
+			(at 264.16 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "DMP2200UDW-7"
+			(at 264.16 148.59 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C2760654"
 			(at 264.16 148.59 0)
 			(hide yes)
@@ -12278,6 +12450,28 @@
 			)
 		)
 		(property "LCSC" "C25803"
+			(at 90.17 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "RC0603FR-07100KL"
+			(at 90.17 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1003F"
 			(at 90.17 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -12435,7 +12629,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C14663"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C15849"
 			(at 245.11 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -12457,7 +12651,7 @@
 				)
 			)
 		)
-		(property "MPN" "100nF"
+		(property "MPN" "1uF"
 			(at 245.11 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -12468,7 +12662,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "LCSC" "C15849"
 			(at 245.11 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -12479,7 +12673,29 @@
 				)
 			)
 		)
-		(property "JLCPCB" "https://jlcpcb.com/partdetail/C14663"
+		(property "mouser" "CC0603KPX5R9BB105"
+			(at 245.11 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "CL10A105KB8NNNC"
+			(at 245.11 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "https://jlcpcb.com/partdetail/C15849"
 			(at 245.11 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -12592,6 +12808,28 @@
 				)
 			)
 		)
+		(property "mouser" "LM393DR"
+			(at 72.39 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "LM393DR"
+			(at 72.39 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C67470"
 			(at 72.39 87.63 0)
 			(hide yes)
@@ -12658,7 +12896,7 @@
 				)
 			)
 		)
-		(property "Value" "+3V3"
+		(property "Value" "3V3_SW"
 			(at 46.99 63.75 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12791,6 +13029,28 @@
 			)
 		)
 		(property "LCSC" "C14663"
+			(at 132.08 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "CC0603KRX7R9BB104"
+			(at 132.08 160.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "GCM188R71H104KA57J"
 			(at 132.08 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -13069,6 +13329,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-0715KL"
+			(at 149.86 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1502F"
+			(at 149.86 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C22809"
 			(at 149.86 90.17 0)
 			(hide yes)
@@ -13171,6 +13453,28 @@
 			)
 		)
 		(property "LCSC" "C81598"
+			(at 124.46 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "1N4148W-TP"
+			(at 124.46 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "1N4148W"
 			(at 124.46 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -13307,6 +13611,28 @@
 			)
 		)
 		(property "LCSC" "C10769"
+			(at 158.75 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "SMAJ24A"
+			(at 158.75 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "SMAJ24A"
 			(at 158.75 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -13506,6 +13832,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-07470KL"
+			(at 74.93 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "ERJ-3EKF4703V"
+			(at 74.93 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C23178"
 			(at 74.93 77.47 0)
 			(hide yes)
@@ -13608,6 +13956,28 @@
 			)
 		)
 		(property "LCSC" "C67470"
+			(at 72.39 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "LM393DR"
+			(at 72.39 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "LM393DR"
 			(at 72.39 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -13738,6 +14108,28 @@
 			)
 		)
 		(property "LCSC" "C17958"
+			(at 115.57 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "RC1206FR-0722RL"
+			(at 115.57 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RMCF1206FT22R0"
 			(at 115.57 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -14093,6 +14485,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-072K7L"
+			(at 73.66 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RC0603FR-072K7L"
+			(at 73.66 44.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C13167"
 			(at 73.66 44.45 0)
 			(hide yes)
@@ -14195,6 +14609,28 @@
 			)
 		)
 		(property "LCSC" "C189939"
+			(at 260.35 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "TCAN334GDR"
+			(at 260.35 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "TCAN334GDR"
 			(at 260.35 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -14337,6 +14773,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-07470KL"
+			(at 59.69 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "ERJ-3EKF4703V"
+			(at 59.69 168.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C23178"
 			(at 59.69 168.91 0)
 			(hide yes)
@@ -14439,6 +14897,28 @@
 			)
 		)
 		(property "LCSC" "C106246"
+			(at 95.25 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "CC0603JRNPO9BN102"
+			(at 95.25 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "CC0603JRNPO9BN102"
 			(at 95.25 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -14553,6 +15033,28 @@
 			)
 		)
 		(property "LCSC" "C25803"
+			(at 275.59 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "RC0603FR-07100KL"
+			(at 275.59 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1003F"
 			(at 275.59 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -14752,6 +15254,28 @@
 				)
 			)
 		)
+		(property "mouser" "KLZ2012MHR470WTD25"
+			(at 133.35 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "LBR2012T470K"
+			(at 133.35 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C383408"
 			(at 133.35 58.42 0)
 			(hide yes)
@@ -14854,6 +15378,28 @@
 			)
 		)
 		(property "LCSC" "C46460371"
+			(at 283.21 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "PESD2CANFD60LT-QR"
+			(at 283.21 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "PESD2CANFD60LT-QR"
 			(at 283.21 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -14970,6 +15516,28 @@
 			)
 		)
 		(property "LCSC" "C426835"
+			(at 66.04 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "MMBT3904LT1G"
+			(at 66.04 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "MMBT3904"
 			(at 66.04 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -15196,6 +15764,28 @@
 				)
 			)
 		)
+		(property "mouser" "CC0603KRX7R9BB104"
+			(at 69.85 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "GCM188R71H104KA57J"
+			(at 69.85 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C14663"
 			(at 69.85 182.88 0)
 			(hide yes)
@@ -15298,6 +15888,28 @@
 			)
 		)
 		(property "LCSC" "C81598"
+			(at 240.03 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "1N4148W-TP"
+			(at 240.03 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "1N4148W"
 			(at 240.03 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -15519,6 +16131,28 @@
 				)
 			)
 		)
+		(property "mouser" "TLV3691IDCKR"
+			(at 115.57 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "TLV3691IDCKR"
+			(at 115.57 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C180352"
 			(at 115.57 157.48 0)
 			(hide yes)
@@ -15632,6 +16266,28 @@
 			)
 		)
 		(property "LCSC" "C14663"
+			(at 96.52 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "CC0603KRX7R9BB104"
+			(at 96.52 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "GCM188R71H104KA57J"
 			(at 96.52 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -15823,6 +16479,28 @@
 			)
 		)
 		(property "LCSC" "C4216"
+			(at 171.45 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "RC0603FR-0733KL"
+			(at 171.45 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RC0603FR-0733KL"
 			(at 171.45 63.5 0)
 			(hide yes)
 			(show_name no)
@@ -16101,6 +16779,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-074K7L"
+			(at 46.99 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RC0603FR-074K7L"
+			(at 46.99 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C23162"
 			(at 46.99 71.12 0)
 			(hide yes)
@@ -16205,86 +16905,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 281.94 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom no)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bec6ca51-7d28-46ed-b95d-cf767caf8141")
-		(property "Reference" "JP2"
-			(at 281.94 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "SolderJumper_2_Open"
-			(at 281.94 41.91 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 281.94 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 281.94 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 281.94 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f6e31db8-a2cd-4cd6-bab8-f1edd2585d85")
-		)
-		(pin "2"
-			(uuid "af10fd13-928a-4d4b-ba45-a6741d9bd6f3")
-		)
-		(instances
-			(project "J1850_CAN_Bridge"
-				(path "/247319be-ab7d-4529-aa4c-85e193b985ff/a9d62f18-7c33-4e80-b1d4-6f8e0c2a4b02"
-					(reference "JP2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 59.69 182.88 0)
 		(unit 1)
@@ -16362,6 +16982,28 @@
 			)
 		)
 		(property "LCSC" "C25803"
+			(at 59.69 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "RC0603FR-07100KL"
+			(at 59.69 182.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1003F"
 			(at 59.69 182.88 0)
 			(hide yes)
 			(show_name no)
@@ -16476,6 +17118,28 @@
 			)
 		)
 		(property "LCSC" "C14663"
+			(at 290.83 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "CC0603KRX7R9BB104"
+			(at 290.83 167.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "GCM188R71H104KA57J"
 			(at 290.83 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -16754,6 +17418,28 @@
 				)
 			)
 		)
+		(property "mouser" "CL10C331JB8NNNC"
+			(at 139.7 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "CL10C331JB8NNNC"
+			(at 139.7 63.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C1664"
 			(at 139.7 63.5 0)
 			(hide yes)
@@ -16858,6 +17544,28 @@
 			)
 		)
 		(property "LCSC" "C23193"
+			(at 78.74 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "RC0603FR-07510RL"
+			(at 78.74 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RC0603FR-07510RL"
 			(at 78.74 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -17201,6 +17909,28 @@
 			)
 		)
 		(property "LCSC" "C67470"
+			(at 38.1 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "LM393DR"
+			(at 38.1 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "LM393DR"
 			(at 38.1 95.25 0)
 			(hide yes)
 			(show_name no)

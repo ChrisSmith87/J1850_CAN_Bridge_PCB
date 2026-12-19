@@ -7,7 +7,7 @@
 	(title_block
 		(title "J1850 VPW to CAN Bridge")
 		(date "2026-12-11")
-		(rev "C")
+		(rev "A")
 		(comment 1 "ESP32 + STM32G031K8 (J1850 VPW) + TCAN334G")
 	)
 	(lib_symbols)
@@ -88,7 +88,7 @@
 		)
 		(uuid "5fd87af2-a69f-4253-bc4d-24a13e4865d6")
 	)
-	(text "12. Vehicle harness is J1 TE DT13-08PB (key B, mates DT06-08SB): 1 VBAT, 2 GND, 3 J1850, 4 GND, 5 CANH, 6 CANL, 7 GND, 8 NC. J7 is the only other off-board connector (ST-LINK)."
+	(text "12. Vehicle harness is J1 TE DT13-08PB (key B, mates DT06-08SB): 1 VBAT, 2 J1850, 3 NC, 4 NC, 5 NC, 6 CANH, 7 CANL, 8 GND. J7 is the only other off-board connector (ST-LINK)."
 		(exclude_from_sim no)
 		(at 12.7 200.05 0)
 		(effects
@@ -110,7 +110,7 @@
 		)
 		(uuid "c06e2e4f-0975-4c12-9d44-9160dff214ca")
 	)
-	(text "8. USB-C: CH340C (3.3V) = ESP32 programming/serial with esptool auto-reset (Q3/Q4). USB 5V -> F1 -> D13 -> VBAT runs the logic on the bench; J1850 needs the 12V input."
+	(text "8. USB Micro-B: CH340C (3.3V) = ESP32 programming/serial with esptool auto-reset (Q3/Q4). USB 5V -> F1 -> D13 -> VBAT runs the logic on the bench; J1850 needs the 12V input."
 		(exclude_from_sim no)
 		(at 12.7 179.73 0)
 		(effects

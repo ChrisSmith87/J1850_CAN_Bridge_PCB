@@ -1,0 +1,30 @@
+(version 1)
+(rule "Packaging 3mm keepout (optional rails)"
+  (severity warning)
+  (constraint disallow footprint)
+  (condition "A.intersectsArea('Keepout_L_3mm_packaging') || A.intersectsArea('Keepout_R_3mm_packaging')"))
+(rule "JLCPCB PTH annular ring"
+  (constraint annular_width (min 0.18mm))
+  (condition "A.Pad_Type == 'Through-hole'"))
+(rule "JLCPCB PTH to track"
+  (constraint hole_clearance (min 0.28mm))
+  (condition "A.Pad_Type == 'Through-hole' && B.Type == 'Track'"))
+(rule "JLCPCB PTH hole to hole"
+  (constraint hole_to_hole (min 0.45mm))
+  (condition "A.Pad_Type == 'Through-hole' && B.Pad_Type == 'Through-hole'"))
+(rule "JLCPCB SMD pad clearance"
+  (constraint clearance (min 0.15mm))
+  (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD'"))
+(rule "CANH CANL matched length"
+  (constraint skew (max 0.5mm))
+  (condition "A.NetClass == 'CAN'"))
+(rule "USB_DP USB_DN matched length"
+	(constraint skew (max 0.5mm) (within_diff_pairs))
+	(condition "A.hasNetclass('90R_diff')")
+)
+(rule "USB 90 ohm track width"
+  (constraint track_width (min 0.2mm) (opt 0.25mm))
+  (condition "A.NetClass == 'USB' && A.Type == 'Track'"))
+(rule "USB 90 ohm pair gap"
+  (constraint clearance (min 0.15mm) (opt 0.15mm))
+  (condition "A.NetClass == 'USB' && B.NetClass == 'USB' && A.Type == 'Track' && B.Type == 'Track'"))
