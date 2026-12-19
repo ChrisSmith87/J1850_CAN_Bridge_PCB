@@ -8571,8 +8571,9 @@
 				)
 			)
 		)
-		(property "Value" "BOOT"
+		(property "Value" "Single Pole Single Throw (SPST) switch"
 			(at 116.332 48.006 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8603,9 +8604,8 @@
 				)
 			)
 		)
-		(property "Description" "Single Pole Single Throw (SPST) switch"
-			(at 116.84 45.72 0)
-			(hide yes)
+		(property "Description" "BOOT"
+			(at 116.84 47.752 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8626,6 +8626,28 @@
 			)
 		)
 		(property "LCSC" "C720477"
+			(at 116.84 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "PTS820J20MSMTRLFS"
+			(at 116.84 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "SKRKAHE020"
 			(at 116.84 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8748,6 +8770,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603JR-070RL"
+			(at 201.93 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RC0603JR-070RL"
+			(at 201.93 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C21189"
 			(at 201.93 104.14 0)
 			(hide yes)
@@ -8860,6 +8904,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603JR-070RL"
+			(at 201.93 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RC0603JR-070RL"
+			(at 201.93 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C21189"
 			(at 201.93 60.96 0)
 			(hide yes)
@@ -8962,6 +9028,28 @@
 			)
 		)
 		(property "LCSC" "C21189"
+			(at 201.93 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "RC0603JR-070RL"
+			(at 201.93 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RC0603JR-070RL"
 			(at 201.93 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -9163,6 +9251,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-0710KL"
+			(at 49.53 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1002F"
+			(at 49.53 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25804"
 			(at 49.53 48.26 0)
 			(hide yes)
@@ -9210,7 +9320,7 @@
 				)
 			)
 		)
-		(property "Value" "ST-LINK"
+		(property "Value" "61201021621"
 			(at 312.42 120.65 0)
 			(hide yes)
 			(show_name no)
@@ -9254,7 +9364,7 @@
 				)
 			)
 		)
-		(property "MPN" "ST-LINK"
+		(property "MPN" "61201021621 "
 			(at 317.5 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -9266,6 +9376,28 @@
 			)
 		)
 		(property "LCSC" "C5665"
+			(at 317.5 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "61201021621"
+			(at 317.5 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "61201021621"
 			(at 317.5 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -9404,6 +9536,28 @@
 			)
 		)
 		(property "LCSC" "C14663"
+			(at 283.21 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "CC0603KRX7R9BB104"
+			(at 283.21 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "GCM188R71H104KA57J"
 			(at 283.21 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -9716,7 +9870,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C15402"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C21189"
 			(at 58.42 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -9749,7 +9903,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15402"
+		(property "LCSC" "C21189"
 			(at 58.42 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -9760,7 +9914,29 @@
 				)
 			)
 		)
-		(property "JLCPCB" "https://jlcpcb.com/partdetail/C15402"
+		(property "mouser" "RC0603JR-070RL"
+			(at 58.42 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RC0603JR-070RL"
+			(at 58.42 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "https://jlcpcb.com/partdetail/C21189"
 			(at 58.42 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -9830,7 +10006,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C2847672"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C54950607"
 			(at 135.89 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -9863,7 +10039,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2847672"
+		(property "LCSC" "C54950607"
 			(at 135.89 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -9874,7 +10050,29 @@
 				)
 			)
 		)
-		(property "JLCPCB" "https://jlcpcb.com/partdetail/C2847672"
+		(property "mouser" "61300611121"
+			(at 135.89 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "61300611121"
+			(at 135.89 58.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "https://jlcpcb.com/partdetail/C54950607"
 			(at 135.89 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -10000,6 +10198,28 @@
 				)
 			)
 		)
+		(property "mouser" "CC0603KRX7R9BB104"
+			(at 34.29 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "GCM188R71H104KA57J"
+			(at 34.29 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C14663"
 			(at 34.29 48.26 0)
 			(hide yes)
@@ -10102,6 +10322,28 @@
 			)
 		)
 		(property "LCSC" "C432207"
+			(at 318.77 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "STM32G031K8U6"
+			(at 318.77 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "STM32G031K8U6"
 			(at 318.77 69.85 0)
 			(hide yes)
 			(show_name no)
@@ -10471,6 +10713,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-071KL"
+			(at 274.32 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1001F"
+			(at 274.32 49.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C21190"
 			(at 274.32 49.53 0)
 			(hide yes)
@@ -10650,6 +10914,28 @@
 			)
 		)
 		(property "LCSC" "C965807"
+			(at 63.5 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "LTST-C190TBKT"
+			(at 63.5 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "LTST-C193TBKT-5A"
 			(at 63.5 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -11016,6 +11302,28 @@
 				)
 			)
 		)
+		(property "mouser" "CC0603KRX7R9BB104"
+			(at 283.21 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "GCM188R71H104KA57J"
+			(at 283.21 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C14663"
 			(at 283.21 53.34 0)
 			(hide yes)
@@ -11118,6 +11426,28 @@
 			)
 		)
 		(property "LCSC" "C125095"
+			(at 74.93 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "LTST-C190KSKT"
+			(at 74.93 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "LTST-C190KSKT"
 			(at 74.93 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -11328,6 +11658,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603JR-070RL"
+			(at 201.93 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RC0603JR-070RL"
+			(at 201.93 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C21189"
 			(at 201.93 68.58 0)
 			(hide yes)
@@ -11442,6 +11794,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-071KL"
+			(at 41.91 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1001F"
+			(at 41.91 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C21190"
 			(at 41.91 170.18 0)
 			(hide yes)
@@ -11546,6 +11920,28 @@
 			)
 		)
 		(property "LCSC" "C2909774"
+			(at 41.91 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "SML-D12P8WT86C"
+			(at 41.91 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "LTST-C190GKT"
 			(at 41.91 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -11758,6 +12154,28 @@
 				)
 			)
 		)
+		(property "mouser" "CL10A475KO8NNNC"
+			(at 273.05 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "CL10A475KO8NNNC"
+			(at 273.05 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C19666"
 			(at 273.05 36.83 0)
 			(hide yes)
@@ -11906,7 +12324,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C15402"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C21189"
 			(at 109.22 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -11939,7 +12357,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15402"
+		(property "LCSC" "C21189"
 			(at 109.22 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -11950,7 +12368,29 @@
 				)
 			)
 		)
-		(property "JLCPCB" "https://jlcpcb.com/partdetail/C15402"
+		(property "mouser" "RC0603JR-070RL"
+			(at 109.22 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RC0603JR-070RL"
+			(at 109.22 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "https://jlcpcb.com/partdetail/C21189"
 			(at 109.22 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -12141,6 +12581,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-0710KL"
+			(at 110.49 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1002F"
+			(at 110.49 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25804"
 			(at 110.49 40.64 0)
 			(hide yes)
@@ -12253,6 +12715,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603JR-070RL"
+			(at 201.93 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RC0603JR-070RL"
+			(at 201.93 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C21189"
 			(at 201.93 76.2 0)
 			(hide yes)
@@ -12301,8 +12785,9 @@
 				(justify left)
 			)
 		)
-		(property "Value" "RESET"
+		(property "Value" "Single Pole Single Throw (SPST) switch"
 			(at 32.512 64.262 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12334,9 +12819,8 @@
 				)
 			)
 		)
-		(property "Description" "Single Pole Single Throw (SPST) switch"
-			(at 39.37 62.23 0)
-			(hide yes)
+		(property "Description" "RESET"
+			(at 35.56 64.516 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12345,7 +12829,7 @@
 				)
 			)
 		)
-		(property "MPN" "TS_1088AR02016"
+		(property "MPN" "TS-1088-AR02016"
 			(at 39.37 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -12357,6 +12841,28 @@
 			)
 		)
 		(property "LCSC" "C720477"
+			(at 39.37 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "PTS820J20MSMTRLFS"
+			(at 39.37 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "SKRKAHE020"
 			(at 39.37 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -12481,6 +12987,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-0710KL"
+			(at 355.6 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1002F"
+			(at 355.6 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25804"
 			(at 355.6 52.07 0)
 			(hide yes)
@@ -12583,6 +13111,28 @@
 			)
 		)
 		(property "LCSC" "C21189"
+			(at 201.93 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "RC0603JR-070RL"
+			(at 201.93 53.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RC0603JR-070RL"
 			(at 201.93 53.34 0)
 			(hide yes)
 			(show_name no)
@@ -12936,6 +13486,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603JR-070RL"
+			(at 201.93 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RC0603JR-070RL"
+			(at 201.93 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C21189"
 			(at 201.93 83.82 0)
 			(hide yes)
@@ -13125,6 +13697,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-071KL"
+			(at 63.5 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1001F"
+			(at 63.5 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C21190"
 			(at 63.5 170.18 0)
 			(hide yes)
@@ -13227,6 +13821,28 @@
 			)
 		)
 		(property "LCSC" "C21190"
+			(at 52.07 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "RC0603FR-071KL"
+			(at 52.07 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1001F"
 			(at 52.07 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -13503,6 +14119,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-071KL"
+			(at 74.93 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1001F"
+			(at 74.93 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C21190"
 			(at 74.93 170.18 0)
 			(hide yes)
@@ -13605,6 +14243,28 @@
 			)
 		)
 		(property "LCSC" "C51933292"
+			(at 52.07 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "LTST-C190KRKT"
+			(at 52.07 179.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "LTST-C190KRKT"
 			(at 52.07 179.07 0)
 			(hide yes)
 			(show_name no)
@@ -13904,7 +14564,7 @@
 				)
 			)
 		)
-		(property "Value" "ESP32-WROOM-32E-N4"
+		(property "Value" "ESP32-WROOM-32E-N8"
 			(at 69.85 119.38 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13936,7 +14596,7 @@
 				)
 			)
 		)
-		(property "Description" "RF Module, ESP32-D0WD-V3 SoC, without PSRAM, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, onboard antenna, SMD"
+		(property "Description" "RF Module, ESP32-D0WD-V3 SoC, 8MB flash, without PSRAM, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, onboard antenna, SMD"
 			(at 85.09 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -13947,7 +14607,7 @@
 				)
 			)
 		)
-		(property "MPN" "ESP32-WROOM-32E-N4"
+		(property "MPN" "ESP32-WROOM-32E-N8"
 			(at 85.09 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -13958,7 +14618,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C701341"
+		(property "LCSC" "C701342"
 			(at 85.09 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -13969,7 +14629,29 @@
 				)
 			)
 		)
-		(property "JLCPCB" "https://jlcpcb.com/partdetail/C701341"
+		(property "mouser" "ESP32-WROOM-32E-N8"
+			(at 85.09 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "ESP32-WROOM-32E-N8"
+			(at 85.09 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB" "https://jlcpcb.com/partdetail/C701342"
 			(at 85.09 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -14262,6 +14944,28 @@
 				)
 			)
 		)
+		(property "mouser" "GRM21BR61E106KA73L"
+			(at 24.13 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "GRM21BR61E106KA73L"
+			(at 24.13 48.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C15850"
 			(at 24.13 48.26 0)
 			(hide yes)
@@ -14366,6 +15070,28 @@
 			)
 		)
 		(property "LCSC" "C15849"
+			(at 49.53 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "CC0603KPX5R9BB105"
+			(at 49.53 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "CL10A105KB8NNNC"
 			(at 49.53 62.23 0)
 			(hide yes)
 			(show_name no)

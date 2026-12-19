@@ -713,7 +713,7 @@
       "method": 0,
       "sort_order": 0
     },
-    "bom_export_filename": "${PROJECTNAME}.csv",
+    "bom_export_filename": "Fab/${PROJECTNAME}-BOM.csv",
     "bom_fmt_presets": [],
     "bom_fmt_settings": {
       "field_delimiter": ",",
@@ -804,7 +804,7 @@
           "group_by": false,
           "label": "MPN",
           "name": "MPN",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -816,6 +816,18 @@
           "group_by": false,
           "label": "LCSC Part #",
           "name": "LCSC",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "Mouser",
+          "name": "mouser",
+          "show": true
+        },
+        {
+          "group_by": false,
+          "label": "DigiKey",
+          "name": "digikey",
           "show": true
         },
         {

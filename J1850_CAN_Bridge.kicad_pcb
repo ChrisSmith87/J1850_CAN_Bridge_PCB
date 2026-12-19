@@ -172,7 +172,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "ESP32-WROOM-32E-N4"
+		(property "Value" "ESP32-WROOM-32E-N8"
 			(at 0 14.5 0)
 			(layer "F.Fab")
 			(uuid "eaef86a3-553a-4796-84a3-d42df574dcbc")
@@ -196,7 +196,7 @@
 				)
 			)
 		)
-		(property "Description" "RF Module, ESP32-D0WD-V3 SoC, without PSRAM, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, onboard antenna, SMD"
+		(property "Description" "RF Module, ESP32-D0WD-V3 SoC, 8MB flash, without PSRAM, Wi-Fi 802.11b/g/n, Bluetooth, BLE, 32-bit, 2.7-3.6V, onboard antenna, SMD"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -209,7 +209,7 @@
 				)
 			)
 		)
-		(property "MPN" "ESP32-WROOM-32E-N4"
+		(property "MPN" "ESP32-WROOM-32E-N8"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -222,7 +222,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C701341"
+		(property "LCSC" "C701342"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -235,7 +235,33 @@
 				)
 			)
 		)
-		(property "JLCPCB" "https://jlcpcb.com/partdetail/C701341"
+		(property "mouser" "ESP32-WROOM-32E-N8"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "95f76859-4291-4f00-a4df-d37d1f5e5ed5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "ESP32-WROOM-32E-N8"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "861117a0-ef79-42b6-9af2-1f8f2f94a74f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "https://jlcpcb.com/partdetail/C701342"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1112,6 +1138,32 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603JR-070RL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "72423b7e-b341-4b57-82d8-0e38978a8bd4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RC0603JR-070RL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "958a95ad-de5c-4105-99c2-517ab9574f31")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C21189"
 			(at 0 0 270)
 			(unlocked yes)
@@ -1290,6 +1342,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e93a9171-9b11-4d87-8816-4429cba4e9f9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "LTST-C190KSKT"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ff81ee1d-029b-435b-ae67-f82077b68d62")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "LTST-C190KSKT"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8471a676-d962-41da-a2cc-d874dbfb2b7f")
 			(effects
 				(font
 					(size 1 1)
@@ -1546,6 +1624,32 @@
 				)
 			)
 		)
+		(property "mouser" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c3b0a39c-f7ef-424b-bfa2-87be1a76ec27")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "GCM188R71H104KA57J"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ddaf455f-3d03-43e5-8c32-0dd586996369")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C14663"
 			(at 0 0 0)
 			(unlocked yes)
@@ -1672,7 +1776,7 @@
 				)
 			)
 		)
-		(property "Value" "100nF 50V"
+		(property "Value" "100nF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "34d416d3-23f6-4c9b-95fc-3dd6e57a0440")
@@ -1705,7 +1809,7 @@
 				)
 			)
 		)
-		(property "MPN" "100nF 50V"
+		(property "MPN" "100nF"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1724,6 +1828,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3e2ec09f-c494-4ea1-906f-4dbc3b174b15")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "CC0603KRX7R9BB104"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1760c022-a9da-4364-b09d-cfd91918f04c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "GCM188R71H104KA57J"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "79a5672a-4879-4514-8ca6-5be26db3d06d")
 			(effects
 				(font
 					(size 1 1)
@@ -1857,7 +1987,7 @@
 				)
 			)
 		)
-		(property "Value" "BOOT"
+		(property "Value" "Single Pole Single Throw (SPST) switch"
 			(at 0 2.65 90)
 			(layer "F.Fab")
 			(uuid "0338c8ae-a300-4600-be70-48d5e80edc3b")
@@ -1881,7 +2011,7 @@
 				)
 			)
 		)
-		(property "Description" "Single Pole Single Throw (SPST) switch"
+		(property "Description" "BOOT"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -1913,6 +2043,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e1bdfb95-3045-4f18-b352-fb4173247fdf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "PTS820J20MSMTRLFS"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "430d2707-bf7f-4442-b3ff-7651d9d4ee66")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "SKRKAHE020"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ef44e368-35c9-4504-b2cc-94f251f9485d")
 			(effects
 				(font
 					(size 1 1)
@@ -2212,6 +2368,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d8196ef8-5ebd-4984-bf34-6eba256100de")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "SS26"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1302e0de-462a-448b-ae85-29719f004bf4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "SS26"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "226d6b3c-5e27-4858-89f3-e33b580a7fc1")
 			(effects
 				(font
 					(size 1 1)
@@ -2526,6 +2708,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bba3b713-5f76-4d52-9310-5f4afcfdc8aa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "STM32G031K8U6"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e81f2c1a-28a0-4801-a8e2-51a72d953273")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "STM32G031K8U6"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96b97188-9dea-4e7a-af52-dcb269d40c1d")
 			(effects
 				(font
 					(size 1 1)
@@ -3359,6 +3567,32 @@
 				)
 			)
 		)
+		(property "mouser" "CC0603KPX5R9BB105"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "59f538a2-f342-437a-b70c-5e7c411c59a7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "CL10A105KB8NNNC"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bc4699b1-add9-4be8-a604-41c41ad62d4d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C15849"
 			(at 0 0 180)
 			(unlocked yes)
@@ -3485,7 +3719,7 @@
 				)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "1uF 50V"
 			(at 0 1.68 0)
 			(layer "F.Fab")
 			(uuid "124cb7a6-7c51-4781-b9b2-11e31d973ef6")
@@ -3518,7 +3752,7 @@
 				)
 			)
 		)
-		(property "MPN" "1uF"
+		(property "MPN" "1uF 50V"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -3537,6 +3771,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "4f884252-71ea-43f2-8d7d-0765b098241e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "C0805C105K5RACTU"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5372a4ea-26ab-48aa-9f84-a759f2561e4e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "CL21B105KBFNNNE"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "48437799-4141-4d0a-9fcb-2366bba177bd")
 			(effects
 				(font
 					(size 1 1)
@@ -3729,6 +3989,32 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-071KL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d30eb4da-4d64-4afc-8866-6da3d424a192")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1001F"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d1def04f-3ad2-4c92-95d9-4c4fa7bd6834")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C21190"
 			(at 0 0 270)
 			(unlocked yes)
@@ -3907,6 +4193,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e4f59436-f8b0-4484-bb76-9fef6ca224f4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "DMP2200UDW-13"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e5f6eb26-ee56-40ab-9002-62963e9e3320")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "DMP2200UDW-7"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "30149c22-b388-4df5-a9c7-9ca24d49375d")
 			(effects
 				(font
 					(size 1 1)
@@ -4254,7 +4566,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C2847672"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C54950607"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -4289,7 +4601,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2847672"
+		(property "LCSC" "C54950607"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4302,7 +4614,33 @@
 				)
 			)
 		)
-		(property "JLCPCB" "https://jlcpcb.com/partdetail/C2847672"
+		(property "mouser" "61300611121"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f0e6a501-1efd-4306-b28a-4607ed185417")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "61300611121"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "eeaa0822-3f7a-4ceb-9ccd-422fc409d141")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "https://jlcpcb.com/partdetail/C54950607"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -4614,6 +4952,32 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603JR-070RL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e45e7c00-60cb-45e4-a9fe-b9cc6a5910a6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RC0603JR-070RL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "519c2039-5241-46df-b04c-4454ae84aa1e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C21189"
 			(at 0 0 270)
 			(unlocked yes)
@@ -4799,6 +5163,32 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603JR-070RL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d214c42b-e215-4760-b079-fe5052823c7e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RC0603JR-070RL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b61b2ff5-c2d9-46bc-a3a6-6d17fed649c4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C21189"
 			(at 0 0 270)
 			(unlocked yes)
@@ -4973,6 +5363,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2380ef31-a2a7-4492-8c28-ef0b83757a18")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "DT13-08PB"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c6a46988-3021-4d6b-a00a-39caec578533")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "DT13-08PB"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f46562db-536f-48ca-8897-f3bc5426bbf0")
 			(effects
 				(font
 					(size 1 1)
@@ -5500,6 +5916,32 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-0722KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "33757409-f06c-4b9c-9fc8-a21b700bce17")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD2202F"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a67300b-19b8-4a46-a73a-25b21e014a9f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C31850"
 			(at 0 0 180)
 			(unlocked yes)
@@ -5678,6 +6120,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e5b6e419-6e15-4d0c-8144-9044e17daf1c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "LMR16006XDDCR"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "63967b30-8df7-4c04-ac0d-963b02af8003")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "LMR16006XDDCT"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a2100477-fde2-4a2e-a5fc-f0d960c9deba")
 			(effects
 				(font
 					(size 1 1)
@@ -6074,6 +6542,32 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-0710KL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "50054422-3e2d-4d4e-8eae-522966176708")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1002F"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0fe747c6-d20b-4fd2-ab67-9ce76cf0ebd0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25804"
 			(at 0 0 270)
 			(unlocked yes)
@@ -6259,6 +6753,32 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603JR-070RL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "32fa3add-eaea-4399-ba10-b87443c67dd4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RC0603JR-070RL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9cf99ad0-6956-40c1-8173-6e2efad90194")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C21189"
 			(at 0 0 90)
 			(unlocked yes)
@@ -6437,6 +6957,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8b55947f-88c7-4be9-b48c-90a904f16e19")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "LTST-C190KRKT"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37a4b20d-f660-4093-842f-5f626fc28b84")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "LTST-C190KRKT"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "823db834-8893-48e1-b203-fdab3d5874ee")
 			(effects
 				(font
 					(size 1 1)
@@ -6693,6 +7239,32 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-0775KL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c270536-dcef-41fc-907f-2ab9b5b42e70")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "AC0603FR-0775KL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2a199b3e-7551-403f-9f1f-04471b675821")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C23242"
 			(at 0 0 90)
 			(unlocked yes)
@@ -6871,6 +7443,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "aab54d17-0a93-424a-b3d1-36a07ed41ff7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "RC0603FR-071KL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "05c54ecd-150a-4a8c-be0e-c72e8c780a57")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1001F"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "45bce0ba-383d-4e93-ad0d-12f4d1ef0448")
 			(effects
 				(font
 					(size 1 1)
@@ -7063,6 +7661,32 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-071KL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "052073b4-f163-4c6d-8835-4351116b6207")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1001F"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7ed1f50e-d850-4aa2-9749-0a8c0dcf5bfa")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C21190"
 			(at 0 0 270)
 			(unlocked yes)
@@ -7241,6 +7865,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "594ae279-356b-49ee-9643-269d1c9bf19c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "UMK316BBJ106ML-T"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6e07ec6c-a639-4b41-8230-4786458e1557")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "GRT31CR61H106KE01K"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "191036cc-3ad0-4fc5-9bb8-67586b5ec1af")
 			(effects
 				(font
 					(size 1 1)
@@ -7433,6 +8083,32 @@
 				)
 			)
 		)
+		(property "mouser" "CL31A226KPHNNNE"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37fe357c-dcc3-43db-8c4d-a39254bd9af1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "CL31B226KPHNNNE"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "77677e71-39ea-4b12-b48b-6c55cd69122b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C5672"
 			(at 0 0 180)
 			(unlocked yes)
@@ -7611,6 +8287,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6616c986-27b5-4209-8bb7-8cb6b795e622")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "RC0603FR-07100KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96f156a4-afbf-4765-8bad-d0ef07d9769e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1003F"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed56a9b5-c897-4fc5-bbeb-599eaf1d8536")
 			(effects
 				(font
 					(size 1 1)
@@ -7803,6 +8505,32 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-071KL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e82e9e7-1e90-465b-9cc1-f7c873249d0c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1001F"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aa1dfe2f-7ef3-4f33-8227-93d29ffa93fe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C21190"
 			(at 0 0 270)
 			(unlocked yes)
@@ -7981,6 +8709,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "feb0e0b9-f2cf-4e0c-96e8-721e1e2e9eda")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "CC0603KRX7R9BB104"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa66d4d4-190a-4656-92f8-a8033bd79ee5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "GCM188R71H104KA57J"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "704a51fc-32aa-46d7-b30b-757138fd2027")
 			(effects
 				(font
 					(size 1 1)
@@ -8173,6 +8927,32 @@
 				)
 			)
 		)
+		(property "mouser" "CL10A475KO8NNNC"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2a2baae4-2a5d-4199-8c3a-6643a572b58a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "CL10A475KO8NNNC"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3eb18b6e-1c1b-420b-9ebf-e71f82d80b12")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C19666"
 			(at 0 0 270)
 			(unlocked yes)
@@ -8299,7 +9079,7 @@
 				)
 			)
 		)
-		(property "Value" "RESET"
+		(property "Value" "Single Pole Single Throw (SPST) switch"
 			(at 0 2.65 90)
 			(layer "F.Fab")
 			(uuid "23ab5c8c-cefc-4d72-839e-ff751c4ad6f9")
@@ -8323,7 +9103,7 @@
 				)
 			)
 		)
-		(property "Description" "Single Pole Single Throw (SPST) switch"
+		(property "Description" "RESET"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8336,7 +9116,7 @@
 				)
 			)
 		)
-		(property "MPN" "TS_1088AR02016"
+		(property "MPN" "TS-1088-AR02016"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8355,6 +9135,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5438f3e2-6963-413f-a220-1534d5ea1052")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "PTS820J20MSMTRLFS"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "74174af7-1869-42a3-a0af-f2bd43a1e5ad")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "SKRKAHE020"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2b1a8533-d721-4380-a13e-5a3e1a555b8a")
 			(effects
 				(font
 					(size 1 1)
@@ -8598,7 +9404,7 @@
 				)
 			)
 		)
-		(property "Value" "100"
+		(property "Value" "100R"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "49aaff5c-3d98-46e1-ba0d-e27fed10a5c6")
@@ -8609,7 +9415,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C25804"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C22775"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -8631,7 +9437,7 @@
 				)
 			)
 		)
-		(property "MPN" "10k"
+		(property "MPN" "100R"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8644,7 +9450,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" "C22775"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8657,7 +9463,33 @@
 				)
 			)
 		)
-		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25804"
+		(property "mouser" "RC0603FR-07100RL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "982459ca-20c7-4887-aad8-a85a6aec3674")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1000F"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc6af888-265b-415c-b887-c352d33bc903")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "https://jlcpcb.com/partdetail/C22775"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -8835,6 +9667,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "37965e19-3b7f-4be1-a8a7-230bf9870bf3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "CC0603KRX7R9BB104"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0865eced-65bb-4f02-a308-c8d4a0a7f777")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "GCM188R71H104KA57J"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "16786ea0-9aa5-4967-88e1-693f2d8461f3")
 			(effects
 				(font
 					(size 1 1)
@@ -9027,6 +9885,32 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-0747KL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0e0f8f48-9414-4369-98b4-8420a856d9db")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "ERJ-3EKF4702V"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d055b4e9-07a0-4cfc-ac10-9f2bccd2712b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25819"
 			(at 0 0 90)
 			(unlocked yes)
@@ -9205,6 +10089,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c2cd03a1-6062-41b3-8edb-8c6272ce77db")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "RC0603FR-071KL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0aaf096d-f77e-49a0-bbfa-203e71c1e564")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1001F"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f0aea7e4-eb97-490c-ae76-6014c4451fa2")
 			(effects
 				(font
 					(size 1 1)
@@ -9397,6 +10307,32 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-07100KL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4ad37928-abc8-492a-8477-ad19d4f3ae4a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1003F"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "180604a7-e7fc-4b43-b082-6f57e10572b1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25803"
 			(at 0 0 0)
 			(unlocked yes)
@@ -9579,6 +10515,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "f3b2aabb-1644-49df-ac96-8af9099065f5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "SRN6045TA-220M"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "51df8248-cb69-49c3-9ea9-75cd1758ce04")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "SRN6045TA-220M"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "39d83275-ba2f-4a4f-aaab-7ac54e029bd3")
 			(effects
 				(font
 					(size 1 1)
@@ -9869,6 +10831,32 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603JR-070RL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a8e7d146-9489-41c7-9090-dd942c49f903")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RC0603JR-070RL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ae93ba8a-86e5-4175-845f-57ebf6bca5d7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C21189"
 			(at 0 0 270)
 			(unlocked yes)
@@ -10047,6 +11035,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5dd731f2-dabf-44bc-977c-9543d1d7dee1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "RC0603FR-0710KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bbf93645-16a0-4fe2-88b4-1ea2455dbeb9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1002F"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2fbfd497-870e-41c9-abea-54b733c8fc82")
 			(effects
 				(font
 					(size 1 1)
@@ -10239,6 +11253,32 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603JR-070RL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f542e447-1dae-4fc4-a2b0-72263ce04645")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RC0603JR-070RL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d3572e2-a8c3-40cc-bf4b-40769b34be56")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C21189"
 			(at 0 0 270)
 			(unlocked yes)
@@ -10417,6 +11457,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "afca0ef1-4964-4843-9a5d-6495d210e5e8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "B05B-XASK-1(LF)(SN)"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be2b892a-9ba9-4608-9d95-ba6069e3601d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "B05B-XASK-1"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6125e115-a30b-487c-833f-b14237779dc3")
 			(effects
 				(font
 					(size 1 1)
@@ -10834,6 +11900,32 @@
 				)
 			)
 		)
+		(property "mouser" "SML-D12P8WT86C"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bf0064b4-2b97-419f-b5c8-aab96de9e3fc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "LTST-C190GKT"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8cab4aa9-cece-4b21-be46-d4523814a0f5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C2909774"
 			(at 0 0 90)
 			(unlocked yes)
@@ -11083,6 +12175,32 @@
 				)
 			)
 		)
+		(property "mouser" "CC0603KRX7R9BB104"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fa1dd85a-2c32-4d67-8673-13c72e5a4b55")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "GCM188R71H104KA57J"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "841b4166-261c-482e-a195-b7113d2426d3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C14663"
 			(at 0 0 90)
 			(unlocked yes)
@@ -11265,6 +12383,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "54d43b74-9a23-474b-8ac0-4e35add21dca")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "L78L08ACUTR"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7797fad7-b59a-4155-a10f-18776f57350c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "L78L08ABUTR"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d262ca77-b7ff-48fd-b45e-d67f7717f11c")
 			(effects
 				(font
 					(size 1 1)
@@ -11583,6 +12727,32 @@
 				)
 			)
 		)
+		(property "mouser" "CL31A226KPHNNNE"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "487c0d65-8b59-436e-83a7-6ef65f5c52dd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "CL31B226KPHNNNE"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ab6294c1-f0fa-4c36-af3c-05709d426c73")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C5672"
 			(at 0 0 180)
 			(unlocked yes)
@@ -11768,6 +12938,32 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-07100KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "19dc9106-4899-4af6-a0a4-7eaa6bba301a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1003F"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6fba6984-a873-4746-997c-00cc2be8803b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25803"
 			(at 0 0 180)
 			(unlocked yes)
@@ -11946,6 +13142,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d3f0449e-5ab2-4a3d-8e28-fe4d0409660b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "2N7002DW"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "98cc3b5f-f5a0-43c8-8a80-ca4c488f41e1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "2N7002DW"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60aec202-216e-4664-a41a-87e29c79ee37")
 			(effects
 				(font
 					(size 1 1)
@@ -12345,6 +13567,32 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603JR-070RL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "59e209e6-eecf-456b-ba14-ace22dae883e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RC0603JR-070RL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b06b433b-b7ed-4b74-92a5-55d33aab99eb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C21189"
 			(at 0 0 270)
 			(unlocked yes)
@@ -12523,6 +13771,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "06d53f94-cb7b-41b2-86fe-1eea4ba03ab8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "RC0603FR-0710KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b3b0a40-8cec-4572-b675-1ea65c9d82be")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1002F"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "38755972-6cc9-43d2-8f16-a0e7d46a45c7")
 			(effects
 				(font
 					(size 1 1)
@@ -12715,6 +13989,32 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-0733K2L"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "303e741e-fce7-42bc-8c28-098deac4ad60")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD3322F"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "95d41207-932d-4280-aa84-e765ad840548")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C2933200"
 			(at 0 0 270)
 			(unlocked yes)
@@ -12893,6 +14193,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c1852e4f-0f51-4311-bf7b-fd6cfaaa77ce")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "C0805C105K5RACTU"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1c19e230-eb0b-4e7c-9436-35e15adf7272")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "CL21B105KBFNNNE"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "40c2b927-1998-4972-9afd-73aa3580e020")
 			(effects
 				(font
 					(size 1 1)
@@ -13085,6 +14411,32 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-0710KL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "52b8a6d4-b2a9-4c9d-ba5c-5ddba2a4718f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1002F"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f93e3985-1cf3-40c3-b217-c741b6419a7a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25804"
 			(at 0 0 270)
 			(unlocked yes)
@@ -13263,6 +14615,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bd6903be-6f67-482a-b643-32641a06162b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "RC0603FR-07100KL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d5c2e923-0365-49a1-9a75-77848aa63fd6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1003F"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b86f1df5-8ace-4330-b4d6-8758446d8cd4")
 			(effects
 				(font
 					(size 1 1)
@@ -13452,6 +14830,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ef323ace-6eb3-40be-9027-592b2de1f6d9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "SS26"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dbea6b87-1bda-4006-9d41-3e9295f95464")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "SS26"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "69b3aa8a-96c8-40c6-9773-cb250e7f1c24")
 			(effects
 				(font
 					(size 1 1)
@@ -13778,6 +15182,32 @@
 				)
 			)
 		)
+		(property "mouser" "SMBJ24A-E"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "73b2c3b1-dc3e-47e7-916e-742cc32a5a53")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "SMBJ24A"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "df7a64a4-753d-42c0-b3f6-62085d3dbb8d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C5353267"
 			(at 0 0 90)
 			(unlocked yes)
@@ -14045,7 +15475,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C15402"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C21189"
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -14080,7 +15510,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15402"
+		(property "LCSC" "C21189"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14093,7 +15523,33 @@
 				)
 			)
 		)
-		(property "JLCPCB" "https://jlcpcb.com/partdetail/C15402"
+		(property "mouser" "RC0603JR-070RL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c72c9a69-4695-4216-8474-bee8e8de44eb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RC0603JR-070RL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0ad3ebb3-8bd9-4d5d-817c-5d0a2dfa2f96")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "https://jlcpcb.com/partdetail/C21189"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14219,7 +15675,7 @@
 				)
 			)
 		)
-		(property "Value" "ST-LINK"
+		(property "Value" "61201021621"
 			(at 1.27 16.26 90)
 			(layer "F.Fab")
 			(uuid "875120c4-c0bb-4559-8f50-097e10affe22")
@@ -14252,7 +15708,7 @@
 				)
 			)
 		)
-		(property "MPN" "ST-LINK"
+		(property "MPN" "61201021621 "
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14271,6 +15727,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "eade28cd-ba18-4b18-ab80-740e545dfb63")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "61201021621"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a1f64227-773b-46cb-8f6e-4b14257c27a1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "61201021621"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8bd49fbf-607e-4566-86d0-9831c28b8202")
 			(effects
 				(font
 					(size 1 1)
@@ -14785,6 +16267,32 @@
 				)
 			)
 		)
+		(property "mouser" "CL31A226KPHNNNE"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1104a20a-cc6f-4d72-8292-e20e391e0e95")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "CL31B226KPHNNNE"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "278c058a-f7bf-48cd-95a3-20ddb875d91a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C5672"
 			(at 0 0 180)
 			(unlocked yes)
@@ -14922,7 +16430,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C15402"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C21189"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -14957,7 +16465,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15402"
+		(property "LCSC" "C21189"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -14970,7 +16478,33 @@
 				)
 			)
 		)
-		(property "JLCPCB" "https://jlcpcb.com/partdetail/C15402"
+		(property "mouser" "RC0603JR-070RL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "30359fc4-e42f-40a8-950b-cb0153583c87")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "RC0603JR-070RL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "70d9e221-0d6b-43fe-957a-1c84663dad5c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB" "https://jlcpcb.com/partdetail/C21189"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -15148,6 +16682,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bd811199-6b60-4372-a7fa-2dd7b375e848")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "GRM21BR61E106KA73L"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "77e92302-731e-4052-9b90-e6f96bd3632f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "GRM21BR61E106KA73L"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "235db6f7-6af9-4603-af86-3fb102ef8dea")
 			(effects
 				(font
 					(size 1 1)
@@ -15333,6 +16893,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "99868f0f-d615-424e-aa54-24df1aa7514b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "mouser" "LTST-C190TBKT"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b8ed50f3-b304-4147-954f-020366ea33dd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "LTST-C193TBKT-5A"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a4724bac-db38-44e5-bc17-95abfeb1f08e")
 			(effects
 				(font
 					(size 1 1)
@@ -15589,6 +17175,32 @@
 				)
 			)
 		)
+		(property "mouser" "CC0603KRX7R9BB104"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "40f67fbe-52aa-4338-8b77-17b7bcf88354")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "digikey" "GCM188R71H104KA57J"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6664c6bd-72fe-494a-8636-e3450c765f3a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C14663"
 			(at 0 0 270)
 			(unlocked yes)
@@ -15772,6 +17384,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "aca3f17e-5900-45f4-9a76-08b45f8d1860")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "mouser" "RC0603FR-07470KL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ab2204b4-5697-4fcd-85f2-f5847739c0f1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "ERJ-3EKF4703V"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "2674a44b-098d-4e48-afce-c24892845147")
 			(effects
 				(font
 					(size 1 1)
@@ -15973,6 +17613,34 @@
 				(justify mirror)
 			)
 		)
+		(property "mouser" "RC0603FR-074K7L"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3a63fa13-8af4-4fb3-bc53-9b96d485a345")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "RC0603FR-074K7L"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ea2db144-5af4-43a9-a8db-3893f9880134")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C23162"
 			(at 0 0 90)
 			(unlocked yes)
@@ -16158,6 +17826,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "115a34ac-401e-41bc-aa24-8ef871ad8142")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "mouser" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bb23236b-eb47-4483-bee7-30f3fd9d86b8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "GCM188R71H104KA57J"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d0e4b2eb-9526-4058-9f03-e29017630a63")
 			(effects
 				(font
 					(size 1 1)
@@ -16359,6 +18055,34 @@
 				(justify mirror)
 			)
 		)
+		(property "mouser" "RC0603FR-072K7L"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bd79263d-83de-4542-901b-b563f3044cc1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "RC0603FR-072K7L"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6002ca5f-99b0-4696-bf33-41039aba3f22")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C13167"
 			(at 0 0 90)
 			(unlocked yes)
@@ -16548,6 +18272,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "5988d431-8fc5-42f9-bf71-93c483908e46")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "mouser" "1N4148W-TP"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1726e4cc-d915-4d54-82e5-8cac8f0aeab7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "1N4148W"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "285e4eb5-924b-4453-bd97-bb8096fd6d5f")
 			(effects
 				(font
 					(size 1 1)
@@ -16917,6 +18669,34 @@
 				(justify mirror)
 			)
 		)
+		(property "mouser" "RC0603FR-075K6L"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "35876a83-a3d9-4ec1-8563-52b406a76179")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "RK73H1JTTD5601F"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "861452c6-ab64-4e9e-bba2-4fb0d7d52aa4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C23189"
 			(at 0 0 90)
 			(unlocked yes)
@@ -17102,6 +18882,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "25863988-5b8f-49de-9444-c463faec26ab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "mouser" "RC0603FR-0710KL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "76d0fb5c-92fa-438f-b341-afa600be12d3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1002F"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "bb0ec97e-ccc0-46c9-9533-4e629284d3a1")
 			(effects
 				(font
 					(size 1 1)
@@ -17303,6 +19111,34 @@
 				(justify mirror)
 			)
 		)
+		(property "mouser" "RC0603FR-0733KL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "27c0d4a8-a37a-434a-9cf6-069ab492d149")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "RC0603FR-0733KL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "81ae19e3-08cb-4ad8-9ce1-0702831231e9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C4216"
 			(at 0 0 270)
 			(unlocked yes)
@@ -17488,6 +19324,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "b7d59368-34ac-4601-b77c-d265e10ac431")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "mouser" "RC0603FR-07510RL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e4709274-af46-4498-8928-0d7732c29fdf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "RC0603FR-07510RL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "998cfc0b-4015-464a-84cf-80fab0ea8c3d")
 			(effects
 				(font
 					(size 1 1)
@@ -17689,6 +19553,34 @@
 				(justify mirror)
 			)
 		)
+		(property "mouser" "RC0603FR-0710KL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c163766c-0f9a-4845-b6b6-5bf1de8e69e5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1002F"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4531b104-fabe-4833-98ea-f7018a0642a3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25804"
 			(at 0 0 270)
 			(unlocked yes)
@@ -17874,6 +19766,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "ce7dd73d-c073-488f-85c1-4dd7bc2476c6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "mouser" "LM393DR"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "389993e5-f517-4522-8f89-f648e0355f73")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "LM393DR"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f0c75cb9-2a87-4dd5-ae0f-9a0da9f65593")
 			(effects
 				(font
 					(size 1 1)
@@ -18305,6 +20225,34 @@
 				(justify mirror)
 			)
 		)
+		(property "mouser" "RC0603FR-07100KL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "304f101b-f8f6-404b-b8b2-2f33b5e94bf1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1003F"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f17de359-c71e-45c7-937a-19c4946ca9a0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25803"
 			(at 0 0 0)
 			(unlocked yes)
@@ -18490,6 +20438,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "cd1579c6-5796-4f33-a68a-1d85c4aa056e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "mouser" "KLZ2012MHR470WTD25"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e571ee08-a1c6-4286-8a4f-a501a92703b7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "LBR2012T470K"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cf10f67d-acaa-43b0-ad11-1eb47fcc42c1")
 			(effects
 				(font
 					(size 1 1)
@@ -18693,6 +20669,34 @@
 				(justify mirror)
 			)
 		)
+		(property "mouser" "CL10C101JB8NNNC"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9d05f376-1a43-4c59-bbab-1d5ffaec665a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "GRM1885C1H101JA01D"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "22091926-96d7-4f00-bd5c-c27b9d9bb979")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C14858"
 			(at 0 0 180)
 			(unlocked yes)
@@ -18878,6 +20882,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "50a61969-e7ee-4889-8fee-d875d7665dd3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "mouser" "RC0603FR-07470KL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6074bd2e-0111-42aa-bcdf-620cb6f2297b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "ERJ-3EKF4703V"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f45a4215-c2f6-4681-b519-18442df26c85")
 			(effects
 				(font
 					(size 1 1)
@@ -19079,6 +21111,34 @@
 				(justify mirror)
 			)
 		)
+		(property "mouser" "RC0603FR-07100KL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "7482c2ce-c1f1-40ee-beb1-2550e3976cf9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1003F"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "66e35f36-9581-42bc-b551-1be5cb78533e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25803"
 			(at 0 0 90)
 			(unlocked yes)
@@ -19264,6 +21324,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "9d16e3ad-1376-4e68-bbf3-73b7e7a3dcd9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "mouser" "RC0603FR-07100KL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "44bc8941-080d-4402-8b20-3df47aa7e92c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1003F"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "3e7674a7-6cb5-4e15-83fc-0534c67544c6")
 			(effects
 				(font
 					(size 1 1)
@@ -19465,6 +21553,34 @@
 				(justify mirror)
 			)
 		)
+		(property "mouser" "RC1206FR-07120RL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0899569d-3955-49e6-bde5-9986bfe68ef5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "RMCF1206FT120R"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "76d38e98-1518-43d9-82f8-f6ad93271fa7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C17909"
 			(at 0 0 180)
 			(unlocked yes)
@@ -19650,6 +21766,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "2e0eaace-5434-4cd3-bee5-4a6ae4344967")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "mouser" "MMBT3904LT1G"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "576d2b51-3c2d-4311-b6f1-1e3e3b123959")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "MMBT3904"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b8e7f38b-0426-4c08-9080-12be01a07d9f")
 			(effects
 				(font
 					(size 1 1)
@@ -20103,6 +22247,34 @@
 				(justify mirror)
 			)
 		)
+		(property "mouser" "DMP2200UDW-13"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d31ec511-e8f0-402c-b321-3d1faf97e905")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "DMP2200UDW-7"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9264abf5-ef1e-4535-9805-d9a8e858a016")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C2760654"
 			(at 0 0 0)
 			(unlocked yes)
@@ -20491,6 +22663,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "77d671a6-d604-4fc3-a97d-14c2eb85ce6b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "mouser" "TLV3691IDCKR"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e7b8db37-a6ee-41ca-b552-5ae76b3cb9b7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "TLV3691IDCKR"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "46b5f029-36cc-425d-b91a-91232c71dd22")
 			(effects
 				(font
 					(size 1 1)
@@ -20935,6 +23135,34 @@
 				(justify mirror)
 			)
 		)
+		(property "mouser" "RC0603FR-07470KL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "803e55f8-1a0c-4963-aa8e-1ccdd7e99cef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "ERJ-3EKF4703V"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "cded5838-c9ee-4d9c-a2c8-c2c5cfee4fdd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C23178"
 			(at 0 0 90)
 			(unlocked yes)
@@ -21120,6 +23348,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "c02487ef-2785-460d-89a4-dd6ffb0a288a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "mouser" "RC0603FR-07100KL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d2bbe549-ce6d-48a6-b68d-b9acb68df948")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1003F"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6decc595-cadd-44d6-923c-b57b35160b89")
 			(effects
 				(font
 					(size 1 1)
@@ -21321,6 +23577,34 @@
 				(justify mirror)
 			)
 		)
+		(property "mouser" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "098f4827-d029-46d1-8e60-4c7e7374fa50")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "GCM188R71H104KA57J"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "eb2974a9-307c-4361-961d-4b6775365617")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C14663"
 			(at 0 0 0)
 			(unlocked yes)
@@ -21506,6 +23790,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "0f647d47-d533-438f-8508-d3886c4bd2cb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "mouser" "CC0603JRNPO9BN102"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "05027012-c0c2-471a-8b34-ba69131fa2ba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "CC0603JRNPO9BN102"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "12daf196-818e-4374-b7b7-b87d6240cd9e")
 			(effects
 				(font
 					(size 1 1)
@@ -21707,6 +24019,34 @@
 				(justify mirror)
 			)
 		)
+		(property "mouser" "RC0603FR-0710KL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "88163ea3-3c14-488c-9704-31ab047f4476")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1002F"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d262b529-f0b1-4337-b8d3-5be599f34465")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25804"
 			(at 0 0 90)
 			(unlocked yes)
@@ -21892,6 +24232,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "613b2188-8abe-48c9-bbfa-3b6c0a5b23f7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "mouser" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "584c2fa3-528c-4264-ac79-247ecd281f17")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "GCM188R71H104KA57J"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1fa8ae1c-553b-4dbe-9c98-a6e501916b61")
 			(effects
 				(font
 					(size 1 1)
@@ -22093,6 +24461,34 @@
 				(justify mirror)
 			)
 		)
+		(property "mouser" "RC0603FR-07100KL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4cbc8490-0278-44cc-9b8a-6149918ab2b7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1003F"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1c22ad81-2025-42cb-88e9-11b74ceff78d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25803"
 			(at 0 0 0)
 			(unlocked yes)
@@ -22278,6 +24674,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "7a2d7187-2da3-43d0-87e9-9ef6aad8415a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "mouser" "RC0603FR-07100KL"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "aec7530b-2024-4588-ba68-b292bec20ad0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1003F"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c67add77-f67d-49ab-91c4-57aeb08fe004")
 			(effects
 				(font
 					(size 1 1)
@@ -22475,6 +24899,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "e9fb58cd-831d-4796-99e3-8d6f43ba3e05")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "mouser" "BCP53-16T1G"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b4c427d8-cb4d-4ea3-a64b-a19909615ba1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "BCP53-16"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e79729ee-5237-4585-9f4c-53e7868dab00")
 			(effects
 				(font
 					(size 1 1)
@@ -22798,6 +25250,34 @@
 				(justify mirror)
 			)
 		)
+		(property "mouser" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ffe6771a-3e1c-455a-a765-59763206dac6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "GCM188R71H104KA57J"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "73b55ce2-f91e-42b2-b7ca-ca7bc2401f6a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C14663"
 			(at 0 0 0)
 			(unlocked yes)
@@ -22987,6 +25467,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "0d79cbc4-275d-4ae0-b401-0ec127e4dac1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "mouser" "1N4148W-TP"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b518b913-2ca2-4062-9b91-263cbef55e18")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "1N4148W"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4e86c598-94b6-48fe-b169-f289911706e7")
 			(effects
 				(font
 					(size 1 1)
@@ -23356,6 +25864,34 @@
 				(justify mirror)
 			)
 		)
+		(property "mouser" "RC1206FR-0722RL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0b056a1d-8dc7-4cc4-9bb5-a18beb58b225")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "RMCF1206FT22R0"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "73ac7cb9-d12d-43b6-881d-4e42e43ccbfe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C17958"
 			(at 0 0 90)
 			(unlocked yes)
@@ -23541,6 +26077,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "6bff73fe-9b26-436b-80b1-0fc223fa30e8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "mouser" "TCAN334GDR"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "723ef4e6-0a47-4c3d-a306-5b6ebe819f64")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "TCAN334GDR"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "09c8eb07-f848-434c-929f-b82560d6b16f")
 			(effects
 				(font
 					(size 1 1)
@@ -23966,6 +26530,34 @@
 				(justify mirror)
 			)
 		)
+		(property "mouser" "RC0603FR-0710KL"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "89db0189-e9c2-43d7-a122-6717d380ce2c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1002F"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4cf48717-36e4-411b-80e0-6adb1c585202")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25804"
 			(at 0 0 0)
 			(unlocked yes)
@@ -24159,6 +26751,34 @@
 				(justify mirror)
 			)
 		)
+		(property "mouser" "CC0603KRX7R9BB104"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "d7bc174d-3164-485c-b171-d0b51eb3a237")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "GCM188R71H104KA57J"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c2ed0063-9fdc-4f4f-9b51-e6aeeded4006")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C14663"
 			(at 0 0 0)
 			(unlocked yes)
@@ -24344,6 +26964,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "36aac6e0-a8ee-4790-bbdc-1eaba4119aa8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "mouser" "PESD2CANFD60LT-QR"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e8c2a2e3-4c61-4c7f-82a0-88272ad58c79")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "PESD2CANFD60LT-QR"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "65f7454c-3cc4-4013-be27-21f857d91ad2")
 			(effects
 				(font
 					(size 1 1)
@@ -24768,6 +27416,34 @@
 				(justify mirror)
 			)
 		)
+		(property "mouser" "RC0603FR-0715KL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9dab48f5-b731-4276-a59b-785c045486a7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1502F"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "0d61b584-36b5-4985-9587-1fdeba98e0ef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C22809"
 			(at 0 0 180)
 			(unlocked yes)
@@ -24953,6 +27629,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "2f58c395-4788-47cc-9793-d8bf09443a90")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "mouser" "CC0603KRX7R9BB104"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f57065cc-5094-4f8a-bd9b-a5ac62600975")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "GCM188R71H104KA57J"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "f706d0db-24f4-42e0-862e-ebbb53952dd0")
 			(effects
 				(font
 					(size 1 1)
@@ -25150,6 +27854,34 @@
 			(layer "B.Fab")
 			(hide yes)
 			(uuid "892ad085-f8b9-4ff8-bfbc-2c996ac19fe7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "mouser" "SMAJ24A"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "8832712c-49a7-485b-bbb2-cb4a4aa70c77")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "SMAJ24A"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4a34c1e4-625a-416c-9db1-982099e4333c")
 			(effects
 				(font
 					(size 1 1)
@@ -25481,6 +28213,34 @@
 				(justify mirror)
 			)
 		)
+		(property "mouser" "RC0603FR-074K7L"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "9c7298ed-b838-41b1-b311-bd2e054e55bb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "RC0603FR-074K7L"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "4a949d68-43de-4985-b4df-48c9b8f82d5a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C23162"
 			(at 0 0 180)
 			(unlocked yes)
@@ -25674,6 +28434,34 @@
 				(justify mirror)
 			)
 		)
+		(property "mouser" "CL10C331JB8NNNC"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "ee8f6733-aa82-4e90-a73f-122c127acd0f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "CL10C331JB8NNNC"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "6179717a-2357-43ac-9aa1-843928018fa4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C1664"
 			(at 0 0 270)
 			(unlocked yes)
@@ -25815,7 +28603,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C14663"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C15849"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -25839,7 +28627,7 @@
 				(justify mirror)
 			)
 		)
-		(property "MPN" "100nF"
+		(property "MPN" "1uF"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -25853,7 +28641,7 @@
 				(justify mirror)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "LCSC" "C15849"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -25867,7 +28655,35 @@
 				(justify mirror)
 			)
 		)
-		(property "JLCPCB" "https://jlcpcb.com/partdetail/C14663"
+		(property "mouser" "CC0603KPX5R9BB105"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "e51a16ee-535b-4be9-88f2-807637a8f65c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "digikey" "CL10A105KB8NNNC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "892857a8-7a21-4ace-a334-f10bdaf7f0d0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "JLCPCB" "https://jlcpcb.com/partdetail/C15849"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")

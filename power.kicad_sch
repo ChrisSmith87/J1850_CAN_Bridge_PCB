@@ -9918,6 +9918,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-0733K2L"
+			(at 153.67 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD3322F"
+			(at 153.67 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C2933200"
 			(at 153.67 36.83 0)
 			(hide yes)
@@ -10263,6 +10285,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-0722KL"
+			(at 74.93 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD2202F"
+			(at 74.93 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C31850"
 			(at 74.93 41.91 0)
 			(hide yes)
@@ -10454,6 +10498,28 @@
 				)
 			)
 		)
+		(property "mouser" "SMBJ24A-E"
+			(at 40.64 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "SMBJ24A"
+			(at 40.64 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C5353267"
 			(at 40.64 31.75 0)
 			(hide yes)
@@ -10556,6 +10622,28 @@
 			)
 		)
 		(property "LCSC" "C265079"
+			(at 128.27 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "B05B-XASK-1(LF)(SN)"
+			(at 128.27 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "B05B-XASK-1"
 			(at 128.27 135.89 0)
 			(hide yes)
 			(show_name no)
@@ -10755,6 +10843,28 @@
 				)
 			)
 		)
+		(property "mouser" "LMR16006XDDCR"
+			(at 115.57 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "LMR16006XDDCT"
+			(at 115.57 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C87080"
 			(at 115.57 33.02 0)
 			(hide yes)
@@ -10879,6 +10989,28 @@
 				)
 			)
 		)
+		(property "mouser" "SRN6045TA-220M"
+			(at 146.05 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "SRN6045TA-220M"
+			(at 146.05 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C2044314"
 			(at 146.05 33.02 0)
 			(hide yes)
@@ -10981,6 +11113,28 @@
 			)
 		)
 		(property "LCSC" "C727056"
+			(at 34.29 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "SS26"
+			(at 34.29 27.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "SS26"
 			(at 34.29 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -11413,6 +11567,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-07100KL"
+			(at 74.93 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1003F"
+			(at 74.93 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25803"
 			(at 74.93 31.75 0)
 			(hide yes)
@@ -11461,7 +11637,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1uF"
+		(property "Value" "1uF 50V"
 			(at 228.092 84.455 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11505,7 +11681,7 @@
 				)
 			)
 		)
-		(property "MPN" "1uF"
+		(property "MPN" "1uF 50V"
 			(at 226.06 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -11517,6 +11693,28 @@
 			)
 		)
 		(property "LCSC" "C28323"
+			(at 226.06 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "C0805C105K5RACTU"
+			(at 226.06 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "CL21B105KBFNNNE"
 			(at 226.06 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -11639,6 +11837,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-0747KL"
+			(at 105.41 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "ERJ-3EKF4702V"
+			(at 105.41 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25819"
 			(at 105.41 74.93 0)
 			(hide yes)
@@ -11742,6 +11962,28 @@
 			)
 		)
 		(property "LCSC" "C83571"
+			(at 63.5 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "2N7002DW"
+			(at 63.5 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "2N7002DW"
 			(at 63.5 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -11868,6 +12110,28 @@
 			)
 		)
 		(property "LCSC" "C25803"
+			(at 35.56 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "RC0603FR-07100KL"
+			(at 35.56 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1003F"
 			(at 35.56 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -12067,6 +12331,28 @@
 				)
 			)
 		)
+		(property "mouser" "2N7002DW"
+			(at 50.8 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "2N7002DW"
+			(at 50.8 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C83571"
 			(at 50.8 77.47 0)
 			(hide yes)
@@ -12183,6 +12469,28 @@
 			)
 		)
 		(property "LCSC" "C5672"
+			(at 163.83 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "CL31A226KPHNNNE"
+			(at 163.83 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "CL31B226KPHNNNE"
 			(at 163.83 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -12536,6 +12844,28 @@
 				)
 			)
 		)
+		(property "mouser" "DT13-08PB"
+			(at 71.12 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "DT13-08PB"
+			(at 71.12 135.89 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C17285006"
 			(at 71.12 135.89 0)
 			(hide yes)
@@ -12668,6 +12998,28 @@
 				)
 			)
 		)
+		(property "mouser" "CL31A226KPHNNNE"
+			(at 172.72 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "CL31B226KPHNNNE"
+			(at 172.72 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C5672"
 			(at 172.72 38.1 0)
 			(hide yes)
@@ -12772,6 +13124,28 @@
 			)
 		)
 		(property "LCSC" "C13585"
+			(at 52.07 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "UMK316BBJ106ML-T"
+			(at 52.07 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "GRT31CR61H106KE01K"
 			(at 52.07 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -13204,6 +13578,28 @@
 				)
 			)
 		)
+		(property "mouser" "CC0603KRX7R9BB104"
+			(at 132.08 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "GCM188R71H104KA57J"
+			(at 132.08 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C14663"
 			(at 132.08 25.4 0)
 			(hide yes)
@@ -13329,7 +13725,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100nF 50V"
+		(property "Value" "100nF"
 			(at 58.42 33.782 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13373,7 +13769,7 @@
 				)
 			)
 		)
-		(property "MPN" "100nF 50V"
+		(property "MPN" "100nF"
 			(at 64.77 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -13385,6 +13781,28 @@
 			)
 		)
 		(property "LCSC" "C14663"
+			(at 64.77 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "CC0603KRX7R9BB104"
+			(at 64.77 31.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "GCM188R71H104KA57J"
 			(at 64.77 31.75 0)
 			(hide yes)
 			(show_name no)
@@ -13509,6 +13927,28 @@
 				)
 			)
 		)
+		(property "mouser" "C0805C105K5RACTU"
+			(at 191.77 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "CL21B105KBFNNNE"
+			(at 191.77 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C28323"
 			(at 191.77 82.55 0)
 			(hide yes)
@@ -13621,6 +14061,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-0775KL"
+			(at 97.79 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "AC0603FR-0775KL"
+			(at 97.79 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C23242"
 			(at 97.79 78.74 0)
 			(hide yes)
@@ -13723,6 +14185,28 @@
 			)
 		)
 		(property "LCSC" "C2760654"
+			(at 123.19 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "DMP2200UDW-13"
+			(at 123.19 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "DMP2200UDW-7"
 			(at 123.19 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -13926,6 +14410,28 @@
 			)
 		)
 		(property "LCSC" "C25804"
+			(at 153.67 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "RC0603FR-0710KL"
+			(at 153.67 45.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1002F"
 			(at 153.67 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -14204,6 +14710,28 @@
 				)
 			)
 		)
+		(property "mouser" "SS26"
+			(at 134.62 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "SS26"
+			(at 134.62 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C727056"
 			(at 134.62 38.1 0)
 			(hide yes)
@@ -14306,6 +14834,28 @@
 			)
 		)
 		(property "LCSC" "C22775"
+			(at 41.91 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "RC0603FR-07100RL"
+			(at 41.91 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1000F"
 			(at 41.91 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -14505,6 +15055,28 @@
 				)
 			)
 		)
+		(property "mouser" "RC0603FR-07100KL"
+			(at 97.79 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1003F"
+			(at 97.79 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C25803"
 			(at 97.79 33.02 0)
 			(hide yes)
@@ -14684,6 +15256,28 @@
 			)
 		)
 		(property "LCSC" "C25803"
+			(at 143.51 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "RC0603FR-07100KL"
+			(at 143.51 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "RK73H1JTTD1003F"
 			(at 143.51 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -14875,6 +15469,28 @@
 			)
 		)
 		(property "LCSC" "C39490"
+			(at 212.09 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "L78L08ACUTR"
+			(at 212.09 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "L78L08ABUTR"
 			(at 212.09 78.74 0)
 			(hide yes)
 			(show_name no)
@@ -15079,6 +15695,28 @@
 				)
 			)
 		)
+		(property "mouser" "CL31A226KPHNNNE"
+			(at 184.15 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "CL31B226KPHNNNE"
+			(at 184.15 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(property "JLCPCB" "https://jlcpcb.com/partdetail/C5672"
 			(at 184.15 38.1 0)
 			(hide yes)
@@ -15183,6 +15821,28 @@
 			)
 		)
 		(property "LCSC" "C14663"
+			(at 83.82 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "mouser" "CC0603KRX7R9BB104"
+			(at 83.82 41.91 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "digikey" "GCM188R71H104KA57J"
 			(at 83.82 41.91 0)
 			(hide yes)
 			(show_name no)
