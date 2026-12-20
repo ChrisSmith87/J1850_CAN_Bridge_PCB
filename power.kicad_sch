@@ -11659,7 +11659,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C28323"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C99915"
 			(at 226.06 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -11681,7 +11681,7 @@
 				)
 			)
 		)
-		(property "MPN" "1uF 50V"
+		(property "MPN" "0805B105K500CT"
 			(at 226.06 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -11692,7 +11692,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C28323"
+		(property "LCSC" "C99915"
 			(at 226.06 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -11703,7 +11703,7 @@
 				)
 			)
 		)
-		(property "mouser" "C0805C105K5RACTU"
+		(property "mouser" "0805B105K500CT"
 			(at 226.06 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -11714,7 +11714,7 @@
 				)
 			)
 		)
-		(property "digikey" "CL21B105KBFNNNE"
+		(property "digikey" "0805B105K500CT"
 			(at 226.06 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -11725,7 +11725,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "https://jlcpcb.com/partdetail/C28323"
+		(property "JLCPCB" "https://jlcpcb.com/partdetail/C99915"
 			(at 226.06 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -13883,7 +13883,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://jlcpcb.com/partdetail/C28323"
+		(property "Datasheet" "https://jlcpcb.com/partdetail/C99915"
 			(at 191.77 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -13905,7 +13905,7 @@
 				)
 			)
 		)
-		(property "MPN" "1uF 50V"
+		(property "MPN" "0805B105K500CT"
 			(at 191.77 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -13916,7 +13916,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C28323"
+		(property "LCSC" "C99915"
 			(at 191.77 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -13927,7 +13927,7 @@
 				)
 			)
 		)
-		(property "mouser" "C0805C105K5RACTU"
+		(property "mouser" "0805B105K500CT"
 			(at 191.77 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -13938,7 +13938,7 @@
 				)
 			)
 		)
-		(property "digikey" "CL21B105KBFNNNE"
+		(property "digikey" "0805B105K500CT"
 			(at 191.77 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -13949,7 +13949,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" "https://jlcpcb.com/partdetail/C28323"
+		(property "JLCPCB" "https://jlcpcb.com/partdetail/C99915"
 			(at 191.77 82.55 0)
 			(hide yes)
 			(show_name no)

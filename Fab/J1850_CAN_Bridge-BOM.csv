@@ -5,7 +5,7 @@
 "C8","1","10uF","Capacitor_SMD:C_0805_2012Metric","https://jlcpcb.com/partdetail/C15850","10uF","Unpolarized capacitor","C15850","GRM21BR61E106KA73L","GRM21BR61E106KA73L"
 "C10,C15","2","1uF","Capacitor_SMD:C_0603_1608Metric","https://jlcpcb.com/partdetail/C15849","1uF","Unpolarized capacitor","C15849","CC0603KPX5R9BB105","CL10A105KB8NNNC"
 "C17","1","330pF","Capacitor_SMD:C_0603_1608Metric","https://jlcpcb.com/partdetail/C1664","330pF","Unpolarized capacitor","C1664","CL10C331JB8NNNC","CL10C331JB8NNNC"
-"C21,C22","2","1uF 50V","Capacitor_SMD:C_0805_2012Metric","https://jlcpcb.com/partdetail/C28323","1uF 50V","Unpolarized capacitor","C28323","C0805C105K5RACTU","CL21B105KBFNNNE"
+"C21,C22","2","1uF 50V","Capacitor_SMD:C_0805_2012Metric","https://jlcpcb.com/partdetail/C99915","0805B105K500CT","Unpolarized capacitor","C99915","0805B105K500CT","0805B105K500CT"
 "C23","1","1nF","Capacitor_SMD:C_0603_1608Metric","https://jlcpcb.com/partdetail/C106246","1nF","Unpolarized capacitor","C106246","CC0603JRNPO9BN102","CC0603JRNPO9BN102"
 "C24","1","100pF","Capacitor_SMD:C_0603_1608Metric","https://jlcpcb.com/partdetail/C14858","100pF","Unpolarized capacitor","C14858","CL10C101JB8NNNC","GRM1885C1H101JA01D"
 "C28","1","4.7uF","Capacitor_SMD:C_0603_1608Metric","https://jlcpcb.com/partdetail/C19666","4.7uF","Unpolarized capacitor","C19666","CL10A475KO8NNNC","CL10A475KO8NNNC"

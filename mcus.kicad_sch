@@ -8582,7 +8582,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TS-1088-xR020"
+		(property "Footprint" "J1850_CAN_Bridge:SW_SPST_TL3305A"
 			(at 116.84 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8593,7 +8593,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.e-switch.com/system/asset/product_line/data_sheet/213/TL3305.pdf"
 			(at 116.84 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8614,7 +8614,7 @@
 				)
 			)
 		)
-		(property "MPN" "TS-1088-AR02016"
+		(property "MPN" "TL3305AF160QG"
 			(at 116.84 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8625,7 +8625,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C720477"
+		(property "LCSC" "C2886899"
 			(at 116.84 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8636,7 +8636,7 @@
 				)
 			)
 		)
-		(property "mouser" "PTS820J20MSMTRLFS"
+		(property "mouser" "TL3305AF160QG"
 			(at 116.84 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8647,7 +8647,7 @@
 				)
 			)
 		)
-		(property "digikey" "SKRKAHE020"
+		(property "digikey" "TL3305AF160QG"
 			(at 116.84 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -8658,7 +8658,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" ""
+		(property "JLCPCB" "C2886899"
 			(at 116.84 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -12797,7 +12797,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Button_Switch_SMD:SW_SPST_TS-1088-xR020"
+		(property "Footprint" "J1850_CAN_Bridge:SW_SPST_TL3305A"
 			(at 39.37 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -12808,7 +12808,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.e-switch.com/system/asset/product_line/data_sheet/213/TL3305.pdf"
 			(at 39.37 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -12829,7 +12829,7 @@
 				)
 			)
 		)
-		(property "MPN" "TS-1088-AR02016"
+		(property "MPN" "TL3305AF160QG"
 			(at 39.37 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -12840,7 +12840,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C720477"
+		(property "LCSC" "C2886899"
 			(at 39.37 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -12851,7 +12851,7 @@
 				)
 			)
 		)
-		(property "mouser" "PTS820J20MSMTRLFS"
+		(property "mouser" "TL3305AF160QG"
 			(at 39.37 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -12862,7 +12862,7 @@
 				)
 			)
 		)
-		(property "digikey" "SKRKAHE020"
+		(property "digikey" "TL3305AF160QG"
 			(at 39.37 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -12873,7 +12873,7 @@
 				)
 			)
 		)
-		(property "JLCPCB" ""
+		(property "JLCPCB" "C2886899"
 			(at 39.37 62.23 0)
 			(hide yes)
 			(show_name no)
